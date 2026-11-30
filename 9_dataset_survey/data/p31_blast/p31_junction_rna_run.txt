@@ -1,0 +1,70 @@
+A0AAV8UZF7 Rhodosorus marinus: protein 809 aa (UPI00249746ED); p7 AdoMetDC end 315, PLP start 440; query 244 aa = 60/124/60; cache Pfam {'PF01536': [(25, 315)], 'PF02784': [(440, 554)], 'PF00278': [(672, 767)]}
+A0AAW1PYA1 Myrmecia bisecta: protein 831 aa (UPI0032E08F4C); p7 AdoMetDC end 303, PLP start 485; query 301 aa = 60/181/60; cache Pfam {'PF01536': [(12, 303)], 'PF02784': [(485, 721)], 'PF00278': [(748, 802)]}
+A0A2P6V5T4 Micractinium conductrix: protein 886 aa (UPI000D26EF97); p7 AdoMetDC end 343, PLP start 481; query 257 aa = 60/137/60; cache Pfam {'PF00278': [(785, 858)], 'PF01536': [(13, 343)], 'PF02784': [(481, 718)]}
+A0AAD9ING6 Prototheca wickerhamii: protein 694 aa (UPI00287EBBC9); p7 AdoMetDC end 333, PLP start 466; query 252 aa = 60/132/60; cache Pfam {'PF00278': [(601, 667)], 'PF02784': [(466, 593)], 'PF01536': [(13, 333)]}
+A0AAW1T1C3 Apatococcus fuscideae: protein 727 aa (UPI0032E2653D); p7 AdoMetDC end 310, PLP start 352; query 161 aa = 60/41/60; cache Pfam {'PF02784': [(352, 590)], 'PF01536': [(10, 310)], 'PF00278': [(594, 693)]}
+A0AAW1STH3 Apatococcus fuscideae: protein 411 aa (UPI0032E1B637); p7 AdoMetDC end 223, PLP start 294; query 190 aa = 60/70/60; cache Pfam {'PF01536': [(11, 223)], 'PF02784': [(294, 409)]}
+A0A0G4EYD2 Vitrella brassicaformis: protein 1029 aa (UPI000658FDD5); p7 AdoMetDC end 465, PLP start 668; query 322 aa = 60/202/60; cache Pfam {'PF01536': [(131, 465), (15, 65)], 'PF02784': [(668, 905)]}
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_blast\p31_junction_queries.fasta
+  CONTROL_A0A1Y1HLG4: submitted RID GVBVBTKD016, RTOE 3 s, entrez "Klebsormidium"[ORGN]
+    RID GVBVBTKD016 t=60 s: Status=WAITING
+    RID GVBVBTKD016 t=120 s: Status=WAITING
+    RID GVBVBTKD016 t=181 s: Status=WAITING
+    RID GVBVBTKD016 t=241 s: Status=WAITING
+    RID GVBVBTKD016 t=301 s: Status=WAITING
+    RID GVBVBTKD016 t=362 s: Status=WAITING
+    RID GVBVBTKD016 t=422 s: Status=WAITING
+    RID GVBVBTKD016 t=482 s: Status=WAITING
+    RID GVBVBTKD016 t=542 s: Status=WAITING
+    RID GVBVBTKD016 t=603 s: Status=WAITING
+    RID GVBVBTKD016 t=663 s: Status=WAITING
+    RID GVBVBTKD016 t=723 s: Status=WAITING
+    RID GVBVBTKD016 t=784 s: Status=WAITING
+    RID GVBVBTKD016 t=844 s: Status=WAITING
+    RID GVBVBTKD016 t=904 s: Status=WAITING
+    RID GVBVBTKD016 t=965 s: Status=WAITING
+    RID GVBVBTKD016 t=1025 s: Status=WAITING
+    RID GVBVBTKD016 t=1085 s: Status=WAITING
+    RID GVBVBTKD016 t=1146 s: Status=WAITING
+    RID GVBVBTKD016 t=1206 s: Status=WAITING
+    RID GVBVBTKD016 t=1266 s: Status=WAITING
+    RID GVBVBTKD016 t=1327 s: Status=WAITING
+    RID GVBVBTKD016 t=1387 s: Status=WAITING
+    RID GVBVBTKD016 t=1447 s: Status=WAITING
+    RID GVBVBTKD016 t=1508 s: Status=WAITING
+    RID GVBVBTKD016 t=1568 s: Status=WAITING
+    RID GVBVBTKD016 t=1628 s: Status=WAITING
+    RID GVBVBTKD016 t=1689 s: Status=WAITING
+    RID GVBVBTKD016 t=1749 s: Status=WAITING
+    RID GVBVBTKD016 t=1809 s: Status=WAITING
+    RID GVBVBTKD016 t=1870 s: Status=WAITING
+    RID GVBVBTKD016 t=1930 s: Status=WAITING
+    RID GVBVBTKD016 t=1990 s: Status=WAITING
+    RID GVBVBTKD016 t=2050 s: Status=WAITING
+    RID GVBVBTKD016 t=2111 s: Status=WAITING
+    RID GVBVBTKD016 t=2171 s: Status=WAITING
+    RID GVBVBTKD016 t=2231 s: Status=WAITING
+    RID GVBVBTKD016 t=2292 s: Status=WAITING
+    RID GVBVBTKD016 t=2352 s: Status=WAITING
+    RID GVBVBTKD016 t=2412 s: Status=WAITING
+    RID GVBVBTKD016 t=2473 s: Status=WAITING
+    RID GVBVBTKD016 t=2533 s: Status=WAITING
+    RID GVBVBTKD016 t=2593 s: Status=WAITING
+    RID GVBVBTKD016 t=2654 s: Status=WAITING
+    RID GVBVBTKD016 t=2714 s: Status=WAITING
+    RID GVBVBTKD016 t=2774 s: Status=WAITING
+    RID GVBVBTKD016 t=2835 s: Status=WAITING
+    RID GVBVBTKD016 t=2895 s: Status=WAITING
+    RID GVBVBTKD016 t=2955 s: Status=WAITING
+    RID GVBVBTKD016 t=3016 s: Status=WAITING
+    RID GVBVBTKD016 t=3076 s: Status=WAITING
+    RID GVBVBTKD016 t=3136 s: Status=WAITING
+    RID GVBVBTKD016 t=3196 s: Status=WAITING
+    RID GVBVBTKD016 t=3257 s: Status=WAITING
+    RID GVBVBTKD016 t=3317 s: Status=WAITING
+    RID GVBVBTKD016 t=3377 s: Status=WAITING
+    RID GVBVBTKD016 t=3438 s: Status=WAITING
+    RID GVBVBTKD016 t=3498 s: Status=WAITING
+    RID GVBVBTKD016 t=3558 s: Status=WAITING
+    RID GVBVBTKD016 t=3619 s: Status=WAITING
+CONTROL FAILED: search did not complete (GVBVBTKD016 still WAITING after 60 min). Stopping item 1; no results table written.

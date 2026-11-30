@@ -1,0 +1,55 @@
+RID: GAKU2FA3014	
+Job Title:Gchorda_ADC_search				
+Program: TBLASTN 
+Database: wgs (WGS_VDB://NBIV01) 
+Query #1:  Query ID: lcl|Query_7393175 Length: 665
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Gracilariopsis chorda isolate SKKU-2015 GRC0042                                                   0          53.1   53.1  46%   1e-06 24.06  393212     NBIV01000040.1   
+
+
+Alignments:
+
+>Gracilariopsis chorda isolate SKKU-2015 GRC0042, whole genome sequence
+Sequence ID: NBIV01000040.1 Length: 393212
+Range 1: 46888 to 47757
+
+Score:53.1 bits(126), Expect:1e-06, 
+Method:Compositional matrix adjust., 
+Identities:77/320(24%), Positives:135/320(42%), Gaps:46/320(14%)
+
+Query  90     DRLADLHKAFADAIESNNYQGSFCAAYPIKVNQQHQVVEEVSRSGRRFGFGVEVGSKPEL  149
+              ++L + +KA+ +A++           Y IK N   ++VE +    +  G G  + S  EL
+Sbjct  46888  EQLVNNYKAYEEALKGL----PSIIGYAIKANNNLRIVEIL----KDLGSGAVLVSGNEL  47043
+
+Query  150    LAVLAMTAAHPEQLIICNGFKDSRYIRTVVLAHKLGRRIIPVIENLGELELLLRHAEEHD  209
+                 +A+ A       + NG  + +  + ++ A K G  I   I++  +LE ++  A+E  
+Sbjct  47044  R--VAVKAGMDMTKTVFNG--NGKTYQELLYAVKCGCLI--NIDSEFDLEHIVDAAKEVK  47205
+
+Query  210    VVPVLGVRVKLACSGSGRWQRSAG-DRSKFGLNADELLQLVDTLRGRGLLDSLQLLHCHA  268
+                  + +R+            S G   SKFG+    L   ++ ++   +L SL  +HCH 
+Sbjct  47206  KTANVLIRINPNVDPEVHPYVSTGLAGSKFGIRNSHLKWFLERIKEEDVL-SLVGVHCHL  47382
+
+Query  269    GSQLQDVRALKEIVTEISHVYAELSRAGA-PMRYLDVGGGLGVDYTGARTSDASSMNYSL  327
+              GS ++ V   K+    +     ++   G   ++YL++GGGLG+DY               
+Sbjct  47383  GSTIKKVDIFKDAAEIMLGFINDIRSEGFDTLKYLNIGGGLGIDY---------------  47517
+
+Query  328    EEFANHV---VYRVGAVCDSEGFAHPTIVTECGRAMTAYSSVLVFNVLGAS---------  375
+              E    H+   +  +  +      A  TI+ E GR+M    +V V  V+G           
+Sbjct  47518  ERIGEHIPRPIDLINTIRPQLTEAGLTIIVEPGRSMVGNIAVFVSEVIGVKTSGSKNFIV  47697
+
+Query  376    --GPMAIAARASVDEARAFI  393
+                G MA   R S+ +A  FI
+Sbjct  47698  TDGSMAELIRPSLYDAYQFI  47757
+
+
+
+
+
+
+
+		
+
+

@@ -1,0 +1,119 @@
+RID: G93DG87A016	
+Job Title:04_Pycnococcus_junction				
+Program: TBLASTN 
+Database: tsa (4 databases) 
+Query #1:  Query ID: lcl|Query_2948563 Length: 309
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+TSA: Pycnococcus provasolii,...                                                                   0          301    301   59%   2e-96 85.71  1638       HBGR01000172.1   
+TSA: Pycnococcus provasolii,...                                                                   0          197    197   39%   2e-61 80.00  361        HBMZ01007562.1   
+TSA: Pycnococcus provasolii,...                                                                   0          167    167   37%   6e-50 76.11  340        HBGR01000174.1   
+TSA: Pycnococcus provasolii,...                                                                   0          91.3   91.3  14%   5e-19 100.00 711        HBMZ01007561.1   
+TSA: Pycnococcus provasolii,...                                                                   0          71.6   71.6  11%   2e-12 96.97  547        HBGR01000175.1   
+
+
+Alignments:
+
+>TSA: Pycnococcus provasolii, MMETSP1471-doi:10.5281-zenodo.249982-Transcript-10150, transcribed RNA sequence
+Sequence ID: HBGR01000172.1 Length: 1638
+Range 1: 2 to 541
+
+Score:301 bits(771), Expect:2e-96, 
+Method:Compositional matrix adjust., 
+Identities:180/182(99%), Positives:180/182(98%), Gaps:2/182(1%)
+
+Query  128  CASVMESQTPPLSMAMAKVPAMQQAEEEEESRPDSPTAKSDGSeetmmataaslmssmsf  187
+            CASVMESQTPPLSMA  KVPAMQQAEEEEESRPDSPTAKSDGSEETMMATAASLMSSMSF
+Sbjct  2    CASVMESQTPPLSMA--KVPAMQQAEEEEESRPDSPTAKSDGSEETMMATAASLMSSMSF  175
+
+Query  188  ssesmetVLAGEDNKAGLMQPFVADCVLLKSWSVDQDAVCRQLAREHERLSCTEDSFYLM  247
+            SSESMETVLAGEDNKAGLMQPFVADCVLLKSWSVDQDAVCRQLAREHERLSCTEDSFYLM
+Sbjct  176  SSESMETVLAGEDNKAGLMQPFVADCVLLKSWSVDQDAVCRQLAREHERLSCTEDSFYLM  355
+
+Query  248  DLGVVSRRMEAWRHHLPRVTPFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGA  307
+            DLGVVSRRMEAWRHHLPRVTPFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGA
+Sbjct  356  DLGVVSRRMEAWRHHLPRVTPFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGA  535
+
+Query  308  CS  309
+            CS
+Sbjct  536  CS  541
+
+
+
+
+>TSA: Pycnococcus provasolii, MMETSP1459-doi:10.5281-zenodo.249982-Transcript-3119, transcribed RNA sequence
+Sequence ID: HBMZ01007562.1 Length: 361
+Range 1: 2 to 361
+
+Score:197 bits(501), Expect:2e-61, 
+Method:Compositional matrix adjust., 
+Identities:120/120(100%), Positives:120/120(100%), Gaps:0/120(0%)
+
+Query  155  EEESRPDSPTAKSDGSeetmmataaslmssmsfssesmetVLAGEDNKAGLMQPFVADCV  214
+            EEESRPDSPTAKSDGSEETMMATAASLMSSMSFSSESMETVLAGEDNKAGLMQPFVADCV
+Sbjct  2    EEESRPDSPTAKSDGSEETMMATAASLMSSMSFSSESMETVLAGEDNKAGLMQPFVADCV  181
+
+Query  215  LLKSWSVDQDAVCRQLAREHERLSCTEDSFYLMDLGVVSRRMEAWRHHLPRVTPFYAVKC  274
+            LLKSWSVDQDAVCRQLAREHERLSCTEDSFYLMDLGVVSRRMEAWRHHLPRVTPFYAVKC
+Sbjct  182  LLKSWSVDQDAVCRQLAREHERLSCTEDSFYLMDLGVVSRRMEAWRHHLPRVTPFYAVKC  361
+
+
+
+
+>TSA: Pycnococcus provasolii, MMETSP1471-doi:10.5281-zenodo.249982-Transcript-10152, transcribed RNA sequence
+Sequence ID: HBGR01000174.1 Length: 340
+Range 1: 1 to 339
+
+Score:167 bits(424), Expect:6e-50, 
+Method:Compositional matrix adjust., 
+Identities:111/113(98%), Positives:113/113(100%), Gaps:0/113(0%)
+
+Query  22   GYSMNGLHDAVGGFTTCHIAPEDACSYASVEVHVPSAKILADMLHAHVADAGGIQDAYLA  81
+            GYSMNGLHDAVGGFTTCHIAPEDACSYASVEVHVPSAKILA+MLHAHVADAGGIQDA+LA
+Sbjct  1    GYSMNGLHDAVGGFTTCHIAPEDACSYASVEVHVPSAKILANMLHAHVADAGGIQDAHLA  180
+
+Query  82   IADSCRRLFGARNvvvaatgdatalagayaasgwhaavTLSQSVAVCASVMES  134
+            IADSCRRLFGARNVVVAATGDATALAGAYAASGWHAAVTLSQSVAVCASVMES
+Sbjct  181  IADSCRRLFGARNVVVAATGDATALAGAYAASGWHAAVTLSQSVAVCASVMES  339
+
+
+
+
+>TSA: Pycnococcus provasolii, MMETSP1459-doi:10.5281-zenodo.249982-Transcript-3118, transcribed RNA sequence
+Sequence ID: HBMZ01007561.1 Length: 711
+Range 1: 3 to 128
+
+Score:91.3 bits(225), Expect:5e-19, 
+Method:Compositional matrix adjust., 
+Identities:42/42(100%), Positives:42/42(100%), Gaps:0/42(0%)
+
+Query  268  PFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGACS  309
+            PFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGACS
+Sbjct  3    PFYAVKCNDNPRLLAHLVRLGCGFDSASPAELELAIRAGACS  128
+
+
+
+
+>TSA: Pycnococcus provasolii, MMETSP1471-doi:10.5281-zenodo.249982-Transcript-10153, transcribed RNA sequence
+Sequence ID: HBGR01000175.1 Length: 547
+Range 1: 448 to 546
+
+Score:71.6 bits(174), Expect:2e-12, 
+Method:Compositional matrix adjust., 
+Identities:32/33(97%), Positives:33/33(100%), Gaps:0/33(0%)
+
+Query  1    CGLRAAAPLGDIVDAYVFDPCGYSMNGLHDAVG  33
+            CGLRAAAPLGDIVDAYVFDPCGYSM+GLHDAVG
+Sbjct  448  CGLRAAAPLGDIVDAYVFDPCGYSMDGLHDAVG  546
+
+
+
+
+
+
+
+		
+
+

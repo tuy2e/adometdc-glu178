@@ -1,0 +1,18 @@
+accession	scientific_name	tax_id	assembly_level	assembly_title	study_accession	base_count	last_updated
+GCA_003194525	Gracilariopsis chorda	448386	contig	GraCho1.0 assembly for Gracilariopsis chorda	PRJNA361418	92180038	2023-01-02
+GCA_003346895	Gracilariopsis lemaneiformis	2782	scaffold	Glem_v01 assembly for Gracilariopsis lemaneiformis	PRJNA383985	88693116	2022-11-07
+GCA_965643855	Gracilaria gracilis	2777	contig	Gracilaria_gracilis_F2_GNS1f assembly for Gracilaria gracilis	PRJEB94023	0	2025-07-18
+GCA_965643875	Gracilaria vermiculophylla	2608709	contig	Gracilaria_vermiculophylla_Female assembly for Gracilaria vermiculophylla	PRJEB94023	0	2025-07-18
+GCA_019155205	Gracilaria vermiculophylla	2608709	scaffold	ASM1915520v2 assembly for Gracilaria vermiculophylla	PRJNA700770	46958778	2023-09-01
+GCA_019155205	Gracilaria vermiculophylla	2608709	scaffold	AgarVerm_1.0 assembly for Gracilaria vermiculophylla	PRJNA700770	47804795	2023-02-07
+GCA_022539475	Gracilaria domingensis	172961	scaffold	USP_GDom_1.0 assembly for Gracilaria domingensis	PRJNA544476	77948086	2022-11-06
+GCA_030374735	Gracilaria caudata	2572395	scaffold	ASM3037473v1 assembly for Gracilaria caudata	PRJNA938403	31620440	2023-09-28
+GCA_030374765	Agarophyton chilense	2510777	contig	ASM3037476v1 assembly for Agarophyton chilense	PRJNA931233	79767677	2023-06-28
+GCA_042902725	Gracilaria parvispora	448387	scaffold	ASM4290272v1 assembly for Gracilaria parvispora	PRJNA1151944	114921674	2024-10-09
+GCA_049174655	Gracilaria salicornia	172968	scaffold	ASM4917465v1 assembly for Gracilaria salicornia	PRJNA1151713	165724942	2025-03-30
+GCA_030374805	Gracilaria gracilis	2777	contig	ASM3037480v1 assembly for Gracilaria gracilis	PRJNA936482	75830223	2023-06-28
+GCA_054346105	Gracilaria vermiculophylla	2608709	chromosome	ASM5434610v1 assembly for Gracilaria vermiculophylla	PRJNA1222545	77513337	2026-01-05
+GCA_987118885	Gracilariopsis chorda	448386	complete genome	Gch2_cp_v1 assembly for Gracilariopsis chorda	PRJEB121163	182505	2026-07-23
+GCA_965643885	Agarophyton chilense	2510777	scaffold	Gracilaria_chilensis_NLEC103-F20 assembly for Agarophyton chilense	PRJEB94023	69066513	2025-11-07
+GCA_965643895	Gracilaria caudata	2572395	scaffold	Gracilaria caudata female assembly for Gracilaria caudata	PRJEB94023	59424383	2026-08-27
+GCA_990207023	Gracilaria bursa-pastoris	172962	chromosome	urGraBurs1.1 assembly for Gracilaria bursa-pastoris	PRJEB89015	0	2026-11-20

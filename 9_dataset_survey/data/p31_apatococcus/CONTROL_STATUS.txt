@@ -1,0 +1,1 @@
+PASSED: fusion proteins T1C3 vs STH3 z 232.2 identity 78.4 %

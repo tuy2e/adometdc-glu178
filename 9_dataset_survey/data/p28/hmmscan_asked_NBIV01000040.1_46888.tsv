@@ -1,0 +1,4 @@
+Family id	Family Accession	Clan	Env. Start	Env. End	Ali. Start	Ali. End	Model Start	Model End	Bit Score	Ind. E-value	Cond. E-value	Description
+Orn_Arg_deC_N	PF02784	CL0036	111	359	113	358	3	246	165.4	1.88e-48	2.34e-52	"Pyridoxal-dependent decarboxylase, pyridoxal binding domain"
+Orn_DAP_Arg_deC	PF00278	CL0105	106	447	168	447	5	95	76.0	2.88e-21	3.58e-25	"Pyridoxal-dependent decarboxylase, C-terminal sheet domain"
+Ala_racemase_N	PF01168	CL0036	110	318	112	303	4	184	23.7	4.41e-05	5.49e-09	"Alanine racemase, N-terminal domain"

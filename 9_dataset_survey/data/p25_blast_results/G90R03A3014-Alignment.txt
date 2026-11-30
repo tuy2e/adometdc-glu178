@@ -1,0 +1,123 @@
+RID: G90R03A3014	
+Job Title:06_Percolomonas_junction				
+Program: TBLASTN 
+Database: tsa (3 databases) 
+Query #1:  Query ID: lcl|Query_6174767 Length: 191
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+TSA: Percolomonas cosmopolitus,...                                                                0          405    405   100%  7e-135 100.00 2690       HBGD01001067.1   
+TSA: Percolomonas cosmopolitus,...                                                                0          66.6   66.6  39%   2e-10  36.00  8506       HBGD01001307.1   
+TSA: Percolomonas cosmopolitus,...                                                                0          61.2   61.2  43%   1e-08  30.49  1521       HBGD01009844.1   
+TSA: Percolomonas cosmopolitus,...                                                                0          55.1   55.1  44%   1e-06  29.76  1383       HBLE01012079.1   
+TSA: Percolomonas cosmopolitus,...                                                                0          52.0   52.0  27%   2e-05  43.86  1569       HBLE01002382.1   
+
+
+Alignments:
+
+>TSA: Percolomonas cosmopolitus, MMETSP0759-doi:10.5281-zenodo.249982-Transcript-10957, transcribed RNA sequence
+Sequence ID: HBGD01001067.1 Length: 2690
+Range 1: 938 to 1510
+
+Score:405 bits(1041), Expect:7e-135, 
+Method:Compositional matrix adjust., 
+Identities:191/191(100%), Positives:191/191(100%), Gaps:0/191(0%)
+
+Query  1     LKGECYWTIHITPEAQCSYVSFETNVQLSSKDEYMRMLQQLVKTFEPGRFTVTLYGRDIR  60
+             LKGECYWTIHITPEAQCSYVSFETNVQLSSKDEYMRMLQQLVKTFEPGRFTVTLYGRDIR
+Sbjct  938   LKGECYWTIHITPEAQCSYVSFETNVQLSSKDEYMRMLQQLVKTFEPGRFTVTLYGRDIR  1117
+
+Query  61    MSDIVDLPLTQFNSLSSENYRFSAQRNVAMCNYISHNDAYEQRELALVKKYVAEKRDQQE  120
+             MSDIVDLPLTQFNSLSSENYRFSAQRNVAMCNYISHNDAYEQRELALVKKYVAEKRDQQE
+Sbjct  1118  MSDIVDLPLTQFNSLSSENYRFSAQRNVAMCNYISHNDAYEQRELALVKKYVAEKRDQQE  1297
+
+Query  121   QMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVHRLGAGFDCANAKDI  180
+             QMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVHRLGAGFDCANAKDI
+Sbjct  1298  QMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVHRLGAGFDCANAKDI  1477
+
+Query  181   GYLSQVKNADI  191
+             GYLSQVKNADI
+Sbjct  1478  GYLSQVKNADI  1510
+
+
+
+
+>TSA: Percolomonas cosmopolitus, MMETSP0759-doi:10.5281-zenodo.249982-Transcript-11172, transcribed RNA sequence
+Sequence ID: HBGD01001307.1 Length: 8506
+Range 1: 7989 to 8207
+
+Score:66.6 bits(161), Expect:2e-10, 
+Method:Compositional matrix adjust., 
+Identities:27/75(36%), Positives:51/75(68%), Gaps:2/75(2%)
+
+Query  112   VAEKRDQQEQMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVHRLGAG  171
+             V +KR  +E+  P Y+VN S +  Q+Q+ +++LPR++P Y V CN + +II+ +H++G  
+Sbjct  8207  VIKKRPSREE--PLYIVNLSKVAQQVQYMRDLLPRIQPFYAVKCNPNKRIIEKLHQMGVS  8034
+
+Query  172   FDCANAKDIGYLSQV  186
+             +DCA+  ++  + +V
+Sbjct  8033  YDCASMAEMKLVEKV  7989
+
+
+
+
+>TSA: Percolomonas cosmopolitus, MMETSP0759-doi:10.5281-zenodo.249982-Transcript-8334, transcribed RNA sequence
+Sequence ID: HBGD01009844.1 Length: 1521
+Range 1: 239 to 475
+
+Score:61.2 bits(147), Expect:1e-08, 
+Method:Compositional matrix adjust., 
+Identities:25/82(30%), Positives:50/82(60%), Gaps:3/82(3%)
+
+Query  107  LVKKYVAEKRDQQEQMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVH  166
+            +V   +  +++++E     ++VN S IE Q+Q+ +++LPRV P Y V CN + +++  +H
+Sbjct  239  IVHSIIKSRKEKEEAC---FIVNLSKIEQQIQYMRDLLPRVHPFYAVKCNPNKKLLAKLH  409
+
+Query  167  RLGAGFDCANAKDIGYLSQVKN  188
+             LG  +DCA+ +++  +    N
+Sbjct  410  ELGVSYDCASMQEMKLVEHTVN  475
+
+
+
+
+>TSA: Percolomonas cosmopolitus, MMETSP0758-doi:10.5281-zenodo.249982-Transcript-797, transcribed RNA sequence
+Sequence ID: HBLE01012079.1 Length: 1383
+Range 1: 85 to 327
+
+Score:55.1 bits(131), Expect:1e-06, 
+Method:Compositional matrix adjust., 
+Identities:25/84(30%), Positives:48/84(57%), Gaps:3/84(3%)
+
+Query  108  VKKYVAEKRDQQEQMPPFYLVNTSMIESQMQHWKEMLPRVRPLYTVSCNSSPQIIDLVHR  167
+            +KK V + + ++E       +N   I+ ++  W  + P V+P Y V CN +PQI++++ +
+Sbjct  85   IKKIVEKHKGKEEAA---MAINLKDIKQKIVLWNTLFPMVQPYYAVKCNPNPQILNILAK  255
+
+Query  168  LGAGFDCANAKDIGYLSQVKNADI  191
+             GA FDCA+  +I  +  V+  ++
+Sbjct  256  SGAYFDCASPAEIKMVKNVQQGNL  327
+
+
+
+
+>TSA: Percolomonas cosmopolitus, MMETSP0758-doi:10.5281-zenodo.249982-Transcript-1214, transcribed RNA sequence
+Sequence ID: HBLE01002382.1 Length: 1569
+Range 1: 1228 to 1398
+
+Score:52.0 bits(123), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:25/57(44%), Positives:33/57(57%), Gaps:6/57(10%)
+
+Query  6     YWTIHITPEAQCSYVSFETNVQLSSKDE------YMRMLQQLVKTFEPGRFTVTLYG  56
+             Y TIHITPE  CSY SFETN    + D       Y ++  +++  F PGRF +T+Y 
+Sbjct  1228  YSTIHITPEDFCSYASFETNYSGKNNDVHALNAFYKKLTSKVLNVFAPGRFMITMYN  1398
+
+
+
+
+
+
+
+		
+
+

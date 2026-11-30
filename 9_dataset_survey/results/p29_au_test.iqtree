@@ -1,0 +1,726 @@
+IQ-TREE 2.3.6 built Aug  1 2024
+
+Input file name: aln.fasta
+Type of analysis: tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 331 sequences with 365 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 364
+Number of distinct site patterns: 365
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.pfam+R6
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 6 categories
+Site proportion and rates:  (0.1135,0.1473) (0.2210,0.3246) (0.2350,0.6089) (0.1857,1.1728) (0.1948,1.9367) (0.0500,3.4647)
+
+ Category  Relative_rate  Proportion
+  1         0.1473         0.1135
+  2         0.3246         0.2210
+  3         0.6089         0.2350
+  4         1.1728         0.1857
+  5         1.9367         0.1948
+  6         3.4647         0.0500
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -70508.6922 (s.e. 1761.4315)
+Unconstrained log-likelihood (without tree): -2153.4625
+Number of free parameters (#branches + #model parameters): 591
+Akaike information criterion (AIC) score: 142199.3843
+Corrected Akaike information criterion (AICc) score: 841943.3843
+Bayesian information criterion (BIC) score: 144504.2236
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 591
+Sample size (n, alignment length): 365
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 85.8292
+Sum of internal branch lengths: 36.3065 (42.3008% of tree length)
+
+WARNING: 24 near-zero internal branches (<0.0027) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'A0A6T9JEL0' is drawn at root
+
++--A0A6T9JEL0
+|
+|     +**A0A6T1MV08
+|  +--|
+|  |  +**A0A6T1MYB6
++--|
+|  |                                                                        +**A0A6T3TK94
+|  |                                                                     +--|
+|  |                                                                     |  |  +**UPI00196EE42E
+|  |                                                                     |  +**|
+|  |                                                                     |     |  +**A0A6U2E738
+|  |                                                                     |     +--|
+|  |                                                                     |        +**A0A7S0KUD0
+|  |                                                                  +--|
+|  |                                                                  |  +--C1E5E7
+|  |                                                               +--|
+|  |                                                               |  +--A0A6U0QXM9
+|  |                                                            +--|
+|  |                                                            |  +--UPI001AB276C2
+|  |                                                         +--|
+|  |                                                         |  +--A0A6T4GYH0
+|  |                                                      +--|
+|  |                                                      |  |           +**A0A6U3FW60
+|  |                                                      |  |        +**|
+|  |                                                      |  |        |  +**A0A7S0SHS1
+|  |                                                      |  |     +--|
+|  |                                                      |  |     |  +**UPI0022F665C1
+|  |                                                      |  |  +--|
+|  |                                                      |  |  |  +--A0A6U0DZB1
+|  |                                                      |  +--|
+|  |                                                      |     |  +**A0A7R9TNK0
+|  |                                                      |     +--|
+|  |                                                      |        +**C1MNA9
+|  |                                                   +--|
+|  |                                                   |  |     +--A0A6U1YT63
+|  |                                                   |  |  +--|
+|  |                                                   |  |  |  |     +--A0AAE0FQH6
+|  |                                                   |  |  |  |  +--|
+|  |                                                   |  |  |  |  |  |     +**A0A6V2XV37
+|  |                                                   |  |  |  |  |  |  +--|
+|  |                                                   |  |  |  |  |  |  |  +**A0A6V2XUL8
+|  |                                                   |  |  |  |  |  +--|
+|  |                                                   |  |  |  |  |     +----UPI001A872EF3
+|  |                                                   |  |  |  +--|
+|  |                                                   |  |  |     +--UPI0022FCFCE2
+|  |                                                   |  +--|
+|  |                                                   |     |  +--A0A6T6TE00
+|  |                                                   |     +--|
+|  |                                                   |        +-----A0A6U0PMV0
+|  |                                                +**|
+|  |                                                |  |              +--A0AAW1T1C3
+|  |                                                |  |           +--|
+|  |                                                |  |           |  +--A0AAW1RFQ0
+|  |                                                |  |        +--|
+|  |                                                |  |        |  |           +--A0ACE1S3P2
+|  |                                                |  |        |  |        +--|
+|  |                                                |  |        |  |        |  |  +--UPI0041CE4EE6
+|  |                                                |  |        |  |        |  +--|
+|  |                                                |  |        |  |        |     +--A0A8J9S1S8
+|  |                                                |  |        |  |     +--|
+|  |                                                |  |        |  |     |  +--A0ABR2Z651
+|  |                                                |  |        |  |  +--|
+|  |                                                |  |        |  |  |  |  +--A0AAV1HSQ3
+|  |                                                |  |        |  |  |  +--|
+|  |                                                |  |        |  |  |     +--A0ABP1FZH3
+|  |                                                |  |        |  +--|
+|  |                                                |  |        |     +--A0AAW1QKD7
+|  |                                                |  |     +--|
+|  |                                                |  |     |  |     +----UPI00256AEE67
+|  |                                                |  |     |  |  +--|
+|  |                                                |  |     |  |  |  |  +--A0AAW1PV56
+|  |                                                |  |     |  |  |  +--|
+|  |                                                |  |     |  |  |     |     +--UPI003FA50ABC
+|  |                                                |  |     |  |  |     |  +--|
+|  |                                                |  |     |  |  |     |  |  |  +**UPI003871A089
+|  |                                                |  |     |  |  |     |  |  +--|
+|  |                                                |  |     |  |  |     |  |     +--UPI0038720A48
+|  |                                                |  |     |  |  |     +--|
+|  |                                                |  |     |  |  |        |     +**UPI0032F171AD
+|  |                                                |  |     |  |  |        |  +--|
+|  |                                                |  |     |  |  |        |  |  +--UPI003EF4DE17
+|  |                                                |  |     |  |  |        +--|
+|  |                                                |  |     |  |  |           |     +**UPI0032FB0F5E
+|  |                                                |  |     |  |  |           |  +--|
+|  |                                                |  |     |  |  |           |  |  +**A0A5J4Y8F2
+|  |                                                |  |     |  |  |           +**|
+|  |                                                |  |     |  |  |              |  +**UPI0033022BC4
+|  |                                                |  |     |  |  |              +--|
+|  |                                                |  |     |  |  |                 +**UPI003EFAEB2A
+|  |                                                |  |     |  +--|
+|  |                                                |  |     |     +--A0AAW1PYA1
+|  |                                                |  |  +--|
+|  |                                                |  |  |  |                  +--A0A3M7KV61
+|  |                                                |  |  |  |               +--|
+|  |                                                |  |  |  |               |  +**A0A087SFF4
+|  |                                                |  |  |  |            +**|
+|  |                                                |  |  |  |            |  +**UPI003DED54FA
+|  |                                                |  |  |  |         +--|
+|  |                                                |  |  |  |         |  +--A0ACS3USW8
+|  |                                                |  |  |  |     +---|
+|  |                                                |  |  |  |     |   +--A0AAD9ING6
+|  |                                                |  |  |  |  +--|
+|  |                                                |  |  |  |  |  |           +--A0AAD5H3G8
+|  |                                                |  |  |  |  |  |        +--|
+|  |                                                |  |  |  |  |  |        |  +--A0A2P6TST6
+|  |                                                |  |  |  |  |  |     +--|
+|  |                                                |  |  |  |  |  |     |  |           +--A0ACF8QCP6
+|  |                                                |  |  |  |  |  |     |  |        +--|
+|  |                                                |  |  |  |  |  |     |  |        |  +--A0A9D4Z1M3
+|  |                                                |  |  |  |  |  |     |  |     +--|
+|  |                                                |  |  |  |  |  |     |  |     |  +--UPI003A817EFF
+|  |                                                |  |  |  |  |  |     |  |  +--|
+|  |                                                |  |  |  |  |  |     |  |  |  +--A0ACF7VFR7
+|  |                                                |  |  |  |  |  |     |  +--|
+|  |                                                |  |  |  |  |  |     |     +--A0A2P6V5T4
+|  |                                                |  |  |  |  |  |  +--|
+|  |                                                |  |  |  |  |  |  |  +---------UPI003E326C11
+|  |                                                |  |  |  |  |  +--|
+|  |                                                |  |  |  |  |     |     +**A0A8T2HKV0
+|  |                                                |  |  |  |  |     |  +--|
+|  |                                                |  |  |  |  |     |  |  +**A0A8T2HQ82
+|  |                                                |  |  |  |  |     +--|
+|  |                                                |  |  |  |  |        |  +--A0A7S1GH73
+|  |                                                |  |  |  |  |        +--|
+|  |                                                |  |  |  |  |           +--UPI0030877445
+|  |                                                |  |  |  +--|
+|  |                                                |  |  |     |     +--A0A6T8QRB2
+|  |                                                |  |  |     |  +--|
+|  |                                                |  |  |     |  |  +--A0A061RZV3
+|  |                                                |  |  |     +--|
+|  |                                                |  |  |        |  +--A0A6U1H0L7
+|  |                                                |  |  |        +--|
+|  |                                                |  |  |           +--A0A6V1UPV8
+|  |                                                |  +--|
+|  |                                                |     +---A0A6U9SDW3
+|  |                                             +--|
+|  |                                             |  |     +--UPI0019713C57
+|  |                                             |  |  +--|
+|  |                                             |  |  |  |     +**A0A5B8MZ45
+|  |                                             |  |  |  |  +--|
+|  |                                             |  |  |  |  |  +**A0A7S2SYH4
+|  |                                             |  |  |  +--|
+|  |                                             |  |  |     |     +**UPI003D4E3111
+|  |                                             |  |  |     |  +--|
+|  |                                             |  |  |     |  |  +**UPI003D44361E
+|  |                                             |  |  |     +--|
+|  |                                             |  |  |        +--A0A7S3CEE4
+|  |                                             |  +--|
+|  |                                             |     |          +**A0ACT2CGQ9
+|  |                                             |     |       +**|
+|  |                                             |     |       |  +**UPI003D3B712B
+|  |                                             |     +-------|
+|  |                                             |             +**A0A830HJR7
+|  |                                          +--|
+|  |                                          |  |                    +--A0A9D4ZGS2
+|  |                                          |  |                 +--|
+|  |                                          |  |                 |  |  +--UPI0026F5908A
+|  |                                          |  |                 |  +--|
+|  |                                          |  |                 |     +--UPI00270145B2
+|  |                                          |  |              +--|
+|  |                                          |  |              |  |  +**A0A8T2T887
+|  |                                          |  |              |  +--|
+|  |                                          |  |              |     +**A0A8T2TAW1
+|  |                                          |  |           +--|
+|  |                                          |  |           |  |  +**A0A8T2V5S6
+|  |                                          |  |           |  +--|
+|  |                                          |  |           |     +**A0A8T2V9N7
+|  |                                          |  |        +--|
+|  |                                          |  |        |  |     +--UPI003E849B82
+|  |                                          |  |        |  |  +--|
+|  |                                          |  |        |  |  |  +--UPI003E84D60F
+|  |                                          |  |        |  +--|
+|  |                                          |  |        |     |     +--UPI00465AA030
+|  |                                          |  |        |     |  +--|
+|  |                                          |  |        |     |  |  |  +**A0AAF6ASZ4
+|  |                                          |  |        |     |  |  +--|
+|  |                                          |  |        |     |  |     +**A0A176VBL3
+|  |                                          |  |        |     +--|
+|  |                                          |  |        |        |     +--A0ABD1ZJ46
+|  |                                          |  |        |        |  +--|
+|  |                                          |  |        |        |  |  +--A0ABD1ZJA7
+|  |                                          |  |        |        +--|
+|  |                                          |  |        |           |  +**A0ABD3ICE8
+|  |                                          |  |        |           +--|
+|  |                                          |  |        |              +--A0ABD3ICG1
+|  |                                          |  |     +--|
+|  |                                          |  |     |  |  +**UPI000D1C7E6E
+|  |                                          |  |     |  +--|
+|  |                                          |  |     |     +--UPI000D1C7A16
+|  |                                          |  |  +--|
+|  |                                          |  |  |  |               +--UPI00256B0A12
+|  |                                          |  |  |  |            +--|
+|  |                                          |  |  |  |            |  |  +**UPI00255E298F
+|  |                                          |  |  |  |            |  +--|
+|  |                                          |  |  |  |            |     +**UPI002567789E
+|  |                                          |  |  |  |         +--|
+|  |                                          |  |  |  |         |  +--UPI00256CCA27
+|  |                                          |  |  |  |      +--|
+|  |                                          |  |  |  |      |  |  +**UPI0025662740
+|  |                                          |  |  |  |      |  +--|
+|  |                                          |  |  |  |      |     +--UPI00255D987A
+|  |                                          |  |  |  |   +--|
+|  |                                          |  |  |  |   |  +--UPI00256BD7B6
+|  |                                          |  |  |  +---|
+|  |                                          |  |  |      +--A0A9P3J9N9
+|  |                                          |  +--|
+|  |                                          |     +--A0A1Y1HLG4
+|  |                                       +--|
+|  |                                       |  |  +---P93351
+|  |                                       |  +--|
+|  |                                       |     +---A0A8F1NN86
+|  |                                    +--|
+|  |                                    |  |           +--------------UPI0034ACD96C
+|  |                                    |  |        +**|
+|  |                                    |  |        |  +-------UPI000D9E831A
+|  |                                    |  |     +--|
+|  |                                    |  |     |  |  +--UPI0021C4CABB
+|  |                                    |  |     |  +--|
+|  |                                    |  |     |     +--UPI0021C4E8AD
+|  |                                    |  |  +--|
+|  |                                    |  |  |  +------P08432
+|  |                                    |  +--|
+|  |                                    |     |          +**UPI001702386F
+|  |                                    |     |       +--|
+|  |                                    |     |       |  +**UPI00171E2F90
+|  |                                    |     +-------|
+|  |                                    |             |  +--UPI0019748BC5
+|  |                                    |             +**|
+|  |                                    |                +--UPI0024983FC5
+|  |                                 +--|
+|  |                                 |  |     +--P11926
+|  |                                 |  |  +--|
+|  |                                 |  |  |  +--P07805
+|  |                                 |  +--|
+|  |                                 |     |  +----O14977
+|  |                                 |     +--|
+|  |                                 |        +---Q96A70
+|  |                              +--|
+|  |                              |  |              +--UPI003EC9801A
+|  |                              |  |        +-----|
+|  |                              |  |        |     |     +--A0A653H4L8
+|  |                              |  |        |     |  +--|
+|  |                              |  |        |     |  |  +--A0A8C9GKE0
+|  |                              |  |        |     +--|
+|  |                              |  |        |        |                 +--A0A2P9C306
+|  |                              |  |        |        |              +--|
+|  |                              |  |        |        |              |  |     +**A0A2P9CQE3
+|  |                              |  |        |        |              |  |  +**|
+|  |                              |  |        |        |              |  |  |  +**A0A151LL77
+|  |                              |  |        |        |              |  +--|
+|  |                              |  |        |        |              |     +**A0A2P9C2V6
+|  |                              |  |        |        |           +--|
+|  |                              |  |        |        |           |  +--A0A2P9D8D3
+|  |                              |  |        |        |        +--|
+|  |                              |  |        |        |        |  |                 +--Q9Y1L5
+|  |                              |  |        |        |        |  |              +**|
+|  |                              |  |        |        |        |  |              |  +--A0A024W5H0
+|  |                              |  |        |        |        |  |           +**|
+|  |                              |  |        |        |        |  |           |  +**Q9U8D4
+|  |                              |  |        |        |        |  |        +**|
+|  |                              |  |        |        |        |  |        |  +**W7JXH5
+|  |                              |  |        |        |        |  |     +--|
+|  |                              |  |        |        |        |  |     |  +**Q8IJ77
+|  |                              |  |        |        |        |  |  +--|
+|  |                              |  |        |        |        |  |  |  +**A0A2P9BEZ8
+|  |                              |  |        |        |        |  +**|
+|  |                              |  |        |        |        |     |     +**A0A060RYU4
+|  |                              |  |        |        |        |     |  +**|
+|  |                              |  |        |        |        |     |  |  +**A0A2P9DG25
+|  |                              |  |        |        |        |     +--|
+|  |                              |  |        |        |        |        +--A0A151LFN8
+|  |                              |  |        |        |     +--|
+|  |                              |  |        |        |     |  +--A0A2P9GLB6
+|  |                              |  |        |        |  +--|
+|  |                              |  |        |        |  |  |           +**A0A509AGS9
+|  |                              |  |        |        |  |  |        +**|
+|  |                              |  |        |        |  |  |        |  +**A0A0Y9UXV6
+|  |                              |  |        |        |  |  |     +--|
+|  |                              |  |        |        |  |  |     |  +--Q4YQC2
+|  |                              |  |        |        |  |  |  +--|
+|  |                              |  |        |        |  |  |  |  |  +**Q7RFF2
+|  |                              |  |        |        |  |  |  |  +--|
+|  |                              |  |        |        |  |  |  |     +**V7PHE3
+|  |                              |  |        |        |  |  +--|
+|  |                              |  |        |        |  |     |        +**A0A4V0K3R1
+|  |                              |  |        |        |  |     |     +--|
+|  |                              |  |        |        |  |     |     |  |  +--A0A1D3LHJ9
+|  |                              |  |        |        |  |     |     |  +**|
+|  |                              |  |        |        |  |     |     |     +**A0A1C6XH34
+|  |                              |  |        |        |  |     |  +--|
+|  |                              |  |        |        |  |     |  |  |        +**A0A6V7SLE9
+|  |                              |  |        |        |  |     |  |  |     +--|
+|  |                              |  |        |        |  |     |  |  |     |  +--W7AE04
+|  |                              |  |        |        |  |     |  |  |  +**|
+|  |                              |  |        |        |  |     |  |  |  |  +--A0A081ICA4
+|  |                              |  |        |        |  |     |  |  +--|
+|  |                              |  |        |        |  |     |  |     +**A0A6V7RZD7
+|  |                              |  |        |        |  |     +--|
+|  |                              |  |        |        |  |        +--A0A6V7RYC3
+|  |                              |  |        |        +--|
+|  |                              |  |        |           |        +**A0ACB9Y8J1
+|  |                              |  |        |           |     +--|
+|  |                              |  |        |           |     |  +**A0A1A8VUP1
+|  |                              |  |        |           |  +--|
+|  |                              |  |        |           |  |  |              +--A0A1B1DW15
+|  |                              |  |        |           |  |  |           +--|
+|  |                              |  |        |           |  |  |           |  +--A0A384LE31
+|  |                              |  |        |           |  |  |        +--|
+|  |                              |  |        |           |  |  |        |  |     +--A0A0D9QIT5
+|  |                              |  |        |           |  |  |        |  |  +--|
+|  |                              |  |        |           |  |  |        |  |  |  |  +**A0A8S4HHB4
+|  |                              |  |        |           |  |  |        |  |  |  +--|
+|  |                              |  |        |           |  |  |        |  |  |     +**A5KDQ6
+|  |                              |  |        |           |  |  |        |  +--|
+|  |                              |  |        |           |  |  |        |     +--W7A4D8
+|  |                              |  |        |           |  |  |     +--|
+|  |                              |  |        |           |  |  |     |  +--K6V8T8
+|  |                              |  |        |           |  |  |  +--|
+|  |                              |  |        |           |  |  |  |  +--A0A1Y1JBX6
+|  |                              |  |        |           |  |  +--|
+|  |                              |  |        |           |  |     |     +**A0A1D3TG90
+|  |                              |  |        |           |  |     |  +--|
+|  |                              |  |        |           |  |     |  |  +--A0A1A8VMW6
+|  |                              |  |        |           |  |     +--|
+|  |                              |  |        |           |  |        |  +**A0A1C3KQ77
+|  |                              |  |        |           |  |        +--|
+|  |                              |  |        |           |  |           +**A0A1A8YPA3
+|  |                              |  |        |           +--|
+|  |                              |  |        |              |  +--A0A1J1GXQ1
+|  |                              |  |        |              +--|
+|  |                              |  |        |                 +--A0A1J1H2N9
+|  |                              |  |     +--|
+|  |                              |  |     |  +-------Q84527
+|  |                              |  |  +--|
+|  |                              |  |  |  |                                +--A0A4R2JAR7
+|  |                              |  |  |  |                             +--|
+|  |                              |  |  |  |                             |  |     +**UPI00161B2541
+|  |                              |  |  |  |                             |  |  +--|
+|  |                              |  |  |  |                             |  |  |  +**A0A840IRI3
+|  |                              |  |  |  |                             |  +--|
+|  |                              |  |  |  |                             |     |     +**UPI000B85F38C
+|  |                              |  |  |  |                             |     |  +--|
+|  |                              |  |  |  |                             |     |  |  +**A0A1H8XGU0
+|  |                              |  |  |  |                             |     +--|
+|  |                              |  |  |  |                             |        |  +--A0A8G0DY54
+|  |                              |  |  |  |                             |        +--|
+|  |                              |  |  |  |                             |           +--A0A974Z9W3
+|  |                              |  |  |  |                          +--|
+|  |                              |  |  |  |                          |  |           +**A0A428YTQ9
+|  |                              |  |  |  |                          |  |        +--|
+|  |                              |  |  |  |                          |  |        |  |  +**UPI000B140B54
+|  |                              |  |  |  |                          |  |        |  +**|
+|  |                              |  |  |  |                          |  |        |     |     +**UPI00068B28A7
+|  |                              |  |  |  |                          |  |        |     |  +--|
+|  |                              |  |  |  |                          |  |        |     |  |  +**UPI0007C46A25
+|  |                              |  |  |  |                          |  |        |     +--|
+|  |                              |  |  |  |                          |  |        |        |  +**A0A1W2EJG6
+|  |                              |  |  |  |                          |  |        |        +--|
+|  |                              |  |  |  |                          |  |        |           +**UPI0009FBE781
+|  |                              |  |  |  |                          |  |     +--|
+|  |                              |  |  |  |                          |  |     |  |        +**UPI00268D0094
+|  |                              |  |  |  |                          |  |     |  |     +--|
+|  |                              |  |  |  |                          |  |     |  |     |  +**A0A1V2P5S9
+|  |                              |  |  |  |                          |  |     |  |  +--|
+|  |                              |  |  |  |                          |  |     |  |  |  |  +**A0A0N9IDG2
+|  |                              |  |  |  |                          |  |     |  |  |  +--|
+|  |                              |  |  |  |                          |  |     |  |  |     +**UPI0009F99147
+|  |                              |  |  |  |                          |  |     |  +--|
+|  |                              |  |  |  |                          |  |     |     |     +**UPI0007C7B459
+|  |                              |  |  |  |                          |  |     |     |  +**|
+|  |                              |  |  |  |                          |  |     |     |  |  +**UPI0006960043
+|  |                              |  |  |  |                          |  |     |     +--|
+|  |                              |  |  |  |                          |  |     |        +**A0A0K3B4D9
+|  |                              |  |  |  |                          |  |  +--|
+|  |                              |  |  |  |                          |  |  |  |  +**UPI001564A819
+|  |                              |  |  |  |                          |  |  |  +--|
+|  |                              |  |  |  |                          |  |  |     +**UPI001C26DFB4
+|  |                              |  |  |  |                          |  +--|
+|  |                              |  |  |  |                          |     |  +**A0ABS4TJG5
+|  |                              |  |  |  |                          |     +--|
+|  |                              |  |  |  |                          |        +**UPI001AE6D9F8
+|  |                              |  |  |  |                       +--|
+|  |                              |  |  |  |                       |  |                          +**UPI0007C4E7B4
+|  |                              |  |  |  |                       |  |                       +--|
+|  |                              |  |  |  |                       |  |                       |  +**UPI0006900420
+|  |                              |  |  |  |                       |  |                    +**|
+|  |                              |  |  |  |                       |  |                    |  |  +**UPI0003A47673
+|  |                              |  |  |  |                       |  |                    |  +--|
+|  |                              |  |  |  |                       |  |                    |     +**UPI000685DF3D
+|  |                              |  |  |  |                       |  |                 +--|
+|  |                              |  |  |  |                       |  |                 |  |  +--UPI0030B3CBF2
+|  |                              |  |  |  |                       |  |                 |  +--|
+|  |                              |  |  |  |                       |  |                 |     +--UPI001F9BFCB1
+|  |                              |  |  |  |                       |  |              +--|
+|  |                              |  |  |  |                       |  |              |  +--UPI001070221A
+|  |                              |  |  |  |                       |  |           +--|
+|  |                              |  |  |  |                       |  |           |  |           +**D9VBH0
+|  |                              |  |  |  |                       |  |           |  |        +**|
+|  |                              |  |  |  |                       |  |           |  |        |  |  +**A0A2K8LNJ3
+|  |                              |  |  |  |                       |  |           |  |        |  +**|
+|  |                              |  |  |  |                       |  |           |  |        |     +--UPI00256FE547
+|  |                              |  |  |  |                       |  |           |  |     +--|
+|  |                              |  |  |  |                       |  |           |  |     |  +--UPI0018F8B29C
+|  |                              |  |  |  |                       |  |           |  |  +--|
+|  |                              |  |  |  |                       |  |           |  |  |  |  +**UPI001C721CE1
+|  |                              |  |  |  |                       |  |           |  |  |  +--|
+|  |                              |  |  |  |                       |  |           |  |  |     +**A0A7W3VY89
+|  |                              |  |  |  |                       |  |           |  +--|
+|  |                              |  |  |  |                       |  |           |     |  +**A0ABX0BYM8
+|  |                              |  |  |  |                       |  |           |     +--|
+|  |                              |  |  |  |                       |  |           |        +**A0A178WWK5
+|  |                              |  |  |  |                       |  |        +--|
+|  |                              |  |  |  |                       |  |        |  |  +**UPI000688CEE6
+|  |                              |  |  |  |                       |  |        |  +--|
+|  |                              |  |  |  |                       |  |        |     +**UPI00039C5750
+|  |                              |  |  |  |                       |  |     +--|
+|  |                              |  |  |  |                       |  |     |  |  +--UPI003370CFEE
+|  |                              |  |  |  |                       |  |     |  +--|
+|  |                              |  |  |  |                       |  |     |     |  +**UPI001ABF7924
+|  |                              |  |  |  |                       |  |     |     +--|
+|  |                              |  |  |  |                       |  |     |        +**UPI000E227C3A
+|  |                              |  |  |  |                       |  |  +--|
+|  |                              |  |  |  |                       |  |  |  |     +**A0A2N3WC07
+|  |                              |  |  |  |                       |  |  |  |  +--|
+|  |                              |  |  |  |                       |  |  |  |  |  +**UPI003A5236E8
+|  |                              |  |  |  |                       |  |  |  +--|
+|  |                              |  |  |  |                       |  |  |     |  +**A0A8E1W7I6
+|  |                              |  |  |  |                       |  |  |     +--|
+|  |                              |  |  |  |                       |  |  |        +**UPI001C81539F
+|  |                              |  |  |  |                       |  +--|
+|  |                              |  |  |  |                       |     |  +**UPI00036BF155
+|  |                              |  |  |  |                       |     +--|
+|  |                              |  |  |  |                       |        +**UPI0003A6B286
+|  |                              |  |  |  |                    +--|
+|  |                              |  |  |  |                    |  |  +**UPI00068EDC01
+|  |                              |  |  |  |                    |  +--|
+|  |                              |  |  |  |                    |     +**UPI0005270716
+|  |                              |  |  |  |               +----|
+|  |                              |  |  |  |               |    |  +----UPI004803C50C
+|  |                              |  |  |  |               |    +--|
+|  |                              |  |  |  |               |       |  +**UPI0026B9519D
+|  |                              |  |  |  |               |       +--|
+|  |                              |  |  |  |               |          +**A0A4Q7JAE6
+|  |                              |  |  |  |            +--|
+|  |                              |  |  |  |            |  +-------A0ACG4DQ57
+|  |                              |  |  |  |         +--|
+|  |                              |  |  |  |         |  +------------A0A2E3ETT7
+|  |                              |  |  |  |      +--|
+|  |                              |  |  |  |      |  |                                 +--Q9SI64
+|  |                              |  |  |  |      |  |                          +------|
+|  |                              |  |  |  |      |  |                          |      +--O23141
+|  |                              |  |  |  |      |  |     +--------------------|
+|  |                              |  |  |  |      |  |     |                    +-----P21170
+|  |                              |  |  |  |      |  |  +--|
+|  |                              |  |  |  |      |  |  |  |              +-----P00861
+|  |                              |  |  |  |      |  |  |  |         +----|
+|  |                              |  |  |  |      |  |  |  |         |    |           +--UPI00249615BA
+|  |                              |  |  |  |      |  |  |  |         |    +-----------|
+|  |                              |  |  |  |      |  |  |  |         |                +--UPI00172E381D
+|  |                              |  |  |  |      |  |  |  |      +--|
+|  |                              |  |  |  |      |  |  |  |      |  +--------------UPI0016D2107E
+|  |                              |  |  |  |      |  |  |  +------|
+|  |                              |  |  |  |      |  |  |         |           +--Q949X7
+|  |                              |  |  |  |      |  |  |         |  +--------|
+|  |                              |  |  |  |      |  |  |         |  |        |  +--UPI0021C4D23B
+|  |                              |  |  |  |      |  |  |         |  |        +--|
+|  |                              |  |  |  |      |  |  |         |  |           +--UPI000D836759
+|  |                              |  |  |  |      |  |  |         +--|
+|  |                              |  |  |  |      |  |  |            |         +-----UPI0021C4D74F
+|  |                              |  |  |  |      |  |  |            +---------|
+|  |                              |  |  |  |      |  |  |                      +------UPI000D81CFB8
+|  |                              |  |  |  |      |  +--|
+|  |                              |  |  |  |      |     +------------------------------------A8FNH9
+|  |                              |  |  |  |  +---|
+|  |                              |  |  |  |  |   +---------O50657
+|  |                              |  |  |  +--|
+|  |                              |  |  |     |  +----------------A0A7S1KLJ4
+|  |                              |  |  |     +--|
+|  |                              |  |  |        |                            +--A0A9C7PQ51
+|  |                              |  |  |        |                         +--|
+|  |                              |  |  |        |                         |  +**A0A9C7PSW2
+|  |                              |  |  |        |                      +--|
+|  |                              |  |  |        |                      |  |  +**UPI00207E5336
+|  |                              |  |  |        |                      |  +--|
+|  |                              |  |  |        |                      |     +**M2YAF1
+|  |                              |  |  |        |      +---------------|
+|  |                              |  |  |        |      |               +--A0AAV9I966
+|  |                              |  |  |        |   +--|
+|  |                              |  |  |        |   |  |               +--A0AAV8UZF7
+|  |                              |  |  |        |   |  +---------------|
+|  |                              |  |  |        |   |                  +--UPI0017429AE9
+|  |                              |  |  |        +---|
+|  |                              |  |  |            |               +------UPI00403B59D6
+|  |                              |  |  |            |     +---------|
+|  |                              |  |  |            |     |         +----------A0A2V3IZY9
+|  |                              |  |  |            +-----|
+|  |                              |  |  |                  |        +---A0A1X6PGY4
+|  |                              |  |  |                  +--------|
+|  |                              |  |  |                           |  +--UPI003E63B0D5
+|  |                              |  |  |                           +--|
+|  |                              |  |  |                              +--A0ACC3CDY0
+|  |                              |  +--|
+|  |                              |     |     +--UPI0049530031
+|  |                              |     +-----|
+|  |                              |           +-------UPI004952E73C
+|  |                           +--|
+|  |                           |  |  +-----A0A6T0RWN7
+|  |                           |  +--|
+|  |                           |     |  +--------UPI001738FFC2
+|  |                           |     +--|
+|  |                           |        +-----UPI0016CBA8E8
+|  |                        +--|
+|  |                        |  |    +**A0A0G4EYD2
+|  |                        |  +----|
+|  |                        |       +**UPI0022FB4D1A
+|  |                    +---|
+|  |                    |   |  +------A0ABQ7JEA1
+|  |                    |   +--|
+|  |                    |      +-----A0A0G4F124
+|  |                 +--|
+|  |                 |  +--A0A6V4AY69
+|  |              +--|
+|  |              |  +--A0A6U9YNS9
+|  |           +--|
+|  |           |  +--A0A6T5GM14
+|  |        +--|
+|  |        |  |        +--A0A6U5ELH5
+|  |        |  |     +--|
+|  |        |  |     |  +--A0A7S1AKA3
+|  |        |  |  +--|
+|  |        |  |  |  |        +**A0A6U5S121
+|  |        |  |  |  |     +--|
+|  |        |  |  |  |     |  +**A0A6U5S5N9
+|  |        |  |  |  |  +--|
+|  |        |  |  |  |  |  +--A0A6V5L487
+|  |        |  |  |  +**|
+|  |        |  |  |     +--A0A6V4UHU9
+|  |        |  +--|
+|  |        |     |                 +**UPI0016E0294D
+|  |        |     |              +--|
+|  |        |     |              |  +**UPI00172DB5E3
+|  |        |     |           +--|
+|  |        |     |           |  |     +**UPI0017090670
+|  |        |     |           |  |  +**|
+|  |        |     |           |  |  |  +--UPI0016F85706
+|  |        |     |           |  +--|
+|  |        |     |           |     +--UPI00172BB759
+|  |        |     |        +--|
+|  |        |     |        |  |     +--UPI0016C1D230
+|  |        |     |        |  |  +--|
+|  |        |     |        |  |  |  |  +--UPI0016C6736F
+|  |        |     |        |  |  |  +--|
+|  |        |     |        |  |  |     +--UPI001700BF28
+|  |        |     |        |  +--|
+|  |        |     |        |     |     +**UPI0016D425BA
+|  |        |     |        |     |  +--|
+|  |        |     |        |     |  |  +**UPI0016FF88B7
+|  |        |     |        |     +--|
+|  |        |     |        |        |  +**UPI001718F1CD
+|  |        |     |        |        +--|
+|  |        |     |        |           +**UPI0016E00446
+|  |        |     |     +--|
+|  |        |     |     |  +--UPI0016E04C1C
+|  |        |     |  +--|
+|  |        |     |  |  +--A0A6T3UGG9
+|  |        |     +--|
+|  |        |        |     +--A0A6T3RBZ4
+|  |        |        |  +--|
+|  |        |        |  |  +--A0A6U9NGK1
+|  |        |        +--|
+|  |        |           |     +--UPI001701775D
+|  |        |           |  +--|
+|  |        |           |  |  +--UPI0016D6B8ED
+|  |        |           +--|
+|  |        |              +--UPI001AB91350
+|  |     +--|
+|  |     |  +--A0A6U6QKT5
+|  |  +--|
+|  |  |  +-------A0A6T2WKT0
+|  +--|
+|     +--A0A6T3X7A1
+|
++--A0A6T3U287
+
+Tree in newick format:
+
+(A0A6T9JEL0:0.1081802702,((A0A6T1MV08:0.0000011077,A0A6T1MYB6:0.0000011077):0.1279771321,((((((((((((((((((((((((A0A6T3TK94:0.0000025933,(UPI00196EE42E:0.0000011077,(A0A6U2E738:0.0000011077,A0A7S0KUD0:0.0000011077):0.0142546396):0.0000011077):0.0057478768,C1E5E7:0.0056176745):0.0028714408,A0A6U0QXM9:0.0172840303):0.0904275028,UPI001AB276C2:0.0448839235):0.0748479918,A0A6T4GYH0:0.2249931667):0.0749645864,((((A0A6U3FW60:0.0000011077,A0A7S0SHS1:0.0000011077):0.0000011077,UPI0022F665C1:0.0000011077):0.1072580334,A0A6U0DZB1:0.0973461153):0.0106478243,(A0A7R9TNK0:0.0000011077,C1MNA9:0.0000011077):0.0886029355):0.1269763866):0.3489279970,((A0A6U1YT63:0.3401829573,((A0AAE0FQH6:0.3716606331,((A0A6V2XV37:0.0000011077,A0A6V2XUL8:0.0000011077):0.2579825608,UPI001A872EF3:0.5123310040):0.1017487894):0.0439911092,UPI0022FCFCE2:0.2607091650):0.1261522920):0.0590077449,(A0A6T6TE00:0.4009957286,A0A6U0PMV0:0.6220163055):0.0600609319):0.1119102233):0.0919616911,(((((A0AAW1T1C3:0.0600417907,A0AAW1RFQ0:0.1068480122):0.3536333532,((((A0ACE1S3P2:0.0239393662,(UPI0041CE4EE6:0.0123830289,A0A8J9S1S8:0.0278832166):0.0151855739):0.0405853964,A0ABR2Z651:0.0893186640):0.1254281080,(A0AAV1HSQ3:0.0877029829,A0ABP1FZH3:0.0885954579):0.1313632425):0.1424164585,A0AAW1QKD7:0.2118411203):0.0813047912):0.0502279071,((UPI00256AEE67:0.5064498400,(A0AAW1PV56:0.2701543145,((UPI003FA50ABC:0.0461099076,(UPI003871A089:0.0000011077,UPI0038720A48:0.0055516203):0.0233236531):0.0478102601,((UPI0032F171AD:0.0000011077,UPI003EF4DE17:0.2608249193):0.0215483074,((UPI0032FB0F5E:0.0000011077,A0A5J4Y8F2:0.0000011077):0.0129413158,(UPI0033022BC4:0.0000011077,UPI003EFAEB2A:0.0000011077):0.0124733084):0.0019267578):0.0266987791):0.3504593182):0.0270004345):0.0062892447,A0AAW1PYA1:0.2795051439):0.0600465080):0.0549394881,((((((A0A3M7KV61:0.0039577012,A0A087SFF4:0.0000011077):0.0039473156,UPI003DED54FA:0.0000011077):0.0000025933,A0ACS3USW8:0.0066075761):0.2677329539,A0AAD9ING6:0.1392393114):0.4308471402,((((A0AAD5H3G8:0.0186134268,A0A2P6TST6:0.0082247354):0.1088370144,((((A0ACF8QCP6:0.0080120048,A0A9D4Z1M3:0.0124130572):0.1232062818,UPI003A817EFF:0.0215951759):0.0214095128,A0ACF7VFR7:0.0280605397):0.0235527778,A0A2P6V5T4:0.0932028478):0.0060141069):0.1354059258,UPI003E326C11:1.0952330685):0.0552310132,((A0A8T2HKV0:0.0000011077,A0A8T2HQ82:0.0000011077):0.1359743410,(A0A7S1GH73:0.0042013545,UPI0030877445:0.0042139525):0.2829346001):0.1203594604):0.0864161586):0.1025079654,((A0A6T8QRB2:0.3505621839,A0A061RZV3:0.2117896667):0.1564095448,(A0A6U1H0L7:0.1424031234,A0A6V1UPV8:0.1767907929):0.1331420958):0.3334629385):0.0269230884):0.1606703921,A0A6U9SDW3:0.4604168655):0.0900114768):0.0000022484,((UPI0019713C57:0.1739529079,((A0A5B8MZ45:0.0000011077,A0A7S2SYH4:0.0000011077):0.1135850838,((UPI003D4E3111:0.0000011077,UPI003D44361E:0.0000011077):0.0048414392,A0A7S3CEE4:0.0138279969):0.2010984571):0.0846460118):0.2729007338,((A0ACT2CGQ9:0.0000011077,UPI003D3B712B:0.0027344533):0.0000011077,A0A830HJR7:0.0000011077):0.8220610377):0.1797623572):0.0944121253,(((((((A0A9D4ZGS2:0.0540891364,(UPI0026F5908A:0.0135874515,UPI00270145B2:0.0169477384):0.0419796789):0.0406739090,(A0A8T2T887:0.0000011077,A0A8T2TAW1:0.0000011077):0.1191986019):0.0551000858,(A0A8T2V5S6:0.0000011077,A0A8T2V9N7:0.0000011077):0.0944525052):0.2088758567,((UPI003E849B82:0.0083677782,UPI003E84D60F:0.0353293591):0.2585742039,((UPI00465AA030:0.0258607116,(A0AAF6ASZ4:0.0000011077,A0A176VBL3:0.0000011077):0.0303178729):0.0970006631,((A0ABD1ZJ46:0.0375399049,A0ABD1ZJA7:0.0128627348):0.0428064915,(A0ABD3ICE8:0.0000011077,A0ABD3ICG1:0.0055298497):0.0824337112):0.0588623226):0.1803719595):0.0697352853):0.0582114319,(UPI000D1C7E6E:0.0000031787,UPI000D1C7A16:0.0117219094):0.2945421820):0.1549285792,(((((UPI00256B0A12:0.0056510815,(UPI00255E298F:0.0000011077,UPI002567789E:0.0000011077):0.0028277062):0.0028228267,UPI00256CCA27:0.0172460139):0.0028719647,(UPI0025662740:0.0000011077,UPI00255D987A:0.0028203015):0.0056151068):0.0034704467,UPI00256BD7B6:0.0054143305):0.0236739052,A0A9P3J9N9:0.0363251319):0.4315813096):0.1050601699,A0A1Y1HLG4:0.3767953641):0.0714678001):0.0442659446,(P93351:0.4733414070,A0A8F1NN86:0.4811745381):0.1524323262):0.2803981396,((((UPI0034ACD96C:1.6155410361,UPI000D9E831A:0.8531487486):0.0000030761,(UPI0021C4CABB:0.3723930449,UPI0021C4E8AD:0.3255379984):0.3691536411):0.2086359802,P08432:0.7879397602):0.0408263289,((UPI001702386F:0.0000011077,UPI00171E2F90:0.0000011077):0.0637249475,(UPI0019748BC5:0.0266486749,UPI0024983FC5:0.0190759281):0.0000029744):0.8477677675):0.0370977195):0.0606503830,((P11926:0.1094835634,P07805:0.3445071317):0.1031676764,(O14977:0.5135991874,Q96A70:0.4701121938):0.0737618489):0.4012640517):0.0305067470,((((UPI003EC9801A:0.2767030501,((A0A653H4L8:0.0646664354,A0A8C9GKE0:0.2511181467):0.1264577478,((((((A0A2P9C306:0.0109439117,((A0A2P9CQE3:0.0000011077,A0A151LL77:0.0027375470):0.0000011077,A0A2P9C2V6:0.0027354839):0.0027643783):0.0151927914,A0A2P9D8D3:0.0185094457):0.0165809790,((((((Q9Y1L5:0.0054470473,A0A024W5H0:0.0278389202):0.0000011077,Q9U8D4:0.0000011077):0.0000011077,W7JXH5:0.0027210987):0.0000011077,Q8IJ77:0.0000011077):0.0054898826,A0A2P9BEZ8:0.0000011077):0.0054647896,((A0A060RYU4:0.0000011077,A0A2P9DG25:0.0000011077):0.0000025933,A0A151LFN8:0.0054464426):0.0138070678):0.0000032220):0.0197541382,A0A2P9GLB6:0.0423697894):0.1279965140,((((A0A509AGS9:0.0000011077,A0A0Y9UXV6:0.0027123608):0.0000011077,Q4YQC2:0.0406997534):0.0184547056,(Q7RFF2:0.0000011077,V7PHE3:0.0000011077):0.0090899450):0.0297909405,(((A0A4V0K3R1:0.0000011077,(A0A1D3LHJ9:0.0027428840,A0A1C6XH34:0.0000011077):0.0000011077):0.0168766707,(((A0A6V7SLE9:0.0025006388,W7AE04:0.0029456371):0.0100879584,A0A081ICA4:0.0523293090):0.0024206918,A0A6V7RZD7:0.0014386411):0.0069009727):0.0029632776,A0A6V7RYC3:0.0051074099):0.0638506036):0.1470789243):0.0216303183,(((A0ACB9Y8J1:0.0000011077,A0A1A8VUP1:0.0000011077):0.0757736163,(((((A0A1B1DW15:0.0139852912,A0A384LE31:0.0329470082):0.0191589754,((A0A0D9QIT5:0.0366378553,(A0A8S4HHB4:0.0000011077,A5KDQ6:0.0000011077):0.0441550809):0.0097102703,W7A4D8:0.0248511734):0.0052525899):0.0228942669,K6V8T8:0.0461094299):0.0463298947,A0A1Y1JBX6:0.0371826994):0.0403237721,((A0A1D3TG90:0.0000011077,A0A1A8VMW6:0.0669537849):0.0062859301,(A0A1C3KQ77:0.0000011077,A0A1A8YPA3:0.0000011077):0.0190424078):0.0775731538):0.0037888595):0.0262239833,(A0A1J1GXQ1:0.0385070211,A0A1J1H2N9:0.0620572444):0.0827000109):0.0229140898):0.0382281481):0.1742765632):0.6489186740,Q84527:0.8287082563):0.3655472277,((((((((((A0A4R2JAR7:0.1727709879,((UPI00161B2541:0.0000011077,A0A840IRI3:0.0000011077):0.1408482366,((UPI000B85F38C:0.0000011077,A0A1H8XGU0:0.0000011077):0.0804702471,(A0A8G0DY54:0.0831009783,A0A974Z9W3:0.0663126921):0.0128703681):0.0109894431):0.0207527697):0.0125192844,((((A0A428YTQ9:0.0000011077,(UPI000B140B54:0.0000011077,((UPI00068B28A7:0.0000011077,UPI0007C46A25:0.0000011077):0.0049262309,(A0A1W2EJG6:0.0000011077,UPI0009FBE781:0.0000011077):0.0049160135):0.0249937597):0.0000011077):0.0406645200,(((UPI00268D0094:0.0000011077,A0A1V2P5S9:0.0000011077):0.0553162867,(A0A0N9IDG2:0.0000011077,UPI0009F99147:0.0000011077):0.0323620243):0.0146954760,((UPI0007C7B459:0.0000011077,UPI0006960043:0.0000011077):0.0000011077,A0A0K3B4D9:0.0000011077):0.0445532210):0.0559371854):0.0094969563,(UPI001564A819:0.0000011077,UPI001C26DFB4:0.0000011077):0.0688389776):0.0469300259,(A0ABS4TJG5:0.0000011077,UPI001AE6D9F8:0.0000011077):0.0638493487):0.1633031177):0.0413165607,(((((((((UPI0007C4E7B4:0.0000011077,UPI0006900420:0.0000011077):0.0152770252,(UPI0003A47673:0.0000011077,UPI000685DF3D:0.0000011077):0.0356782862):0.0000011077,(UPI0030B3CBF2:0.0101715315,UPI001F9BFCB1:0.0202661464):0.0100101334):0.0050584271,UPI001070221A:0.0153175198):0.0139276945,((((D9VBH0:0.0000011077,(A0A2K8LNJ3:0.0000011077,UPI00256FE547:0.0050296343):0.0000011077):0.0000011077,UPI0018F8B29C:0.0054066067):0.0691314759,(UPI001C721CE1:0.0000011077,A0A7W3VY89:0.0000011077):0.0600321880):0.0174275050,(A0ABX0BYM8:0.0000011077,A0A178WWK5:0.0000011077):0.0537801824):0.0099395029):0.0112829539,(UPI000688CEE6:0.0000011077,UPI00039C5750:0.0000011077):0.1006374436):0.0122561320,(UPI003370CFEE:0.0670990289,(UPI001ABF7924:0.0000011077,UPI000E227C3A:0.0000011077):0.0389239710):0.0114081398):0.0146763275,((A0A2N3WC07:0.0000011077,UPI003A5236E8:0.0000011077):0.0197814683,(A0A8E1W7I6:0.0000011077,UPI001C81539F:0.0000011077):0.0096941601):0.0223515455):0.0652165697,(UPI00036BF155:0.0000011077,UPI0003A6B286:0.0000011077):0.1659885117):0.0829760762):0.0142028342,(UPI00068EDC01:0.0000011077,UPI0005270716:0.0000011077):0.1066102095):0.2095137275,(UPI004803C50C:0.5872426157,(UPI0026B9519D:0.0000011077,A0A4Q7JAE6:0.0000011077):0.3280778974):0.0622183892):0.5568180876,A0ACG4DQ57:0.8482805122):0.3311148569,A0A2E3ETT7:1.3461265440):0.3207896065,((((Q9SI64:0.0705168976,O23141:0.0247557247):0.7276547462,P21170:0.6302095753):2.1419074441,(((P00861:0.6820121004,(UPI00249615BA:0.0747765793,UPI00172E381D:0.2249011969):1.2576623414):0.5371927300,UPI0016D2107E:1.5970877242):0.3990653409,((Q949X7:0.2032867660,(UPI0021C4D23B:0.3419669505,UPI000D836759:0.2320921126):0.2835083322):0.9525583733,(UPI0021C4D74F:0.6608114685,UPI000D81CFB8:0.7744753306):1.0115650666):0.1214769559):0.7277965634):0.3233087967,A8FNH9:3.8425008117):0.2377067271):0.1882565990,O50657:1.0150380663):0.4394867643,(A0A7S1KLJ4:1.7553926768,(((((A0A9C7PQ51:0.0066283400,A0A9C7PSW2:0.0000011077):0.1811919659,(UPI00207E5336:0.0000011077,M2YAF1:0.0000011077):0.0876328137):0.1708492026,A0AAV9I966:0.3260605352):1.6329003127,(A0AAV8UZF7:0.0667859081,UPI0017429AE9:0.0359727748):1.6814443463):0.3196742005,((UPI00403B59D6:0.7182219047,A0A2V3IZY9:1.1459104133):1.0894469084,(A0A1X6PGY4:0.4447379480,(UPI003E63B0D5:0.0612901624,A0ACC3CDY0:0.0582829595):0.0877131917):0.9919728994):0.6999427607):0.4235888025):0.1479410610):0.0584156229):0.0806558015,(UPI0049530031:0.3277784674,UPI004952E73C:0.8801917280):0.6135206673):0.0193207018):0.0594467199,(A0A6T0RWN7:0.6231813408,(UPI001738FFC2:0.9818198882,UPI0016CBA8E8:0.6291976502):0.3119450592):0.0940558017):0.1954112563,(A0A0G4EYD2:0.0000011077,UPI0022FB4D1A:0.0000011077):0.5621663208):0.0497358306,(A0ABQ7JEA1:0.8044872894,A0A0G4F124:0.6914710003):0.0715729001):0.4261042865,A0A6V4AY69:0.3247487518):0.0724387064,A0A6U9YNS9:0.3598310747):0.1093768642,A0A6T5GM14:0.2037464443):0.0201592328,(((A0A6U5ELH5:0.3263571392,A0A7S1AKA3:0.3295943006):0.0956997963,(((A0A6U5S121:0.0000011077,A0A6U5S5N9:0.0000011077):0.2538121376,A0A6V5L487:0.0940072656):0.1216790260,A0A6V4UHU9:0.2672586301):0.0000023600):0.0546436917,((((((UPI0016E0294D:0.0000011077,UPI00172DB5E3:0.0000011077):0.0121411148,((UPI0017090670:0.0000011077,UPI0016F85706:0.0059971919):0.0000011077,UPI00172BB759:0.0060344465):0.0155450364):0.0503001750,((UPI0016C1D230:0.0255842009,(UPI0016C6736F:0.0057269690,UPI001700BF28:0.0033581457):0.0150514394):0.0742223949,((UPI0016D425BA:0.0000011077,UPI0016FF88B7:0.0000011077):0.0151354828,(UPI001718F1CD:0.0000011077,UPI0016E00446:0.0000011077):0.0126708586):0.0584004708):0.0488920159):0.1716449122,UPI0016E04C1C:0.2702381888):0.0452750275,A0A6T3UGG9:0.2063446907):0.0189035509,((A0A6T3RBZ4:0.2343788041,A0A6U9NGK1:0.2499985831):0.0084957568,((UPI001701775D:0.0279448689,UPI0016D6B8ED:0.0909994836):0.1069879500,UPI001AB91350:0.1925526913):0.1482696795):0.0863870175):0.0440209073):0.0426695134):0.0178311085,A0A6U6QKT5:0.3460944630):0.1215591562,A0A6T2WKT0:0.8773265327):0.0253218268,A0A6T3X7A1:0.1497304042):0.0837658760):0.0215640346,A0A6T3U287:0.1074766138);
+
+
+USER TREES
+----------
+
+See autest.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1  -70308.6156       0    0.53 +  0.531 +      1 +     0.529 +    0.536 + 
+  2 -70310.30144  1.6858    0.47 +  0.469 +  0.469 +     0.471 +    0.464 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t autest.treefile -m "Q.pfam+R6{0.113468,0.14729,0.220966,0.324555,0.235035,0.608931,0.185661,1.17285,0.194828,1.93667,0.0500416,3.46474}" --length 365
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s aln.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s aln.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 06:39:35 2026
+Total CPU time used: 228 seconds (0h:3m:47s)
+Total wall-clock time used: 121 seconds (0h:2m:1s)
+

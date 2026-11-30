@@ -1,0 +1,26 @@
+{
+ "caption": [
+  {
+   "text": "Schematic comparison of metabolism between <i>Chromera</i>, <i>Vitrella</i>, and selected species from Apicomplexa. Phyletic patterns for conservation of metabolic function are color-coded as shown in the panel on the right. A key for the abbreviations and the details of each enzymatic reaction are found in <a href=\"#app2\">Appendix 2</a> and <a href=\"#SD3-data\">Figure 2—source data 1</a>.",
+   "type": "paragraph"
+  }
+ ],
+ "doi": "10.7554/eLife.06974.011",
+ "id": "fig2s3",
+ "image": {
+  "alt": "",
+  "uri": "https://iiif.elifesciences.org/lax/06974%2Felife-06974-fig2-figsupp3-v1.tif",
+  "size": {
+   "width": 3890,
+   "height": 3157
+  },
+  "source": {
+   "mediaType": "image/jpeg",
+   "uri": "https://iiif.elifesciences.org/lax/06974%2Felife-06974-fig2-figsupp3-v1.tif/full/full/0/default.jpg",
+   "filename": "elife-06974-fig2-figsupp3-v1.jpg"
+  }
+ },
+ "label": "Figure 2—figure supplement 3",
+ "title": "Summary of metabolic pathways based on KEGG Assignments.",
+ "type": "image"
+}

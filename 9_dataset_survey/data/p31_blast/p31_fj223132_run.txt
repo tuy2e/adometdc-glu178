@@ -1,0 +1,16 @@
+record: FJ223132.1 1861 bp DNA | Grateloupia imbricata ornithine decarboxylase (ODC) gene, complete cds
+organism: Prionitis imbricata | taxonomy: Eukaryota; Rhodophyta; Florideophyceae; Rhodymeniophycidae; Halymeniales; Halymeniaceae; Prionitis
+gene: [<92:>1465](+) | mRNA: join{[<92:368](+), [478:>1465](+)} | CDS: join{[92:368](+), [478:1465](+)}
+CDS nt: 1263 | exons: [(93, 368), (479, 1465)]
+translation qualifier: 420 aa | our translation: 420 aa, ends with stop: True | identical: True
+upstream of ATG: 92 nt in the clone; in-frame translation: CWQALPPSSGTVSLRR*LVASSAVLSTYNR  (stops: 1)
+downstream of stop: 396 nt
+hmmscan FJ223132_ACO40487 (420 aa): PF02784 Orn_Arg_deC_N 10-250 E=2.06e-75; PF00278 Orn_DAP_Arg_deC 28-350 E=9.80e-17
+hmmscan control_A0A2V3IZY9 (730 aa): PF01536 SAM_decarbox 24-347 E=2.55e-81; PF00278 Orn_DAP_Arg_deC 81-706 E=1.56e-08; PF02784 Orn_Arg_deC_N 404-505 E=3.42e-04
+SW FJ223132 vs human ODC P11926: 44.1 % identity, FJ 22-375 on human ODC P11926 59-410 (ref length 461), score 709
+SW FJ223132 vs A0A2V3IZY9 fusion: 24.0 % identity, FJ 29-362 on A0A2V3IZY9 fusion 426-717 (ref length 730), score 127
+human ODC K69 aligns to FJ223132 K32
+human ODC C360 aligns to FJ223132 C323
+human ODC 1-60: MNNFGNEEFDCHFLDEGFTAKDILDQKINEVSSSDDKDAFYVADLGDILKKHLRWLKALP
+FJ223132 1-40:  MAANYLWVRSALLSLQAFTEKMPRVRPFYAVKCNPDPVML
+FJ223132 last 40: SWEHSVAMLRKGADKDNPALQAPEHHLCFVADLHDLESIC | human ODC last 60: RPTIYYVMSGPAWQLMQQFQNPDFPPEVEEQDASTLPVSCAWESGMKRHRAACASASINV

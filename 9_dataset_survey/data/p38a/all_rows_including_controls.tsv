@@ -1,0 +1,13 @@
+protein	description	source	length	identity_to_query_pct	aligned_cols_to_query	full_SW_score_to_query	ODC_part_identity_pct	planted_distinct_5mers	rank_best	rank_worst	would_be_aligned_by_p27	planted_window_SW	threshold_SW	CALLED
+A0A2V3IZY9	POSITIVE CONTROL: the query itself (G. chorda fusion)	p10 cache	730	100.0	730	3851.0	100.0	723	1	1	True	3851.0	96.0	True
+UPI00403BC8E0	Agarophyton chilense AdoMetDC-ODC fusion	p10 cache	721	46.9	683	1410.0	43.3	41	1	1	True	1410.0	96.0	True
+UPI00403B59D6	Gracilaria gracilis AdoMetDC-ODC fusion	p10 cache	757	45.7	687	1324.0	40.4	35	1	1	True	1324.0	96.0	True
+P07805	ODC, Trypanosoma brucei	references	423	29.7	323	134.0	29.7	4	4240	7348	False	134.0	96.0	False
+O50657	lysine/ornithine decarboxylase, Selenomonas ruminantium	extra_refs	393	29.0	293	119.0	29.0	0			False	0	96.0	False
+P11926	ODC, human	references	461	28.6	287	141.0	28.6	0			False	0	96.0	False
+A0A2V3IYX3	G. chorda standalone ODC-family (also native in this genome, NBIV01000025.1)	p17	433	28.0	50	54.0	28.0	0			False	0	96.0	False
+A0A9C7PSP6	Galdieria partita standalone ODC	p17	540	27.9	305	110.0	27.9	3	7348	12660	False	50.0	96.0	False
+A0A9C7Q3X8	Galdieria partita standalone ODC	p17	515	27.7	307	121.0	27.7	3	7348	12660	False	53.0	96.0	False
+P93351	ODC 1B, tobacco	references	433	25.9	293	137.0	25.9	4	4240	7348	False	137.0	96.0	False
+P08432	ODC, yeast	references	466	25.2	326	98.0	25.2	3	7348	12660	False	58.0	96.0	False
+P00558	NEGATIVE CONTROL: human phosphoglycerate kinase 1 (not a decarboxylase)	UniProt	417	24.0	96	40.0	24.0	0			False	0	96.0	False

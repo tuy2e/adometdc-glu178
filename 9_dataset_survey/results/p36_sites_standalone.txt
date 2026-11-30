@@ -1,0 +1,25 @@
+reference P11926 site check OK: KHSGEPGRYDCDY
+
+species	uniparc	len	SW_vs_ODC	%id_ODC	SW_vs_DAPDC	%id_DAPDC	family	K69	H197	S200	G237	E274	P275	G276	R277	Y331	D332	C360	D361	Y389
+Gracilaria_gracilis	UPI00403B609F	443	183	23.5	265	27.4	DAPDC	K	H	S	G	E	F	G	R	K	G	C	F	Y
+Gracilaria_gracilis	UPI00403B5169	427	213	24.2	351	28.2	DAPDC	K	H	S	G	E	P	G	R	Y	D	C	E	Y
+Gracilaria_gracilis	UPI00403B51E9	416	676	41.0	134	21.1	ODC	K	H	S	G	E	P	G	R	L	K	L	D	Y
+Agarophyton_chilense	UPI00403B5D48	475	226	25.1	354	28.7	DAPDC	K	H	S	G	E	P	G	R	Y	D	C	E	Y
+Agarophyton_chilense	UPI00403B6E29	512	167	21.9	293	28.5	DAPDC	K	H	S	G	E	F	G	R	Q	G	C	F	Y
+Agarophyton_chilense	UPI00403BE661	416	644	38.4	141	24.1	ODC	K	H	S	G	E	P	G	R	I	L	L	D	Y
+Delisea_pulchra	UPI00417B4C75	473	230	25.0	357	27.9	DAPDC	K	H	S	G	E	P	G	R	Y	D	C	E	Y
+Delisea_pulchra	UPI0041795689	447	153	23.5	282	28.4	DAPDC	K	H	S	G	E	F	G	R	L	D	C	F	Y
+Delisea_pulchra	UPI0041795210	437	645	36.7	193	24.7	ODC	K	H	S	G	E	P	G	R	L	G	R	T	Y
+Pyropia_vietnamensis	UPI003E63F2E4	492	196	25.0	353	29.2	DAPDC	K	H	S	G	E	P	G	R	Y	D	C	E	Y
+Pyropia_vietnamensis	UPI003E650F48	503	193	22.8	226	26.3	DAPDC	K	H	S	G	E	F	G	R	Q	D	C	F	Y
+Pyropia_vietnamensis	UPI003E6498BC	578	731	40.1	129	22.5	ODC	K	H	S	G	E	P	G	R	I	L	N	D	Y
+Galdieria_yellowstonensis	UPI002B3F5AB6	529	841	44.2	155	21.8	ODC	K	H	S	G	E	P	G	R	S	L	C	D	Y
+Galdieria_yellowstonensis	UPI002B368A9E	516	815	44.5	192	22.8	ODC	K	H	S	G	E	P	G	R	T	L	C	D	Y
+
+--- ODC-family calls only, K69 / C360 ---
+Gracilaria_gracilis          UPI00403B51E9  41.0%  K69 KEPT | C360 LOST (->L)
+Agarophyton_chilense         UPI00403BE661  38.4%  K69 KEPT | C360 LOST (->L)
+Delisea_pulchra              UPI0041795210  36.7%  K69 KEPT | C360 LOST (->R)
+Pyropia_vietnamensis         UPI003E6498BC  40.1%  K69 KEPT | C360 LOST (->N)
+Galdieria_yellowstonensis    UPI002B3F5AB6  44.2%  K69 KEPT | C360 KEPT
+Galdieria_yellowstonensis    UPI002B368A9E  44.5%  K69 KEPT | C360 KEPT

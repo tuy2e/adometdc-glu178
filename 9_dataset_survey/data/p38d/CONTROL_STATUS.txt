@@ -1,0 +1,5 @@
+PASSED
+PASS B: expected CONTRADICTED?, got CONTRADICTED? (quote not found in 9_dataset_survey\scripts\p27_genome_scan.py)
+PASS B: expected supported, got supported (found in 9_dataset_survey\scripts\p27_genome_scan.py)
+PASS C: expected CONTRADICTED?, got CONTRADICTED? (`adometdc_end` not in header of p10_all_fusions.tsv)
+PASS D: expected CONTRADICTED?, got CONTRADICTED? (outputs exist: results_81/q3_junction_introns.tsv, q3_genome_intron_samples.tsv, q3_assemblies.tsv, q3_proteome_scan.tsv (e.g. 9_dataset_survey\results_81\q3_junction_introns.tsv))

@@ -1,0 +1,8 @@
+reference P11926 site check OK: KHSGEPGRYDCDY
+
+species	uniparc	len	SW_vs_ODC	%id_ODC	SW_vs_DAPDC	%id_DAPDC	family	K69	H197	S200	G237	E274	P275	G276	R277	Y331	D332	C360	D361	Y389
+Gracilaria_gracilis	UPI00403B59D6	757	125	21.2	55	25.5	DAPDC	K	H	S	H	T	V	G	A	M	R	C	D	F
+Agarophyton_chilense	UPI00403BC8E0	721	162	22.7	82	24.2	DAPDC	K	D	V	G	T	V	G	T	M	G	C	D	-
+Delisea_pulchra	UPI00417AE514	856	231	22.9	85	29.5	DAPDC	R	-	-	V	D	V	S	C	M	Q	C	D	F
+
+--- ODC-family calls only, K69 / C360 ---

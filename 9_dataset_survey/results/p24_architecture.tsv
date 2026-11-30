@@ -1,0 +1,57 @@
+accession	organism	group	odc_core_call	length	afdb_version	model_matches_sequence	adometdc_domain	odc_domain	linker	pae_interdomain_mean	pae_interdomain_plddt70	pae_intra_adometdc	pae_intra_odc	gate	contact_residues_adometdc	contact_residues_odc	contact_plddt_mean	bsa_between_domains_A2	odc_contacts_mapped_to_human	odc_contacts_at_1D7K_interface	odc_chance_share	adometdc_contacts_mapped_to_1MSV	adometdc_contacts_at_1MSV_interface	adometdc_chance_share	odc_contact_positions_human	adometdc_contact_positions_1MSV
+Q8IJ77	Plasmodium falciparum	Alveolata	intact	1434	6	True	4-497	857-1434	498-856	28.51	28.02	19.03	15.63	FAIL	14	11	41.4	1140	1	1	0.194	9	0	0.059	165	66 67 84 124 186 190 223 224 249
+A0A3M7KV61	Auxenochlorella protothecoides	Viridiplantae	undetermined	806	6	True	10-342	505-806	343-504	27.39	26.82	6.58	8.15	FAIL	0	0		0								
+A0A8T2T887	Ceratopteris richardii	Viridiplantae	intact	805	6	True	2-328	439-805	329-438	26.38	26.2	5.63	4.8	FAIL	3	3	59.4	288	3	0	0.192	1	0	0.072	349 350 371	173
+A0ABD1ZJ46	Riccia fluitans	Viridiplantae	intact	858	6	True	20-349	449-858	350-448	27.29	27.19	5.64	8.16	FAIL	17	5	59.9	781	0	0	0.19	15	4	0.076		114 116 117 118 119 120 121 129 130 148 151 152 154 156 158
+A0A7S0PU70	Micromonas pusilla	Viridiplantae	intact	903	6	True	2-315	497-903	316-496	28.42	27.96	8.08	6.75	FAIL	1	1	87.3	64	1	1	0.191	1	0	0.085	363	248
+A0A8T2TAW1	Ceratopteris richardii	Viridiplantae	intact	769	6	True	2-292	403-769	293-402	28.33	28.23	5.77	4.84	FAIL	0	0		0								
+A0ABD3ICE8	Riccia sorocarpa	Viridiplantae	intact	824	6	True	20-315	413-824	316-412	24.42	23.95	5.26	8.17	FAIL	4	3	52.8	523	0	0	0.19	4	0	0.053		118 119 249 278
+A0AAF6ASZ4	Marchantia polymorpha	Viridiplantae	intact	859	6	True	20-348	447-859	349-446	27.57	27.11	5.6	8.25	FAIL	1	1	70.5	157	1	0	0.189	1	0	0.078	161	154
+A0ABD1ZJA7	Riccia fluitans	Viridiplantae	intact	857	6	True	20-349	448-857	350-447	27.73	27.38	5.66	8.44	FAIL	0	0		0								
+A0A7S2SYH4	Chloropicon primus	Viridiplantae	intact	563	6	True	1-56	198-563	57-197	27.8		7.89	3.77	FAIL	0	0		0								
+A0A8T2T5U0	Ceratopteris richardii	Viridiplantae	intact	823	6	True	20-346	457-823	347-456	26.02	25.84	5.79	4.93	FAIL	3	3	63.1	184	1	0	0.192	3	1	0.08	50	304 305 306
+A0AAD5H3G8	Chlorella ohadii	Viridiplantae	intact	824	6	True	14-301	417-824	302-416	25.75	25.18	5.79	7.89	FAIL	3	4	62.2	285	4	0	0.195	2	2	0.049	74 97 100 101	152 153
+A0AAV1HSQ3	Coccomyxa viridis	Viridiplantae	intact	835	6	True	14-321	471-835	322-470	26.13	25.92	5.81	4.9	FAIL	1	1	67.8	82	1	0	0.195	0	0	0.076	406	
+A0A176VBL3	Marchantia polymorpha subsp. ruderalis	Viridiplantae	intact	944	6	True	105-433	532-944	434-531	27.38	26.89	5.64	8.37	FAIL	1	2	67.2	133	2	0	0.189	1	1	0.078	160 161	152
+A0A7S0IK59	Micromonas pusilla	Viridiplantae	intact	948	6	True	14-361	543-948	362-542	21.37	20.47	7.9	6.48	FAIL	6	6	65.8	519	1	0	0.191	6	0	0.073	342	265 269 273 300 302 303
+A0A7S0KUD0	Micromonas pusilla	Viridiplantae	intact	949	6	True	14-361	543-949	362-542	20.85	19.81	7.74	6.37	FAIL	8	6	66.8	674	1	0	0.19	8	0	0.073	342	265 269 273 300 301 302 303 304
+A0A7S3CEE4	Chloropicon roscoffensis	Viridiplantae	intact	835	6	True	13-331	472-835	332-471	27.65	27.23	8.74	4.54	FAIL	0	0		0								
+A0A9D4Z1M3	Chlorella vulgaris	Viridiplantae	intact	885	6	True	13-340	477-885	341-476	28.06	27.72	5.86	8.15	FAIL	0	0		0								
+A0AAV9I966	Galdieria yellowstonensis	Rhodophyta	degraded	772	6	True	20-321	424-772	322-423	28.28	28.17	5.51	10.56	FAIL	3	3	44.1	257	0	0	0.225	1	1	0.058		296
+A0A1H8XGU0	Amycolatopsis saalfeldensis	Bacteria	undetermined	506	6	True	395-502	1-360	361-394	22.55	22.46	2.39	3.89	FAIL	0	0		0								
+A0A974Z9W3	Amycolatopsis sp. FDAARGOS 1241	Bacteria	undetermined	481	6	True	370-477	1-333	334-369	24.84	24.78	2.65	3.53	FAIL	0	0		0								
+A0A1V2P5S9	Actinosynnema sp. ALI-1.44	Bacteria	undetermined	487	6	True	376-483	1-334	335-375	26.84	26.82	2.48	3.48	FAIL	0	0		0								
+A0A2E3ETT7	Tistrella	Bacteria	degraded	559	6	True	19-124	190-559	125-189	26.42	26.2	2.35	6.06	FAIL	0	0		0								
+A0A4Q7JAE6	Amycolatopsis suaedae	Bacteria	undetermined	505	6	True	395-502	1-358	359-394	24.69	24.67	2.4	3.5	FAIL	0	0		0								
+A0A0G4F124	Chromera velia	Alveolata	undetermined	1041	6	True	97-413	618-1041	414-617	28.93	28.17	16.86	9.22	FAIL	1	1	68.6	70	1	1	0.195	0	0	0.027	116	
+A0A1X6PGY4	Porphyra umbilicalis	Rhodophyta	degraded	746	6	True	1-149	343-746	150-342	25.03	21.24	11.78	17.64	FAIL	8	5	64.8	544	5	5	0.189	8	0	0.0	323 330 359 360 361	243 245 252 254 256 281 283 285
+A0A8T2HKV0	Nannochloris sp. 'desiccata'	Viridiplantae	intact	848	6	True	13-306	483-848	307-482	26.9	26.75	5.4	4.49	FAIL	2	3	62.9	186	3	0	0.194	2	2	0.053	204 206 207	152 153
+A0AAW1PV56	Symbiochloris irregularis	Viridiplantae	intact	798	6	True	10-308	425-798	309-424	27.76	27.61	5.28	5.55	FAIL	3	6	68.9	343	6	0	0.196	2	0	0.052	160 161 204 205 206 250	196 197
+A0A7S1VYU5	Alexandrium catenella	Alveolata	intact	815	6	True	21-304	450-815	305-449	28.22	28.04	6.73	4.23	FAIL	2	3	85.7	130	3	2	0.191	2	1	0.05	396 398 399	131 132
+A0A7R9TNK0	Micromonas pusilla	Viridiplantae	intact	1019	6	True	25-409	610-1019	410-609	26.46	25.93	11.01	6.73	FAIL	3	6	75.5	419	6	0	0.192	2	1	0.075	156 158 173 204 206 209	301 307
+C1MNA9	Micromonas pusilla (strain CCMP1545)	Viridiplantae	intact	1019	6	True	25-409	610-1019	410-609	26.39	25.8	11.03	6.38	FAIL	4	9	68.3	510	7	0	0.191	3	1	0.072	156 158 173 204 206 209 210	298 301 307
+A0A7S0SHS1	Mantoniella antarctica	Viridiplantae	intact	992	6	True	39-396	594-992	397-593	28.29	28.26	8.92	7.52	FAIL	1	1	43.2	72	1	0	0.191	0	0	0.076	347	
+A0A8T2HQ82	Nannochloris sp. 'desiccata'	Viridiplantae	intact	890	6	True	57-348	525-890	349-524	27.22	27.11	5.31	4.45	FAIL	2	1	54.9	155	1	0	0.194	1	1	0.053	160	153
+A0A8T2V5S6	Ceratopteris richardii	Viridiplantae	intact	787	6	True	3-292	413-787	293-412	28.05	27.85	5.64	5.71	FAIL	1	1	73.6	83	1	0	0.193	1	0	0.086	160	195
+A0A8T2W6N8	Nannochloris sp. 'desiccata'	Viridiplantae	intact	848	6	True	13-306	483-848	307-482	27.09	26.96	5.21	4.48	FAIL	1	1	65.3	87	1	1	0.194	1	1	0.052	333	153
+A0A8J9S1S8	Coccomyxa sp. Obi	Viridiplantae	intact	877	6	True	15-300	509-877	301-508	27.81	27.63	5.25	5.26	FAIL	1	2	70.3	85	2	0	0.195	1	0	0.046	161 203	224
+A0A8T2V9N7	Ceratopteris richardii	Viridiplantae	intact	855	6	True	34-360	481-855	361-480	28.03	27.84	5.75	5.92	FAIL	0	0		0								
+A0A8T2V9B8	Ceratopteris richardii	Viridiplantae	intact	887	6	True	66-392	513-887	393-512	28.04	27.84	5.78	5.76	FAIL	0	0		0								
+A0AAW1QKD7	Elliptochloris bilobata	Viridiplantae	intact	780	6	True	7-296	414-780	297-413	27.42	27.28	4.9	4.51	FAIL	0	0		0								
+M2YAF1	Galdieria sulphuraria	Rhodophyta	degraded	764	6	True	20-318	421-764	319-420	26.76	26.57	5.2	10.43	FAIL	3	4	52.2	278	1	0	0.206	3	2	0.054	337	147 296 298
+A0A5J4Y8F2	unclassified Trebouxia	Viridiplantae	intact	838	6	True	13-330	462-838	331-461	27.57	27.38	5.69	5.27	FAIL	1	1	65.7	55	1	1	0.198	1	1	0.079	333	153
+A0A7S1AKA3	Noctiluca scintillans	Alveolata	intact	766	6	True	10-273	399-766	274-398	28.86	28.76	13.27	5.03	FAIL	0	0		0								
+A0A7S1GH73	Picochlorum oklahomense	Viridiplantae	undetermined	494	6	True	3-95	232-494	96-231	27.21	27.01	4.83	4.9	FAIL	0	0		0								
+A0A8T2VH64	Ceratopteris richardii	Viridiplantae	intact	757	6	True	3-262	383-757	263-382	27.89	27.67	6.37	5.5	FAIL	0	0		0								
+A0A9C7PSW2	Galdieria partita	Rhodophyta	degraded	762	6	True	19-319	434-762	320-433	27.92	27.97	4.9	9.69	FAIL	2	2	59.5	172	0	0	0.225	1	1	0.057		306
+A0A0N9IDG2	Kibdelosporangium phytohabitans	Bacteria	undetermined	516	6	True	405-512	1-268	269-404	25.78	25.65	2.54	4.03	FAIL	0	0		0								
+A0A840IRI3	Amycolatopsis jiangsuensis	Bacteria	undetermined	506	6	True	395-502	1-265	266-394	22.78	22.61	2.66	3.62	FAIL	0	0		0								
+A0A1W2EJG6	Kibdelosporangium aridum	Bacteria	undetermined	514	6	True	403-510	1-265	266-402	25.54	25.44	2.43	3.83	FAIL	0	0		0								
+A0A4R2JAR7	Actinocrispum wychmicini	Bacteria	undetermined	510	6	True	399-506	1-269	270-398	22.05	21.9	2.35	3.92	FAIL	1	1	86.4	65	1	0	0.11	0	0	0.0	78	
+A0A2N3WC07	Actinomycetes	Bacteria	undetermined	504	6	True	395-502	1-265	266-394	24.69	24.63	2.53	3.54	FAIL	0	0		0								
+A0A8E1W7I6	Amycolatopsis echigonensis	Bacteria	undetermined	506	6	True	395-502	1-265	266-394	24.17	24.06	2.68	3.78	FAIL	0	0		0								
+A0A0K3B4D9	Kibdelosporangium sp. MJ126-NF4	Bacteria	undetermined	465	6	True	354-461	1-217	218-353	27.36	27.35	2.37	2.84	FAIL	0	0		0								
+A0A428YTQ9	Actinomycetes	Bacteria	undetermined	488	6	True	377-484	1-239	240-376	26.75	26.74	2.34	2.73	FAIL	0	0		0								
+A0A178WWK5	Amycolatopsis	Bacteria	undetermined	499	6	True	388-495	1-258	259-387	22.46	22.45	2.63	3.02	FAIL	0	0		0								
+A0A7W3VY89	Amycolatopsis dendrobii	Bacteria	undetermined	506	6	True	395-502	1-265	266-394	25.95	25.93	2.57	3.49	FAIL	0	0		0								
+A0A2K8LNJ3	Amycolatopsis sp. AA4	Bacteria	undetermined	498	6	True	387-494	1-257	258-386	24.15	24.13	2.46	3.09	FAIL	0	0		0								

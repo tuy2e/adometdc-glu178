@@ -1,0 +1,180 @@
+A unver 1_reports/CLAUDE_CODE_QUEUE.md:43 [data/p10/uniparc__feature_id_PF01536_*.json] claim=<> ev=<pattern, not a file name>
+   TEXT: cache at `data/p10/uniparc__feature_id_PF01536_*.json`; Pfam spans are in `results/p10_all_fusions.tsv`.
+D CONTR 1_reports/CLAUDE_CODE_QUEUE.md:104 [scripts/q3_fusion_gene_models.py] claim=<never run> ev=<outputs exist: results_81/q3_junction_introns.tsv, q3_genome_intron_samples.tsv, q3_assemblies.tsv, q3_proteome_scan.tsv (e.g. 9_dataset_sur>
+   TEXT: **Why:** `scripts/q3_fusion_gene_models.py` was written on 17 Nov and **never run**.
+A unver 1_reports/CLAUDE_CODE_QUEUE_2.md:97 [1_reports/*.md] claim=<> ev=<pattern, not a file name>
+   TEXT: **What to run.** Go through `1_reports/*.md` and `9_dataset_survey/results/*.md`. For every statement that
+A unver 1_reports/CLAUDE_CODE_QUEUE_2.md:97 [9_dataset_survey/results/*.md] claim=<> ev=<pattern, not a file name>
+   TEXT: **What to run.** Go through `1_reports/*.md` and `9_dataset_survey/results/*.md`. For every statement that
+A CONTR 1_reports/CLAUDE_CODE_QUEUE_2.md:101 [results/p38d_claim_sweep.md] claim=<> ev=<not found in repo>
+   TEXT: **Output:** `results/p38d_claim_sweep.md`.
+A CONTR 1_reports/HANDOFF_81_double_domain.md:40 [foldtrace_calls.tsv] claim=<> ev=<not found in repo>
+   TEXT: `foldtrace_calls.tsv`, `foldseek_hits.m8`, `sites_used.tsv`, `prespecification.json`,
+A CONTR 1_reports/HANDOFF_81_double_domain.md:40 [sites_used.tsv] claim=<> ev=<not found in repo>
+   TEXT: `foldtrace_calls.tsv`, `foldseek_hits.m8`, `sites_used.tsv`, `prespecification.json`,
+A CONTR 1_reports/HANDOFF_81_double_domain.md:40 [prespecification.json] claim=<> ev=<not found in repo>
+   TEXT: `foldtrace_calls.tsv`, `foldseek_hits.m8`, `sites_used.tsv`, `prespecification.json`,
+A CONTR 1_reports/HANDOFF_81_double_domain.md:41 [aim1_settings_used.json] claim=<> ev=<not found in repo>
+   TEXT: `aim1_settings_used.json`, `REPORT.md`, `1MSV_A.pdb`.
+A CONTR 1_reports/HANDOFF_81_double_domain.md:41 [REPORT.md] claim=<> ev=<not found in repo>
+   TEXT: `aim1_settings_used.json`, `REPORT.md`, `1MSV_A.pdb`.
+A CONTR 1_reports/HANDOFF_81_double_domain.md:41 [1MSV_A.pdb] claim=<> ev=<not found in repo>
+   TEXT: `aim1_settings_used.json`, `REPORT.md`, `1MSV_A.pdb`.
+A CONTR 1_reports/HANDOFF_81_double_domain.md:48 [aim1_settings_used.json] claim=<> ev=<not found in repo>
+   TEXT: - **`aim1_settings_used.json` is LOCKED** (protocol aim1-v1.0). Do not change the
+A unver 1_reports/HANDOFF_pocket_chemistry_survey.md:66 [4_scripts/docking_*.py] claim=<> ev=<pattern, not a file name>
+   TEXT: - **Docking pilot:** `3_data/test_results/RESULTS_docking.md`, scripts `4_scripts/docking_*.py`, all files in `8_full_workspace_backup/workspace_part5_docking.zip`.
+A CONTR 1_reports/RESEARCH_LOG.md:14 [aim1_settings.json] claim=<> ev=<not found in repo>
+   TEXT: - Read-only on the GitHub repo / `aim1_settings.json` / `sites/`. No pull/push/edit unless you give a Marc command.
+A CONTR 1_reports/RESEARCH_LOG.md:40 [2_PREDICTION_worksheet.md] claim=<> ev=<not found in repo>
+   TEXT: - [ ] Refresh `7_run_prep` files (`2_PREDICTION_worksheet.md`, `5_LAB_LOG.md`, `4_note_to_Marc.md`) — still describe the OLD 1I7B/2-site plan; flagged, not edited
+A CONTR 1_reports/RESEARCH_LOG.md:40 [5_LAB_LOG.md] claim=<> ev=<not found in repo>
+   TEXT: - [ ] Refresh `7_run_prep` files (`2_PREDICTION_worksheet.md`, `5_LAB_LOG.md`, `4_note_to_Marc.md`) — still describe the OLD 1I7B/2-site plan; flagged, not edited
+A CONTR 1_reports/RESEARCH_LOG.md:40 [4_note_to_Marc.md] claim=<> ev=<not found in repo>
+   TEXT: - [ ] Refresh `7_run_prep` files (`2_PREDICTION_worksheet.md`, `5_LAB_LOG.md`, `4_note_to_Marc.md`) — still describe the OLD 1I7B/2-site plan; flagged, not edited
+A unver 1_reports/RESEARCH_LOG.md:67 [alphafold_inputs/*.fasta] claim=<> ev=<pattern, not a file name>
+   TEXT: - **Files:** `activation_interface_mapping_Bodo.md`, `AlphaFold_modeling_package.md`, `alphafold_inputs/*.fasta`
+B CONTR 1_reports/RESEARCH_LOG.md:246 [1_reports/PREREG_pocket_chemistry_measurements.md] claim=<AdoMetDC Stage 1 Test Set> ev=<quote not found in 1_reports\PREREG_pocket_chemistry_measurements.md>
+   TEXT: - ✅ **Pocket-chemistry survey, Stage 1 started (10–11 Nov).** Pre-registration (measurements + gate, fixed before any structure was measured): `1_reports/PREREG_pocket_chemistry_measurements.md`. Test-set design and the four-quadrant rationale: artifact "AdoMetDC Stage 1 Test Set". Scripts: `4_scrip
+B CONTR 1_reports/RESEARCH_LOG.md:246 [4_scripts/stage1_fetch_structures.py] claim=<AdoMetDC Stage 1 Test Set> ev=<quote not found in 4_scripts\stage1_fetch_structures.py>
+   TEXT: - ✅ **Pocket-chemistry survey, Stage 1 started (10–11 Nov).** Pre-registration (measurements + gate, fixed before any structure was measured): `1_reports/PREREG_pocket_chemistry_measurements.md`. Test-set design and the four-quadrant rationale: artifact "AdoMetDC Stage 1 Test Set". Scripts: `4_scrip
+B CONTR 1_reports/RESEARCH_LOG.md:246 [stage1_prep.py] claim=<AdoMetDC Stage 1 Test Set> ev=<quote not found in 4_scripts\stage1_prep.py>
+   TEXT: - ✅ **Pocket-chemistry survey, Stage 1 started (10–11 Nov).** Pre-registration (measurements + gate, fixed before any structure was measured): `1_reports/PREREG_pocket_chemistry_measurements.md`. Test-set design and the four-quadrant rationale: artifact "AdoMetDC Stage 1 Test Set". Scripts: `4_scrip
+B CONTR 1_reports/RESEARCH_LOG.md:246 [stage1_measure.py] claim=<AdoMetDC Stage 1 Test Set> ev=<quote not found in 4_scripts\stage1_measure.py>
+   TEXT: - ✅ **Pocket-chemistry survey, Stage 1 started (10–11 Nov).** Pre-registration (measurements + gate, fixed before any structure was measured): `1_reports/PREREG_pocket_chemistry_measurements.md`. Test-set design and the four-quadrant rationale: artifact "AdoMetDC Stage 1 Test Set". Scripts: `4_scrip
+B CONTR 1_reports/RESEARCH_LOG.md:246 [stage1_charge_control.py] claim=<AdoMetDC Stage 1 Test Set> ev=<quote not found in 4_scripts\stage1_charge_control.py>
+   TEXT: - ✅ **Pocket-chemistry survey, Stage 1 started (10–11 Nov).** Pre-registration (measurements + gate, fixed before any structure was measured): `1_reports/PREREG_pocket_chemistry_measurements.md`. Test-set design and the four-quadrant rationale: artifact "AdoMetDC Stage 1 Test Set". Scripts: `4_scrip
+A CONTR 1_reports/RESEARCH_LOG.md:280 [aim1_settings_used.json] claim=<> ev=<not found in repo>
+   TEXT: **Scope change (15 Nov, Tui's call):** stop building on the single Glu178 hypothesis and survey all 1,000 hits with no prior. Work lives in `9_dataset_survey/` (scripts `p1`–`p8`, results in `results/`, script table in `9_dataset_survey/README.md`). Marc's `aim1_settings_used.json` untouched through
+D CONTR 1_reports/RESEARCH_LOG.md:310 [scripts/q3_fusion_gene_models.py] claim=<has not been run> ev=<outputs exist: results_81/q3_junction_introns.tsv, q3_genome_intron_samples.tsv, q3_assemblies.tsv, q3_proteome_scan.tsv (e.g. 9_dataset_sur>
+   TEXT: - ⚠️ **Not proof.** A merge can also convert intergenic DNA into predicted *exons*, leaving normal-sized introns between them. The genome-level version of this check (junction intron vs 400 random genes from the same genome) is in `scripts/q3_fusion_gene_models.py` and has not been run yet.
+A unver 1_reports/RESEARCH_LOG.md:318 [results/p7_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: - File: `results/trackB_fusion_validation.md`, tables `results/p7_*.tsv`.
+B CONTR 1_reports/RESEARCH_LOG.md:335 [results/p31_q3_notes.md] claim=<Note: `A0A1D2AC22` was one of the three **transcriptome-only** proteins set aside as weak. It is now confirmed in genome-derived proteomes.> ev=<quote not found in 9_dataset_survey\results\p31_q3_notes.md>
+   TEXT: - ⛔ **Corrected 30 Nov 2026.** This line previously read: "Note: `A0A1D2AC22` was one of the three **transcriptome-only** proteins set aside as weak. It is now confirmed in genome-derived proteomes." **That is withdrawn.** It rested on a q3 proteome-scan call that failed: for this truncated query th
+B CONTR 1_reports/RESEARCH_LOG.md:369 [p9_self_processing.md] claim=<7 gutted ODC halves> ev=<quote not found in 9_dataset_survey\results\p9_self_processing.md>
+   TEXT: - ⚠️ **Methodological correction applied:** the first pass gated the AdoMetDC half at pLDDT ≥ 70 but not the ODC half. Regated, the "7 gutted ODC halves" became **4 confidently degraded** (*Percolomonas*, *Galdieria*, *Rhodosorus*, *Gracilariopsis*); *Prototheca*, *Auxenochlorella* A0A1D2AC22 and *A
+B CONTR 1_reports/RESEARCH_LOG.md:369 [p9_both_halves.tsv] claim=<7 gutted ODC halves> ev=<quote not found in 9_dataset_survey\results\p9_both_halves.tsv>
+   TEXT: - ⚠️ **Methodological correction applied:** the first pass gated the AdoMetDC half at pLDDT ≥ 70 but not the ODC half. Regated, the "7 gutted ODC halves" became **4 confidently degraded** (*Percolomonas*, *Galdieria*, *Rhodosorus*, *Gracilariopsis*); *Prototheca*, *Auxenochlorella* A0A1D2AC22 and *A
+B CONTR 1_reports/RESEARCH_LOG.md:369 [p9_odc_sites_gated.tsv] claim=<7 gutted ODC halves> ev=<quote not found in 9_dataset_survey\results\p9_odc_sites_gated.tsv>
+   TEXT: - ⚠️ **Methodological correction applied:** the first pass gated the AdoMetDC half at pLDDT ≥ 70 but not the ODC half. Regated, the "7 gutted ODC halves" became **4 confidently degraded** (*Percolomonas*, *Galdieria*, *Rhodosorus*, *Gracilariopsis*); *Prototheca*, *Auxenochlorella* A0A1D2AC22 and *A
+B CONTR 1_reports/RESEARCH_LOG.md:369 [p9_self_processing_tests.tsv] claim=<7 gutted ODC halves> ev=<quote not found in 9_dataset_survey\results\p9_self_processing_tests.tsv>
+   TEXT: - ⚠️ **Methodological correction applied:** the first pass gated the AdoMetDC half at pLDDT ≥ 70 but not the ODC half. Regated, the "7 gutted ODC halves" became **4 confidently degraded** (*Percolomonas*, *Galdieria*, *Rhodosorus*, *Gracilariopsis*); *Prototheca*, *Auxenochlorella* A0A1D2AC22 and *A
+B CONTR 1_reports/RESEARCH_LOG.md:388 [p10_report.md] claim=<At least two independent events, weak support> ev=<quote not found in 9_dataset_survey\results\p10_report.md>
+   TEXT: - ⛔ **Decision (Tui, 20 Nov): do not chase a maximum-likelihood tree.** "At least two independent events, weak support" is enough; the mechanism work is the priority. Files: `p10_report.md`, `p10_odc_tree.nwk`, `p10_tree_support.tsv`, `trackB_red_algal_pattern.md`.
+B CONTR 1_reports/RESEARCH_LOG.md:388 [p10_tree_support.tsv] claim=<At least two independent events, weak support> ev=<quote not found in 9_dataset_survey\results\p10_tree_support.tsv>
+   TEXT: - ⛔ **Decision (Tui, 20 Nov): do not chase a maximum-likelihood tree.** "At least two independent events, weak support" is enough; the mechanism work is the priority. Files: `p10_report.md`, `p10_odc_tree.nwk`, `p10_tree_support.tsv`, `trackB_red_algal_pattern.md`.
+B CONTR 1_reports/RESEARCH_LOG.md:388 [trackB_red_algal_pattern.md] claim=<At least two independent events, weak support> ev=<quote not found in 9_dataset_survey\results\trackB_red_algal_pattern.md>
+   TEXT: - ⛔ **Decision (Tui, 20 Nov): do not chase a maximum-likelihood tree.** "At least two independent events, weak support" is enough; the mechanism work is the priority. Files: `p10_report.md`, `p10_odc_tree.nwk`, `p10_tree_support.tsv`, `trackB_red_algal_pattern.md`.
+B CONTR 1_reports/RESEARCH_LOG.md:438 [p7_same_species.tsv] claim=<standalone decarboxylase> ev=<quote not found in 9_dataset_survey\results\p7_same_species.tsv>
+   TEXT: Identity to human ODC is bimodal and separates the families cleanly: ~42–48% is ODC-family, ~25–31% is diaminopimelate decarboxylase. `p7_same_species.tsv` counts the wider PF02784/PF00278 category, which is why its "standalone decarboxylase" column overstates the ODC count.
+A CONTR 1_reports/RESEARCH_LOG.md:472 [Marc_factcheck_CHANGELOG.md] claim=<> ev=<not found in repo>
+   TEXT: - **Delivered to you** (`outputs/`): `AdoMetDC_everything_we_know.md`, `dead_paralog_literature_review.md`, `activation_interface_mapping_Bodo.md`, `AlphaFold_modeling_package.md` (+ `alphafold_inputs/`), `WOW_findings_publication_assessment.md`, `RESEARCH_PACKAGE_for_Thursday.md`, `Marc_factcheck_C
+A CONTR 1_reports/SUMMARY_for_Marc_2026-11-19.md:4 [aim1_settings_used.json] claim=<> ev=<not found in repo>
+   TEXT: `aim1_settings_used.json` and the `models/` folder were never written to. Nothing in this
+A unver 1_reports/SUMMARY_for_Marc_2026-11-19.md:106 [p7_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: → `trackB_fusion_validation.md`, `p7_*.tsv`
+A CONTR 1_reports/SUMMARY_for_Marc_2026-11-19.md:190 [survey_README.md] claim=<> ev=<not found in repo>
+   TEXT: | `survey_README.md` | What every script does |
+B CONTR 1_reports/UNVERIFIED_CLAIMS.md:104 [trackB_fusion_validation.md] claim=<Still to add ... (not yet run)> ev=<quote not found in 9_dataset_survey\results\trackB_fusion_validation.md>
+   TEXT: `trackB_fusion_validation.md` lists it as "Still to add ... (not yet run)":
+A CONTR 1_reports/WOW_findings_publication_assessment.md:2 [WOW_findings.md] claim=<> ev=<not found in repo>
+   TEXT: *Tuy, 4 Nov 2026. You asked me to look past the prozyme angle and see which of the other FOLDTRACE findings could lead to a paper. I re-read your `WOW_findings.md`, did first-pass novelty checks on PubMed, and verified the identity of the key proteins on UniProt. Below is a straight ranking — includ
+B CONTR 9_dataset_survey/results/literature_adometdc_odc_fusion.md:204 [trackB_fusion_validation.md] claim=<no *G. partita* genome paper found> ev=<quote not found in 9_dataset_survey\results\trackB_fusion_validation.md>
+   TEXT: **Correction to `trackB_fusion_validation.md`:** that file says "no *G. partita* genome paper found". UniProt links
+A unver 9_dataset_survey/results/p17_report.md:19 [data/p16_colabfold/06_*_COLAB.txt] claim=<> ev=<pattern, not a file name>
+   TEXT: Sequence source: UniProt REST, cached in `data/p17_standalone/`; A0AAV8UQI0 reused from `data/p16_colabfold/06_*_COLAB.txt`.
+A unver 9_dataset_survey/results/p17_report.md:35 [data/p10_models/AF-<accession>.pdb] claim=<> ev=<pattern, not a file name>
+   TEXT: All nine proteins do have AlphaFold DB models (downloaded in p10, `data/p10_models/AF-<accession>.pdb`), and p10 already made structural reads of them (`results/p10_species_enzymes.tsv`). They are not used here, because this task asked for a sequence alignment.
+A CONTR 9_dataset_survey/results/p27_report.md:78 [data/p10/uniparc_organism_id_448386_...json] claim=<> ev=<not found in repo>
+   TEXT: `data/p10/uniparc_organism_id_448386_...json`. That is every *G. chorda* UniParc sequence with a
+A CONTR 9_dataset_survey/results/p27_report.md:103 [data/p27/rhodo_PF17810.json] claim=<> ev=<not found in repo>
+   TEXT: - Source: UniParc search `taxonomy_id:2763 AND feature_id:PF17810`, saved as `data/p27/rhodo_PF17810.json`.
+A CONTR 9_dataset_survey/results/p27_report.md:109 [data/p27/adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta] claim=<> ev=<not found in repo>
+   TEXT: - **Query:** `data/p27/adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta` (665 aa, the *G. gracilis* biosynthetic
+A CONTR 9_dataset_survey/results/p27_report.md:148 [data/p27/ncbi_genomes_Gracilariaceae.json] claim=<> ev=<not found in repo>
+   TEXT: `data/p27/ncbi_genomes_Gracilariaceae.json`;
+A CONTR 9_dataset_survey/results/p27_report.md:149 [data/p27/ena_assembly_Gracilariaceae.tsv] claim=<> ev=<not found in repo>
+   TEXT: - ENA portal `result=assembly`, `tax_tree(31469)`, in `data/p27/ena_assembly_Gracilariaceae.tsv`;
+A CONTR 9_dataset_survey/results/p27_report.md:150 [data/p27/ena_tsa_Gracilariaceae.tsv] claim=<> ev=<not found in repo>
+   TEXT: - ENA `result=tsa_set`, in `data/p27/ena_tsa_Gracilariaceae.tsv`;
+A unver 9_dataset_survey/results/p27_report.md:151 [data/p27/uniparc_PF01536_<taxid>.json] claim=<> ev=<pattern, not a file name>
+   TEXT: - UniParc counts per taxon (PF01536 hits saved as `data/p27/uniparc_PF01536_<taxid>.json`).
+D CONTR 9_dataset_survey/results/p27_report.md:240 [p27_genome_scan.py] claim=<not run> ev=<outputs exist: results/p27_genome_scan.tsv (e.g. 9_dataset_survey\results\p27_genome_scan.tsv)>
+   TEXT: 💡 Claude's suggestion (not Marc's protocol), not run: `p27_genome_scan.py` could scan those three in about a
+A CONTR 9_dataset_survey/results/p27_report.md:251 [ncbi_tax_Gracilariaceae.json] claim=<> ev=<not found in repo>
+   TEXT: - API answers: `ncbi_tax_Gracilariaceae.json`, `ncbi_genomes_Gracilariaceae.json`,
+A CONTR 9_dataset_survey/results/p27_report.md:251 [ncbi_genomes_Gracilariaceae.json] claim=<> ev=<not found in repo>
+   TEXT: - API answers: `ncbi_tax_Gracilariaceae.json`, `ncbi_genomes_Gracilariaceae.json`,
+A CONTR 9_dataset_survey/results/p27_report.md:252 [ena_assembly_Gracilariaceae.tsv] claim=<> ev=<not found in repo>
+   TEXT: `ena_assembly_Gracilariaceae.tsv`, `ena_tsa_Gracilariaceae.tsv`, `uniparc_PF01536_*.json`, `rhodo_PF*.json`,
+A CONTR 9_dataset_survey/results/p27_report.md:252 [ena_tsa_Gracilariaceae.tsv] claim=<> ev=<not found in repo>
+   TEXT: `ena_assembly_Gracilariaceae.tsv`, `ena_tsa_Gracilariaceae.tsv`, `uniparc_PF01536_*.json`, `rhodo_PF*.json`,
+A unver 9_dataset_survey/results/p27_report.md:252 [uniparc_PF01536_*.json] claim=<> ev=<pattern, not a file name>
+   TEXT: `ena_assembly_Gracilariaceae.tsv`, `ena_tsa_Gracilariaceae.tsv`, `uniparc_PF01536_*.json`, `rhodo_PF*.json`,
+A unver 9_dataset_survey/results/p27_report.md:252 [rhodo_PF*.json] claim=<> ev=<pattern, not a file name>
+   TEXT: `ena_assembly_Gracilariaceae.tsv`, `ena_tsa_Gracilariaceae.tsv`, `uniparc_PF01536_*.json`, `rhodo_PF*.json`,
+A CONTR 9_dataset_survey/results/p27_report.md:253 [UPI00403B44F3.json] claim=<> ev=<not found in repo>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A CONTR 9_dataset_survey/results/p27_report.md:253 [UPI00403BCE7B.json] claim=<> ev=<not found in repo>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A CONTR 9_dataset_survey/results/p27_report.md:253 [UPI00020A0E68.json] claim=<> ev=<not found in repo>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A CONTR 9_dataset_survey/results/p27_report.md:253 [lem_report.json] claim=<> ev=<not found in repo>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A unver 9_dataset_survey/results/p27_report.md:253 [h_*.txt] claim=<> ev=<pattern, not a file name>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A CONTR 9_dataset_survey/results/p27_report.md:253 [hp.txt] claim=<> ev=<not found in repo>
+   TEXT: `UPI00403B44F3.json`, `UPI00403BCE7B.json`, `UPI00020A0E68.json`, `lem_report.json`, `h_*.txt`, `hp.txt`;
+A CONTR 9_dataset_survey/results/p27_report.md:255 [adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta] claim=<> ev=<not found in repo>
+   TEXT: - tblastn query: `adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta`.
+A unver 9_dataset_survey/results/p28_report.md:92 [data/p28/hmmscan_L*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: reading frame around each (`data/p28/hmmscan_L*.tsv`).
+A unver 9_dataset_survey/results/p28_report.md:99 [data/p28/hmmscan_asked_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: From `results/p28_characterise.tsv`; Pfam from EBI hmmscan, kept in `data/p28/hmmscan_asked_*.tsv`.
+A CONTR 9_dataset_survey/results/p28_report.md:118 [data/p27/adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta] claim=<> ev=<not found in repo>
+   TEXT: - the *G. gracilis* ADC (`data/p27/adc_query_Gracilaria_gracilis_UPI00403B44F3.fasta`).
+A unver 9_dataset_survey/results/p28_report.md:156 [*.fasta] claim=<> ev=<pattern, not a file name>
+   TEXT: - `data/p28/`: hmmscan inputs (`*.fasta`) and outputs (`*.tsv`) for each characterised region; `weak_check.txt`
+A unver 9_dataset_survey/results/p28_report.md:156 [*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: - `data/p28/`: hmmscan inputs (`*.fasta`) and outputs (`*.tsv`) for each characterised region; `weak_check.txt`
+A unver 9_dataset_survey/results/p31_adiantum_contig.md:17 [data/p31_blast/p31a_*.xml] claim=<> ev=<pattern, not a file name>
+   TEXT: - `data/p31_blast/p31a_*.xml` and `.rid`: the RIDs below;
+A unver 9_dataset_survey/results/p31_adiantum_contig.md:19 [*.gb] claim=<> ev=<pattern, not a file name>
+   TEXT: - the GenBank, BioSample and BioProject records (`*.gb`, `biosamples*.json`, `bioproject_esummary.json`,
+A unver 9_dataset_survey/results/p31_adiantum_contig.md:19 [biosamples*.json] claim=<> ev=<pattern, not a file name>
+   TEXT: - the GenBank, BioSample and BioProject records (`*.gb`, `biosamples*.json`, `bioproject_esummary.json`,
+A CONTR 9_dataset_survey/results/p31_fj223132.md:9 [data/p31_blast/hmmscan_*.fasta/.tsv] claim=<> ev=<not found in repo>
+   TEXT: `data/p31_blast/p31_fj223132_run.txt` (full console output), and `data/p31_blast/hmmscan_*.fasta/.tsv`
+A CONTR 9_dataset_survey/results/p31_gracilaria_genomes.md:17 [p31_gracilaria_scan.tsv] claim=<> ev=<not found in repo>
+   TEXT: - `p31_gracilaria_scan.tsv`;
+A CONTR 9_dataset_survey/results/p31_gracilaria_genomes.md:19 [dataset_report.json] claim=<> ev=<not found in repo>
+   TEXT: - `dataset_report.json`: NCBI Datasets metadata;
+B CONTR 9_dataset_survey/results/p31_gracilaria_genomes.md:56 [p27_report.md] claim=<expected to sit near 45 %> ev=<quote not found in 9_dataset_survey\results\p27_report.md>
+   TEXT: - `p27_report.md` said these three were "expected to sit near 45 %":
+A unver 9_dataset_survey/results/p31_pyruvoyl_adc.md:21 [uniparc_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: - `uniparc_*.tsv`: every UniParc response;
+A unver 9_dataset_survey/results/p31_q3_notes.md:17 [data/q_ena_genome/*_sample.json] claim=<> ev=<pattern, not a file name>
+   TEXT: Its download caches (`data/q_ena_genome/*_sample.json`, `data/q_proteomes/`) are present too. Other files
+B CONTR 9_dataset_survey/results/p31_q3_notes.md:24 [trackB_fusion_validation.md] claim=<Still to add … not yet run> ev=<quote not found in 9_dataset_survey\results\trackB_fusion_validation.md>
+   TEXT: **Contradiction to flag:** `trackB_fusion_validation.md` lines 101-108 ("Still to add … not yet run") are out
+B CONTR 9_dataset_survey/results/p31_q3_notes.md:100 [trackB_fusion_validation.md] claim=<q3 not yet run> ev=<quote not found in 9_dataset_survey\results\trackB_fusion_validation.md>
+   TEXT: - **Contradicted (stale text):** `trackB_fusion_validation.md` ("q3 not yet run").
+A unver 9_dataset_survey/results/p38a_scanner_sensitivity.md:89 [data/p17_standalone/*.json] claim=<> ev=<pattern, not a file name>
+   TEXT: - the 8 `data/p17_standalone/*.json`;
+C CONTR 9_dataset_survey/results/p38b_site_call_controls.md:8 [results/p10_all_fusions.tsv] claim=<site_string> ev=<`site_string` not in header of p10_all_fusions.tsv>
+   TEXT: | **SEQ10**: `p10_red_algal_pattern.nearest` + `site_string` | `sequence_sites` column of `results/p10_all_fusions.tsv`; class and sites in `p10_species_enzymes.tsv` | **PASSED** | DAPDC **PASSED**; AZIN1 **FAILED** |
+C CONTR 9_dataset_survey/results/p38b_site_call_controls.md:8 [p10_species_enzymes.tsv] claim=<site_string> ev=<`site_string` not in header of p10_species_enzymes.tsv>
+   TEXT: | **SEQ10**: `p10_red_algal_pattern.nearest` + `site_string` | `sequence_sites` column of `results/p10_all_fusions.tsv`; class and sites in `p10_species_enzymes.tsv` | **PASSED** | DAPDC **PASSED**; AZIN1 **FAILED** |
+C CONTR 9_dataset_survey/results/p38b_site_call_controls.md:8 [p10_species_enzymes.tsv] claim=<sequence_sites> ev=<`sequence_sites` not in header of p10_species_enzymes.tsv>
+   TEXT: | **SEQ10**: `p10_red_algal_pattern.nearest` + `site_string` | `sequence_sites` column of `results/p10_all_fusions.tsv`; class and sites in `p10_species_enzymes.tsv` | **PASSED** | DAPDC **PASSED**; AZIN1 **FAILED** |
+B CONTR 9_dataset_survey/results/p38b_site_call_controls.md:87 [p17_standalone_odc.py] claim=<no_residue_aligned> ev=<quote not found in 9_dataset_survey\scripts\p17_standalone_odc.py>
+   TEXT: "no_residue_aligned", never as lost: see `p17_standalone_odc.py`'s `state = "not aligned"`, and the `gate()` of
+A CONTR 9_dataset_survey/results/p9_self_processing.md:3 [aim1_workflow/sites/adometdc.tsv] claim=<> ev=<not found in repo>
+   TEXT: Generated by `scripts/p9_self_processing.py`. Sites are 📋 Marc's five prespecified AdoMetDC sites (`aim1_workflow/sites/adometdc.tsv`), mapped by the p8 method (TM-align onto 1MSV chain A, human P17707 numbering). kept = identical, pLDDT >= 70; altered = the substitution Marc's file lists as tolerat
+D CONTR 9_dataset_survey/results/trackB_fusion_validation.md:101 [scripts/q3_fusion_gene_models.py] claim=<not yet run> ev=<outputs exist: results_81/q3_junction_introns.tsv, q3_genome_intron_samples.tsv, q3_assemblies.tsv, q3_proteome_scan.tsv (e.g. 9_dataset_sur>
+   TEXT: **Still to add from `scripts/q3_fusion_gene_models.py` (not yet run):**
+A unver 9_dataset_survey/results/trackB_fusion_validation.md:108 [results_81/q3_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: Results will go in `results_81/q3_*.tsv`.
+A unver 9_dataset_survey/results/trackB_red_algal_pattern.md:246 [p10_*.tsv] claim=<> ev=<pattern, not a file name>
+   TEXT: - **What it writes:** `p10_report.md`, `p10_odc_tree.nwk`, `p10_tree_support.tsv` and `p10_odc_alignment.fasta`, and it overwrites the other `p10_*.tsv` with the complete set.

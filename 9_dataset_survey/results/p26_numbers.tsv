@@ -1,0 +1,61 @@
+figure	quantity	value	source
+1	eukaryotic sequences (Piliocolobus row dropped)	244	p10_fusion_search.tsv
+1	eukaryotic organisms (taxids)	162	p10_fusion_search.tsv
+1	eukaryotic genera (UniProt rank genus)	69	data/p21/genera.json
+1	bacterial sequences	66	p10_fusion_search.tsv
+1	bacterial organisms (taxids)	36	p10_fusion_search.tsv
+1	bacterial sequences PLP domain first	64	p10_fusion_search.tsv
+1	Viridiplantae: Chlorophyta: sequences / organisms	78 / 53	p10_fusion_search.tsv
+1	Alveolata: haemosporidians: sequences / organisms	67 / 49	p10_fusion_search.tsv
+1	Alveolata: dinoflagellates: sequences / organisms	41 / 21	p10_fusion_search.tsv
+1	Viridiplantae: Streptophyta: sequences / organisms	31 / 17	p10_fusion_search.tsv
+1	Rhodophyta: sequences / organisms	13 / 11	p10_fusion_search.tsv
+1	Alveolata: other: sequences / organisms	7 / 5	p10_fusion_search.tsv
+1	CRuMs: sequences / organisms	3 / 2	p10_fusion_search.tsv
+1	Glaucophyta: sequences / organisms	1 / 1	p10_fusion_search.tsv
+1	Heterolobosea: sequences / organisms	1 / 1	p10_fusion_search.tsv
+1	Stramenopiles: sequences / organisms	1 / 1	p10_fusion_search.tsv
+1	Viridiplantae: Prasinodermophyta: sequences / organisms	1 / 1	p10_fusion_search.tsv
+1	bacteria Amycolatopsis: sequences (PLP-first)	33 (33)	p10_fusion_search.tsv + genera.json
+1	bacteria Kibdelosporangium: sequences (PLP-first)	17 (17)	p10_fusion_search.tsv + genera.json
+1	bacteria Streptomyces: sequences (PLP-first)	3 (3)	p10_fusion_search.tsv + genera.json
+1	bacteria Actinosynnema: sequences (PLP-first)	2 (2)	p10_fusion_search.tsv + genera.json
+1	bacteria Actinocrispum: sequences (PLP-first)	1 (1)	p10_fusion_search.tsv + genera.json
+1	bacteria Actinophytocola: sequences (PLP-first)	1 (1)	p10_fusion_search.tsv + genera.json
+1	bacteria Pseudonocardia: sequences (PLP-first)	1 (1)	p10_fusion_search.tsv + genera.json
+1	bacteria Rhodococcus: sequences (PLP-first)	1 (1)	p10_fusion_search.tsv + genera.json
+1	bacteria Tistrella: sequences (PLP-first)	1 (0)	p10_fusion_search.tsv + genera.json
+1	bacteria no genus rank: sequences (PLP-first)	6 (5)	p10_fusion_search.tsv + genera.json
+2	eukaryotic median a1 (n=244)	13.0	p10_fusion_search.tsv Pfam coordinates
+2	eukaryotic median a2 (n=244)	348.0	p10_fusion_search.tsv Pfam coordinates
+2	eukaryotic median p1 (n=244)	501.5	p10_fusion_search.tsv Pfam coordinates
+2	eukaryotic median p2 (n=244)	799.5	p10_fusion_search.tsv Pfam coordinates
+2	eukaryotic median L (n=244)	874.5	p10_fusion_search.tsv Pfam coordinates
+2	bacterial PLP-first median a1 (n=64)	391.0	p10_fusion_search.tsv Pfam coordinates
+2	bacterial PLP-first median a2 (n=64)	498.0	p10_fusion_search.tsv Pfam coordinates
+2	bacterial PLP-first median p1 (n=64)	27.0	p10_fusion_search.tsv Pfam coordinates
+2	bacterial PLP-first median p2 (n=64)	265.0	p10_fusion_search.tsv Pfam coordinates
+2	bacterial PLP-first median L (n=64)	502.0	p10_fusion_search.tsv Pfam coordinates
+2	eukaryotic median Pfam linker	162.0	p10_fusion_search.tsv
+2	bacterial median Pfam linker	129.0	p10_fusion_search.tsv
+2	our 23: median structure-defined linker	133	p7_linkers.tsv
+2	eukaryotic median Pfam linker without haemosporidians (n=177)	140	p10_fusion_search.tsv
+2	eukaryotic median length without haemosporidians (n=177)	835	p10_fusion_search.tsv
+3	tips in p21c tree	331	p21c_tree.treefile
+3	UFBoot: red-algal fusion clade (12 tips incl. UPI0017429AE9)	98	p21c_tree.treefile
+3	UFBoot: Bangiales + Gracilariales fusions (5)	100	p21c_tree.treefile
+3	UFBoot: Galdieria fusions (5)	100	p21c_tree.treefile
+3	UFBoot: Rhodosorus fusion + UPI0017429AE9	100	p21c_tree.treefile
+3	UFBoot: Percolomonas + Heribaudiella	55	p21c_tree.treefile
+3	UFBoot: smallest clade with red algae + Percolomonas (14 tips)	66	p21c_tree.treefile
+3	UFBoot: smallest clade with all 105 green fusions (110 tips)	100	p21c_tree.treefile
+3	rows drawn after collapsing	32	p21c_tree.treefile
+3	tips represented	330	p21c_tree.treefile
+3	collapsed groups	10	p21c_tree.treefile
+4	non-green fusions called degraded (core list)	4	p21b_rescore.tsv
+4	non-green fusions called undetermined (core list)	1	p21b_rescore.tsv
+4	green fusions called intact (core list)	12	p21b_rescore.tsv
+4	green fusions called undetermined (core list)	6	p21b_rescore.tsv
+4	cells lost (13 sites x 23)	23	p9_odc_sites_gated.tsv
+4	cells unresolved (13 sites x 23)	64	p9_odc_sites_gated.tsv
+4	cells kept (13 sites x 23)	212	p9_odc_sites_gated.tsv

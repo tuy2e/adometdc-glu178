@@ -17,3 +17,34 @@ desktop.ini
 # NOT ignored. UniProt entries get deleted over time (326 of this run's
 # accessions already were), so the cached records are the only proof of what
 # the annotation looked like when the analysis was done. Keep them.
+
+# ---------------------------------------------------------------------------
+# Added 30 Nov 2026: downloaded reference genomes.
+#
+# These are raw NCBI downloads, not analysis output. They are large enough that
+# GitHub refuses them outright (hard limit 100 MB per file):
+#   p31_gracilaria/genomes/GCA_049174655.1.fna   170 MB
+#   p31_gracilaria/genomes/GCA_042902725.1.fna   132 MB
+#   p31_gracilaria/genomes/GCA_990207023.1.fna   106 MB
+#
+# Unlike the UniProt caches above, these are safe to drop: an assembly accession
+# is permanent and the exact file can always be re-fetched from NCBI. The
+# accessions are recorded in p31_gracilaria/dataset_report.json and in the
+# filenames themselves, and every result derived from them is committed.
+#
+# Anything derived from a genome (scan tables, reports, run logs) IS committed.
+# Only the raw .fna downloads are skipped.
+# ---------------------------------------------------------------------------
+9_dataset_survey/data/p31_gracilaria/genomes/
+9_dataset_survey/data/**/genomes/
+*.fna
+*.fna.gz
+*.fa.gz
+*.fastq
+*.fastq.gz
+*.sra
+
+# Large AlphaFold outputs: the .pkl files are hundreds of MB and hold nothing
+# that the small *_scores_*.json does not already carry (ipTM, pTM, PAE).
+*.pkl
+*_unrelaxed_*.pkl

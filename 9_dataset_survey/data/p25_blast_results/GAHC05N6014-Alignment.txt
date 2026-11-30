@@ -1,0 +1,119 @@
+RID: GAHC05N6014	
+Job Title:Gchorda_genome_ODC_search				
+Program: TBLASTN 
+Database: wgs (WGS_VDB://NBIV01) 
+Query #1:  Query ID: lcl|Query_5486889 Length: 461
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Gracilariopsis chorda isolate SKKU-2015 GRC0026                                                   0          267    267   80%   3e-78 41.67  470261     NBIV01000025.1   
+Gracilariopsis chorda isolate SKKU-2015 GRC0198                                                   0          77.0   77.0  75%   3e-14 27.05  136700     NBIV01000196.1   
+Gracilariopsis chorda isolate SKKU-2015 GRC0021                                                   0          54.7   54.7  20%   3e-07 31.37  455068     NBIV01000020.1   
+
+
+Alignments:
+
+>Gracilariopsis chorda isolate SKKU-2015 GRC0026, whole genome sequence
+Sequence ID: NBIV01000025.1 Length: 470261
+Range 1: 53765 to 54847
+
+Score:267 bits(682), Expect:3e-78, 
+Method:Compositional matrix adjust., 
+Identities:160/384(42%), Positives:222/384(57%), Gaps:38/384(9%)
+
+Query  39     AFYVADLGDILKKHLRWLKALPRVTPFYAVKCNDSKAIVKTLAATGTGFDCASKTEIQLV  98
+              A Y AD G + K+  ++   LP VTP+YAVKCN    ++  LA  G  FDCAS+ EI +V
+Sbjct  53765  ALYAADFGKVAKQLHQFQTCLPDVTPYYAVKCNPDPHLINFLAQLGLSFDCASRREIDIV  53944
+
+Query  99     Q-SLG------VPPERIIYANPCKQVSQIKYAANNGVQMMTFDSEVELMKVARAHPKAKL  151
+              + +LG      V  ERI++ANP K    + YA   GV +MTFD   EL K+  + P+A+L
+Sbjct  53945  RRALGTAHGRNVLDERIVFANPFKAPEDLGYARALGVSLMTFDCIDELKKIQISFPEARL  54124
+
+Query  152    VLRIATDDSKAVCRLSVKFGATLRTSRLLLERAKELNIDVVGVSFHVGSGCTDPETFVQA  211
+              +LRIATDDS+A+C LS KFGA +     +L   +E ++++VGVSFHVGSGC D +++VQA
+Sbjct  54125  LLRIATDDSQALCPLSAKFGAHMEDVSSILRTVQEYSLNLVGVSFHVGSGCNDVKSYVQA  54304
+
+Query  212    ISDARCVFDMGAEVGFSMYLLDI-GGGFPGSEDVKLKFEEITGVINPALDKYFPSDSGVR  270
+              +SDAR VFDM  ++G S+ +LDI GG      D  + F+EI  V+ P L   F   S VR
+Sbjct  54305  LSDARFVFDMATQLGMSLSVLDIGGGFPGFDGDTDVTFQEIADVVRPVLQAQF---SQVR  54475
+
+Query  271    IIAEPGRYYVASAFTLAVNIIAKKIVLKEQTGSDDEDESSEQTFMYYVNDGVYGSFNCIL  330
+              +IAEPGR++ A A+ LAV +I            D E +      +Y++ DG+ GSF    
+Sbjct  54476  LIAEPGRFFAACAYQLAVKVI---------LALDGEKK------IYFLADGITGSFR---  54601
+
+Query  331    YDHAHV-------KPLLQKRPKPDEKYYSSSIWGPTCDGLDRIVERCDLPEMHVGDWMLF  383
+                 AHV       K LL +      +     + GP+ D +D I     LPE+  GDW+LF
+Sbjct  54602  --DAHVLKIKFPAKVLLHQNAMTCTRMRLCDLRGPSRDAVDFIARDVVLPELQTGDWLLF  54775
+
+Query  384    ENMGAYTVAAASTFNGFQRPTIYY  407
+              ENMGAYT++ A+  +   R  + Y
+Sbjct  54776  ENMGAYTMSLATRSSSGNRYQVLY  54847
+
+
+
+
+>Gracilariopsis chorda isolate SKKU-2015 GRC0198, whole genome sequence
+Sequence ID: NBIV01000196.1 Length: 136700
+Range 1: 11315 to 12349
+
+Score:77.0 bits(188), Expect:3e-14, 
+Method:Compositional matrix adjust., 
+Identities:99/366(27%), Positives:149/366(40%), Gaps:42/366(11%)
+
+Query  48     ILKKHLRWLKA-LPRVTPF-YAVKCNDSKAIVKTLAATGTGFDCASKTEIQLVQSLGVPP  105
+              +L+ + R L+A  P  T   +A+K      +++     G G +CAS  E+   ++ G+P 
+Sbjct  11315  VLRHNARALRAAFPDNTLHAFALKAAPFPRLLEYFKEEGIGAECASVVELACSEAAGIPS  11494
+
+Query  106    ERIIYANPCKQVSQIKYAANNGVQMMTFDSEVELMKVA----RAHPKAKLVLRI------  155
+              E +I+ +P K   Q+ YA   G  +   DS  EL  +A         + + LR+      
+Sbjct  11495  ENVIFDSPAKTNEQLMYALKRGFHV-NADSISELKAIAVLRDECQSTSTIGLRVNPQLGS  11671
+
+Query  156    ATDDSKAVCRLSVKFGATLRTSRLLLERAKELNIDVVGVSFHVGS-GCTDPETFVQAISD  214
+              AT         + KFG  LR  R  +  A E    V  V  HVGS GC        A + 
+Sbjct  11672  ATIAETFTASKACKFGEGLREKRDDIIAAFERYPFVSCVHVHVGSQGCAVDVIADGAKAA  11851
+
+Query  215    ARCVFDMGAEVGF-SMYLLDIGGGFPGS--EDVKLKFEEITGVINPALDKYFPSDSGVRI  271
+              A    D+ + VG   ++ +DIGGG       DV   F+ +  ++    D  F      R+
+Sbjct  11852  AELADDVNSRVGSKQVHTIDIGGGLSVDYFSDVACDFDTLPRLLRERCDGLFK----YRL  12019
+
+Query  272    IAEPGRYYVASAFTLAVNIIA-----KKIVLKEQTGSDDEDESSEQTFMYYVNDGVYGSF  326
+              + E GR+  A    +A  + A      K  +  Q G+D          M  V      + 
+Sbjct  12020  MTEFGRHMSAKTAFMAAQVTALKQSGGKTYVICQVGAD--------VLMRPVYQPEKWAH  12175
+
+Query  327    NCILYDHAHVKPLLQKRPKPDEKYYSSSIWGPTCDGLDRIVERCDLPEMHVGDWMLFENM  386
+                  YDHA    L Q R    E      + GP C   D I    +L    VGDW++  + 
+Sbjct  12176  RLETYDHA--GQLKQSRSAVVE------VGGPLCFAGDIIARDRELVMPTVGDWLVVRDA  12331
+
+Query  387    GAYTVA  392
+              GAYT++
+Sbjct  12332  GAYTLS  12349
+
+
+
+
+>Gracilariopsis chorda isolate SKKU-2015 GRC0021, whole genome sequence
+Sequence ID: NBIV01000020.1 Length: 455068
+Range 1: 93405 to 93704
+
+Score:54.7 bits(130), Expect:3e-07, 
+Method:Compositional matrix adjust., 
+Identities:32/102(31%), Positives:47/102(46%), Gaps:11/102(10%)
+
+Query  316    YYVNDGVYGSFNCILYDHAHVKPL-------LQKRPKPDEKYYSSSIWGPTCDGLDRIVE  368
+              YYV+DGVYG   C +     V  +               +    S ++GPTCD LD +V 
+Sbjct  93405  YYVSDGVYGGATCAIMGGERVGAVCGGCGGGGGGGRGRGDAVKRSVVYGPTCDALD-VVW  93581
+
+Query  369    RCDLPEMHVGDWMLFENMGAYTVAAASTFNGF--QRPTIYYV  408
+                ++  + VG+W++ E +G  +   A  FNGF   R   Y V
+Sbjct  93582  SGEMEIVQVGEWLVLEGVGVQS-GGACEFNGFGGSRAVRYVV  93704
+
+
+
+
+
+
+
+		
+
+

@@ -1,0 +1,6 @@
+query	query_len	scaffold	scaffold_nt	frame	distinct_query_5mers	query_from	query_to	aligned_cols	identity_pct	after_aligned_end	mismatches
+A0A2V3IZY9 AdoMetDC-ODC fusion	730	NFUL01001935.1	8208	-3	554	1	569	569	99.6	scaffold frame ends 0 aa after the aligned end	L399V K547E
+A0A2V3IYX3 ODC-family	433	NFUL01001147.1	14075	-1	429	1	433	433	100.0	query end reached	
+A0A2V3IKW4 DAPDC-like	472	NFUL01001461.1	77755	+3	463	1	472	472	99.8	query end reached	
+A0A2V3IW11 DAPDC-like	427	NFUL01000037.1	50227	-1	423	1	427	427	100.0	query end reached	
+A0A2V3IZE8 agmatine iminohydrolase	386	NFUL01000141.1	70196	+1	382	1	386	386	100.0	query end reached	

@@ -1,0 +1,16 @@
+query	query_len	database	subject	subject_def	n_hsps	query_cov_pct	identity_pct_all_hsps	best_hsp_q	best_hsp_s	best_hsp_identity_pct	best_hsp_len	best_evalue	best_bits
+CONTROL_fusion_locus	657	WGS_VDB://JABFUD02	JABFUD020000010	Adiantum capillus-veneris isolate H3 chromosome 10, whole genome sequence	2	100.0	99.9	1-657	56240364-56241020	100.0	657	0	1186.1
+CONTROL_fusion_locus	657	WGS_VDB://JABFUD02	JABFUD020000029	Adiantum capillus-veneris isolate H3 chromosome 29, whole genome sequence	2	11.1	85.1	512-557	14159329-14159375	80.9	47	1.40652	41.8621
+CONTROL_fusion_locus	657	WGS_VDB://JABFUD02	JABFUD020000027	Adiantum capillus-veneris isolate H3 chromosome 27, whole genome sequence	2	8.1	92.5	12-38	92251196-92251222	92.6	27	1.40652	40.9604
+GLJD01021603.1	2433	WGS_VDB://JABFUD02	JABFUD020000010	Adiantum capillus-veneris isolate H3 chromosome 10, whole genome sequence	3	99.7	82.6	1-2426	56241884-56239459	82.6	2432	0	2468.29
+GLJD01021603.1	2433	WGS_VDB://JABFUD02	JABFUD020000022	Adiantum capillus-veneris isolate H3 chromosome 22, whole genome sequence	1	27.9	64.8	184-861	46172929-46172264	64.8	685	1.54725e-19	105.882
+GLJD01021603.1	2433	WGS_VDB://JABFUD02	JABFUD020000009	Adiantum capillus-veneris isolate H3 chromosome 9, whole genome sequence	2	2.1	86.7	252-295	39690763-39690808	82.6	46	0.443685	45.4688
+GLJD01000100.1	465	WGS_VDB://JABFUD02	JABFUD020000014	Adiantum capillus-veneris isolate H3 chromosome 14, whole genome sequence	3	14.8	90.3	403-428	76660286-76660311	96.2	26	0.278983	43.6655
+GLJD01000100.1	465	WGS_VDB://JABFUD02	JABFUD020000013	Adiantum capillus-veneris isolate H3 chromosome 13, whole genome sequence	2	9.5	85.7	251-286	63722730-63722765	86.1	36	0.278983	43.6655
+GLJD01000100.1	465	WGS_VDB://JABFUD02	JABFUD020000176	Adiantum capillus-veneris isolate H3 Hic_scaffold_445, whole genome sequence	1	5.4	96.0	261-285	55178-55202	96.0	25	0.973746	41.8621
+GLJD01005000.1	2610	WGS_VDB://JABFUD02	JABFUD020000007	Adiantum capillus-veneris isolate H3 chromosome 7, whole genome sequence	17	98.4	86.6	776-1439	83779179-83778519	81.0	667	1.76145e-177	630.662
+GLJD01005000.1	2610	WGS_VDB://JABFUD02	JABFUD020000019	Adiantum capillus-veneris isolate H3 chromosome 19, whole genome sequence	1	11.8	76.6	1519-1827	48660931-48660632	76.6	312	4.75173e-58	234.823
+GLJD01005000.1	2610	WGS_VDB://JABFUD02	JABFUD020000017	Adiantum capillus-veneris isolate H3 chromosome 17, whole genome sequence	4	14.9	78.3	1519-1827	65373088-65373387	76.0	312	2.46146e-55	225.806
+GLJD01015000.1	1113	WGS_VDB://JABFUD02	JABFUD020000020	Adiantum capillus-veneris isolate H3 chromosome 20, whole genome sequence	17	99.9	84.1	1-424	72909240-72909663	80.4	424	1.17374e-105	391.716
+GLJD01015000.1	1113	WGS_VDB://JABFUD02	JABFUD020000007	Adiantum capillus-veneris isolate H3 chromosome 7, whole genome sequence	8	56.4	79.8	202-424	58024689-58024467	73.5	223	4.11125e-29	137.441
+GLJD01015000.1	1113	WGS_VDB://JABFUD02	JABFUD020000013	Adiantum capillus-veneris isolate H3 chromosome 13, whole genome sequence	7	46.7	77.5	220-392	98093225-98093050	73.9	176	5.71473e-21	109.488

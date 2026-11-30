@@ -1,0 +1,35 @@
+comparison	a	b	score	bg_mean	bg_max	z	identity_pct	aligned_cols	a_span	b_span	similar
+CONTROL protein	T1C3	STH3	1539.0	42.0	62.0	232.2	78.4	398	4-469	5-411	True
+protein part AdoMetDC	T1C3	STH3	877.0	35.5	52.0	191.0	77.5	218	4-221	5-223	True
+protein part linker	T1C3	STH3	102.0	24.7	45.0	15.0	64.9	37	2-41	26-70	True
+protein part PLP	T1C3	STH3	586.0	31.5	45.0	112.0	94.1	118	1-118	1-118	True
+neighbour protein (5prime vs 5prime)	WJX84_009648 KAK9863122.1	WJX84_002737 KAK9855775.1	19.0	24.1	39.0	-1.0	80.0	5	59-63	52-56	False
+neighbour protein (5prime vs 5prime)	WJX84_009648 KAK9863122.1	WJX84_008838 KAK9855776.1	410.0	34.6	50.0	74.8	91.5	82	1-82	866-947	True
+neighbour protein (5prime vs 5prime)	WJX84_008249 KAK9863117.1	WJX84_002737 KAK9855775.1	193.0	27.1	38.0	40.3	85.0	40	182-221	29-68	True
+neighbour protein (5prime vs 5prime)	WJX84_008249 KAK9863117.1	WJX84_008838 KAK9855776.1	823.0	47.7	70.0	120.1	93.1	173	6-179	836-1008	True
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863119.1	WJX84_002737 KAK9855775.1	24.0	26.1	39.0	-0.5	57.1	7	157-163	2-8	False
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863119.1	WJX84_008838 KAK9855776.1	38.0	39.5	54.0	-0.3	21.7	46	127-174	318-363	False
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863120.1	WJX84_002737 KAK9855775.1	24.0	26.7	39.0	-0.7	57.1	7	188-194	2-8	False
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863120.1	WJX84_008838 KAK9855776.1	38.0	39.8	57.0	-0.4	21.7	46	158-205	318-363	False
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863118.1	WJX84_002737 KAK9855775.1	23.0	25.5	39.0	-0.5	33.3	15	58-72	20-34	False
+neighbour protein (3prime vs 5prime)	WJX84_008565 KAK9863118.1	WJX84_008838 KAK9855776.1	34.0	37.5	51.0	-0.8	38.7	31	33-67	170-200	False
+neighbour protein (3prime vs 5prime)	WJX84_005224 KAK9863116.1	WJX84_002737 KAK9855775.1	27.0	29.2	37.0	-0.6	33.3	24	125-148	11-34	False
+neighbour protein (3prime vs 5prime)	WJX84_005224 KAK9863116.1	WJX84_008838 KAK9855776.1	64.0	55.5	74.0	1.4	25.7	136	566-706	30-173	False
+neighbour protein (3prime vs 5prime)	WJX84_005224 KAK9863115.1	WJX84_002737 KAK9855775.1	27.0	29.1	37.0	-0.5	33.3	24	125-148	11-34	False
+neighbour protein (3prime vs 5prime)	WJX84_005224 KAK9863115.1	WJX84_008838 KAK9855776.1	64.0	55.3	74.0	1.4	25.7	136	564-704	30-173	False
+neighbour protein (3prime vs 5prime)	WJX84_008623 KAK9863121.1	WJX84_002737 KAK9855775.1	22.0	24.4	40.0	-0.5	19.4	36	42-78	1-36	False
+neighbour protein (3prime vs 5prime)	WJX84_008623 KAK9863121.1	WJX84_008838 KAK9855776.1	44.0	37.8	50.0	1.3	21.0	62	44-106	938-1000	False
+neighbour protein (3prime vs 5prime)	WJX84_000323 KAK9863113.1	WJX84_002737 KAK9855775.1	29.0	28.7	43.0	0.1	57.1	7	323-329	49-55	False
+neighbour protein (3prime vs 5prime)	WJX84_000323 KAK9863113.1	WJX84_008838 KAK9855776.1	44.0	43.1	61.0	0.1	42.3	26	482-507	380-405	False
+neighbour protein (3prime vs 5prime)	WJX84_003862 KAK9863114.1	WJX84_002737 KAK9855775.1	24.0	24.8	40.0	-0.2	40.0	10	28-37	15-24	False
+neighbour protein (3prime vs 5prime)	WJX84_003862 KAK9863114.1	WJX84_008838 KAK9855776.1	40.0	37.0	52.0	0.5	35.2	54	16-72	723-778	False
+neighbour protein (3prime vs 5prime)	WJX84_010779 KAK9863124.1	WJX84_002737 KAK9855775.1	28.0	31.8	45.0	-0.7	50.0	18	369-386	19-39	False
+neighbour protein (3prime vs 5prime)	WJX84_010779 KAK9863124.1	WJX84_008838 KAK9855776.1	75.0	52.6	74.0	3.2	28.9	135	28-165	80-224	False
+genomic 5' flank (nt)	T1C3 5000 nt	STH3 5000 nt	265.0	27.9	33.0	119.2	82.8	261	4437-4706	4502-4763	True
+genomic 3' flank (nt)	T1C3 5000 nt	STH3 805 nt	28.0	24.3	30.0	1.6	83.3	24	1380-1403	604-627	False
+junction intron sequence (nt)	T1C3 intron after res 322.3 (465 nt)	STH3 intron after res 222.7 (204 nt)	21.0	17.6	23.0	1.7	92.3	13	65-77	64-76	False
+junction intron sequence (nt)	T1C3 intron after res 322.3 (465 nt)	STH3 intron after res 256.3 (455 nt)	20.0	20.0	28.0	0.0	100.0	17	274-290	279-299	False
+junction intron sequence (nt)	T1C3 intron after res 322.3 (465 nt)	STH3 intron after res 280.3 (531 nt)	21.0	19.6	27.0	0.6	83.3	30	361-392	485-516	False
+junction intron sequence (nt)	T1C3 intron after res 338.3 (549 nt)	STH3 intron after res 222.7 (204 nt)	19.0	18.8	24.0	0.1	91.7	12	180-191	86-97	False
+junction intron sequence (nt)	T1C3 intron after res 338.3 (549 nt)	STH3 intron after res 256.3 (455 nt)	26.0	20.0	30.0	2.3	85.4	41	163-205	48-93	False
+junction intron sequence (nt)	T1C3 intron after res 338.3 (549 nt)	STH3 intron after res 280.3 (531 nt)	190.0	21.4	31.0	59.8	78.1	302	25-332	1-320	True

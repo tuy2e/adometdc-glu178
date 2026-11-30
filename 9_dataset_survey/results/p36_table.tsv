@@ -1,0 +1,6 @@
+species	class_order	fusion	fusion_K69	fusion_C360	standalone	standalone_pct_id	standalone_K69	standalone_C360	C360_anticorrelated	regime
+Gracilaria gracilis	Florideophyceae / Gracilariales	UPI00403B59D6	K kept	C kept	UPI00403B51E9	41.0%	K kept	L LOST	yes	C (fusion retains both)
+Agarophyton chilense	Florideophyceae / Gracilariales	UPI00403BC8E0	K kept	C kept	UPI00403BE661	38.4%	K kept	L LOST	yes	C (fusion retains both)
+Delisea pulchra	Florideophyceae / Bonnemaisoniales	UPI00417AE514	R LOST	C kept	UPI0041795210	36.7%	K kept	R LOST	yes	B (complementary)
+Pyropia vietnamensis	Bangiophyceae / Bangiales	UPI003E63B0D5	R LOST	C kept	UPI003E6498BC	40.1%	K kept	N LOST	yes	B (complementary)
+Galdieria yellowstonensis	Cyanidiophyceae	A0AAV9I966	R LOST	G LOST	UPI002B3F5AB6	44.2%	K kept	C kept	yes	A (ordinary gene death)

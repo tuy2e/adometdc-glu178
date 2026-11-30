@@ -1,0 +1,107 @@
+RID: G90YBCU2014	
+Job Title:01_Adiantum_junction				
+Program: TBLASTN 
+Database: tsa (2 databases) 
+Query #1:  Query ID: lcl|Query_5779211 Length: 219
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Adiantum capillus-veneris Adicap#TRINITY_DN616_c0_g1                                              0          293    293   100%  7e-92 71.23  2433       GLJD01021603.1   
+Adiantum capillus-veneris Adicap#TRINITY_DN8541_c0_g2                                             0          63.5   63.5  36%   9e-10 46.84  597        GLJD01025451.1   
+Adiantum capillus-veneris Adicap#TRINITY_DN8541_c0_g1                                             0          62.4   62.4  28%   8e-09 50.79  1521       GLJD01025450.1   
+Adiantum capillus-veneris Adicap#TRINITY_DN9710_c0_g2                                             0          53.5   53.5  34%   7e-06 40.00  1134       GLJD01026903.1   
+
+
+Alignments:
+
+>TSA: Adiantum capillus-veneris Adicap#TRINITY_DN616_c0_g1, transcribed RNA sequence
+Sequence ID: GLJD01021603.1 Length: 2433
+Range 1: 871 to 1521
+
+Score:293 bits(749), Expect:7e-92, 
+Method:Compositional matrix adjust., 
+Identities:161/219(74%), Positives:188/219(85%), Gaps:2/219(0%)
+
+Query  1     DVLSCFRPATFsvavhvssvasvlsKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF  60
+             + LSCFRP+ F+VA+H+++V S   KS IWG+SV  +GY  D +SME+LPG GVVYFHTF
+Sbjct  871   NALSCFRPSEFTVAIHINNVPSFWPKSFIWGSSVSLHGYARDTFSMEKLPGHGVVYFHTF  1050
+
+Query  61    AEQKAGFQSAISKLPSQFECLKPMKSEILKNRPEDVVSNIYLCLKETSYFCSGLALEHLL  120
+              EQ+ GFQSAISK P QF C+K  +SE+LK  PEDVVSN+Y+ L+E+S   +GLA+EHLL
+Sbjct  1051  VEQRFGFQSAISKFPGQFNCVK--ESELLKKVPEDVVSNVYVSLQESSNCWAGLAVEHLL  1224
+
+Query  121   SAIDPVLVGPKSEDLDNLIKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAV  180
+             SAIDPVLVG K+EDLDN I+K+IV SK+EDAFYV+DVGVVLRLWRTWKLAMPRVHPFYAV
+Sbjct  1225  SAIDPVLVGSKAEDLDNFIRKKIVRSKVEDAFYVMDVGVVLRLWRTWKLAMPRVHPFYAV  1404
+
+Query  181   KCNSDVPLLALLSVLGAGFDVASKAELDLVRSLGIGGDR  219
+             KCNSDV LLALLS LGAGFDVASKAELDLVRSLG+GGDR
+Sbjct  1405  KCNSDVSLLALLSALGAGFDVASKAELDLVRSLGVGGDR  1521
+
+
+
+
+>TSA: Adiantum capillus-veneris Adicap#TRINITY_DN8541_c0_g2, transcribed RNA sequence
+Sequence ID: GLJD01025451.1 Length: 597
+Range 1: 121 to 351
+
+Score:63.5 bits(153), Expect:9e-10, 
+Method:Compositional matrix adjust., 
+Identities:37/79(47%), Positives:46/79(58%), Gaps:3/79(3%)
+
+Query  136  DNLIKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSD-VPLLALLSV  194
+            D   K QI   + +  F++LDVG   +L   W+ A PRV PFYAVKCNS  + L  L S 
+Sbjct  121  DAATKHQI--GQGDTPFWLLDVGRTRQLVADWRTAFPRVRPFYAVKCNSHPLFLRTLAST  294
+
+Query  195  LGAGFDVASKAELDLVRSL  213
+            L  GFD A+K EL  V S+
+Sbjct  295  LHVGFDCATKEELQQVTSI  351
+
+
+
+
+>TSA: Adiantum capillus-veneris Adicap#TRINITY_DN8541_c0_g1, transcribed RNA sequence
+Sequence ID: GLJD01025450.1 Length: 1521
+Range 1: 238 to 426
+
+Score:62.4 bits(150), Expect:8e-09, 
+Method:Compositional matrix adjust., 
+Identities:32/63(51%), Positives:41/63(65%), Gaps:1/63(1%)
+
+Query  152  FYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSD-VPLLALLSVLGAGFDVASKAELDLV  210
+            F++LDVG   +L   W+ A PRV PFYAVKCN+  + L  L S L  GFD A+K EL+ V
+Sbjct  238  FWLLDVGRTRQLVADWRTAFPRVRPFYAVKCNNHPLFLRTLASTLHVGFDCATKEELEQV  417
+
+Query  211  RSL  213
+             S+
+Sbjct  418  TSI  426
+
+
+
+
+>TSA: Adiantum capillus-veneris Adicap#TRINITY_DN9710_c0_g2, transcribed RNA sequence
+Sequence ID: GLJD01026903.1 Length: 1134
+Range 1: 817 to 1035
+
+Score:53.5 bits(127), Expect:7e-06, 
+Method:Compositional matrix adjust., 
+Identities:34/75(45%), Positives:40/75(53%), Gaps:2/75(2%)
+
+Query  1     DVLSCFRPATFsvavhvssvasvlsKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF  60
+             DVL CFRP  FS+A+H S  +     S  W +S    GYVCD    + LPGGGVV FHTF
+Sbjct  817   DVLMCFRPGVFSIALHASGGSRRKIGS--WESSFTLRGYVCDGSKKQTLPGGGVVIFHTF  990
+
+Query  61    AEQKAGFQSAISKLP  75
+                       +S LP
+Sbjct  991   RACSGRCTQGVSPLP  1035
+
+
+
+
+
+
+
+		
+
+

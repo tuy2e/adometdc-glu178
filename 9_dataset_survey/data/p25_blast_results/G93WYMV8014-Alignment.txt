@@ -1,0 +1,51 @@
+RID: G93WYMV8014	
+Job Title:08_Auxenochlorella_junction				
+Program: TBLASTN 
+Database: tsa (2 databases) 
+Query #1:  Query ID: lcl|Query_3800989 Length: 265
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+TSA: Auxenochlorella protothecoides comp134826_c1_seq2...                                         0          310    310   93%   6e-99 69.23  2080       GDKF01001914.1   
+
+
+Alignments:
+
+>TSA: Auxenochlorella protothecoides comp134826_c1_seq2 transcribed RNA sequence
+Sequence ID: GDKF01001914.1 Length: 2080
+Range 1: 1284 to 2024
+
+Score:310 bits(794), Expect:6e-99, 
+Method:Compositional matrix adjust., 
+Identities:247/247(100%), Positives:247/247(100%), Gaps:0/247(0%)
+
+Query  1     VAAVFRPRHMAVALSVDAPAGACVGDVDGATWRARRSLPAGYACHAGSFQELRAGGHVAF  60
+             VAAVFRPRHMAVALSVDAPAGACVGDVDGATWRARRSLPAGYACHAGSFQELRAGGHVAF
+Sbjct  1284  VAAVFRPRHMAVALSVDAPAGACVGDVDGATWRARRSLPAGYACHAGSFQELRAGGHVAF  1463
+
+Query  61    FGLDLEEGEAFDGQAEDLPHAADEALGAAGQLQADCAAKAMELALEATAGVLgghavaac  120
+             FGLDLEEGEAFDGQAEDLPHAADEALGAAGQLQADCAAKAMELALEATAGVLGGHAVAAC
+Sbjct  1464  FGLDLEEGEAFDGQAEDLPHAADEALGAAGQLQADCAAKAMELALEATAGVLGGHAVAAC  1643
+
+Query  121   dagagssdggsPRGVVsrdtlssvltdldslgegagewgggRATPSSTASEDARPVGPRP  180
+             DAGAGSSDGGSPRGVVSRDTLSSVLTDLDSLGEGAGEWGGGRATPSSTASEDARPVGPRP
+Sbjct  1644  DAGAGSSDGGSPRGVVSRDTLSSVLTDLDSLGEGAGEWGGGRATPSSTASEDARPVGPRP  1823
+
+Query  181   LGEVLALHGAHPLPDGsrasldahaaaliasrGLEDTFYVIdlgllarlaldwraalPRV  240
+             LGEVLALHGAHPLPDGSRASLDAHAAALIASRGLEDTFYVIDLGLLARLALDWRAALPRV
+Sbjct  1824  LGEVLALHGAHPLPDGSRASLDAHAAALIASRGLEDTFYVIDLGLLARLALDWRAALPRV  2003
+
+Query  241   APCYAVK  247
+             APCYAVK
+Sbjct  2004  APCYAVK  2024
+
+
+
+
+
+
+
+		
+
+

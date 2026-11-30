@@ -1,0 +1,14 @@
+human_site	human_residue	alignment_column	Node204_state	Node204_prob	Node206_state	Node206_prob	Percolomonas	Galdieria_partita	Gracilariopsis	Rhodosorus	Gracilaria_gracilis	Heribaudiella
+69	K	24	K	0.77	R	0.76	S	R	R	Q	K	A
+197	H	152	H	0.97	H	0.92	V	S	E	Q	H	R
+200	S	155	S	0.82	S	0.58	F	G	V	E	S	L
+237	G	192	G	1.00	G	0.98	S	S	G	S	R	G
+274	E	232	D	0.52	D	0.60	T	N	V	D	T	D
+275	P	233	P	1.00	P	1.00	D	V	V	P	V	P
+276	G	234	G	0.99	G	1.00	S	D	G	G	G	S
+277	R	235	S	0.78	S	0.93	S	S	A	S	A	Q
+331	Y	280	L	0.38	L	0.42	V	T	G	K	M	L
+332	D	281	D	0.95	D	0.92	M	E	G	D	R	R
+360	C	311	C	1.00	C	1.00	C	G	C	C	C	S
+361	D	312	D	1.00	D	1.00	D	D	D	E	D	S
+389	Y	340	Y	0.89	Y	0.86	V	F	G	T	A	T

@@ -1,0 +1,27 @@
+WARNING P11926: UniProt organism 'Homo sapiens' differs from 'control'
+P11926 control: 461/461 identical (100.0 %), 13 kept / 0 substituted / 0 not aligned
+WARNING P07805: UniProt organism 'Trypanosoma brucei brucei' differs from 'control'
+P07805 control: 274/404 identical (67.8 %), 13 kept / 0 substituted / 0 not aligned
+WARNING P00861: UniProt organism 'Escherichia coli (strain K12)' differs from 'control'
+P00861 control: 84/332 identical (25.3 %), 10 kept / 1 substituted / 2 not aligned
+WARNING O14977: UniProt organism 'Homo sapiens' differs from 'control'
+O14977 control: 220/401 identical (54.9 %), 9 kept / 4 substituted / 0 not aligned
+{'control': 'P11926', 'expected': '13/13 KHSGEPGRYDCDY', 'STRUCT_residues': 'not tested', 'STRUCT_kept': '', 'STRUCT_TM': nan, 'STRUCT_states': '', 'SEQ10_residues': 'KHSGEPGRYDCDY', 'SEQ10_identical': 13, 'SEQ10_nearest': 'ODC human', 'SEQ10_nearest_leave_one_out': '(not applicable)', 'SEQ17_residues': 'KHSGEPGRYDCDY', 'SEQ17_identical': 13}
+{'control': 'P07805', 'expected': '13/13 KHSGEPGRYDCDY', 'STRUCT_residues': 'not tested', 'STRUCT_kept': '', 'STRUCT_TM': nan, 'STRUCT_states': '', 'SEQ10_residues': 'KHSGEPGRYDCDY', 'SEQ10_identical': 13, 'SEQ10_nearest': 'ODC Trypanosoma brucei', 'SEQ10_nearest_leave_one_out': '(not applicable)', 'SEQ17_residues': 'KHSGEPGRYDCDY', 'SEQ17_identical': 13}
+{'control': 'P00861', 'expected': 'classified DAPDC', 'STRUCT_residues': 'not tested', 'STRUCT_kept': '', 'STRUCT_TM': nan, 'STRUCT_states': '', 'SEQ10_residues': 'KHSGEPGR--CEY', 'SEQ10_identical': 10, 'SEQ10_nearest': 'DAPDC LysA E. coli', 'SEQ10_nearest_leave_one_out': 'DAPDC1 Arabidopsis', 'SEQ17_residues': 'KHSGEPGR--CEY', 'SEQ17_identical': 10}
+{'control': 'O14977', 'expected': 'ODC-fold, non-functional', 'STRUCT_residues': 'not tested', 'STRUCT_kept': '', 'STRUCT_TM': nan, 'STRUCT_states': '', 'SEQ10_residues': 'KHSGEPGSSECDD', 'SEQ10_identical': 9, 'SEQ10_nearest': 'AZIN1 human (inactive ODC paralog)', 'SEQ10_nearest_leave_one_out': 'ODC human', 'SEQ17_residues': 'KHSGEPGSSECDD', 'SEQ17_identical': 9}
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p38b\controls.tsv
+{'STRUCT': None, 'SEQ10': True, 'SEQ17': True, 'SEQ10_class_DAPDC': True, 'SEQ10_class_AZIN': False, 'STRUCT_AZIN_not_13': None}
+A0A9C7PSP6 Galdieria partita: 173/384 identical (45.1 %), 11 kept / 2 substituted / 0 not aligned
+A0A9C7PSB6 Galdieria partita: 94/368 identical (25.5 %), 12 kept / 1 substituted / 0 not aligned
+A0A9C7Q3X8 Galdieria partita: 169/363 identical (46.6 %), 11 kept / 2 substituted / 0 not aligned
+A0A9C7PZK6 Galdieria partita: 92/329 identical (28.0 %), 10 kept / 3 substituted / 0 not aligned
+A0AAV8UYK6 Rhodosorus marinus: 94/357 identical (26.3 %), 8 kept / 3 substituted / 2 not aligned
+A0AAV8UQI0 Rhodosorus marinus: 172/359 identical (47.9 %), 13 kept / 0 substituted / 0 not aligned
+A0A2V3IYX3 Gracilariopsis chorda: 170/372 identical (45.7 %), 10 kept / 1 substituted / 2 not aligned
+A0A2V3IKW4 Gracilariopsis chorda: 98/344 identical (28.5 %), 11 kept / 2 substituted / 0 not aligned
+A0A2V3IW11 Gracilariopsis chorda: 100/368 identical (27.2 %), 12 kept / 1 substituted / 0 not aligned
+p17 rows committed 117, rerun 117, differing 0
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p38b\p10_all_fusions_sites_rebuilt.tsv
+p10 cells compared 288, differing 0
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p38b\diff.tsv

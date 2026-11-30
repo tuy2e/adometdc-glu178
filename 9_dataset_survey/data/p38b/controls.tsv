@@ -1,0 +1,5 @@
+control	expected	STRUCT_residues	STRUCT_kept	STRUCT_TM	STRUCT_states	SEQ10_residues	SEQ10_identical	SEQ10_nearest	SEQ10_nearest_leave_one_out	SEQ17_residues	SEQ17_identical
+P11926	13/13 KHSGEPGRYDCDY	not tested		nan		KHSGEPGRYDCDY	13	ODC human	(not applicable)	KHSGEPGRYDCDY	13
+P07805	13/13 KHSGEPGRYDCDY	not tested		nan		KHSGEPGRYDCDY	13	ODC Trypanosoma brucei	(not applicable)	KHSGEPGRYDCDY	13
+P00861	classified DAPDC	not tested		nan		KHSGEPGR--CEY	10	DAPDC LysA E. coli	DAPDC1 Arabidopsis	KHSGEPGR--CEY	10
+O14977	ODC-fold, non-functional	not tested		nan		KHSGEPGSSECDD	9	AZIN1 human (inactive ODC paralog)	ODC human	KHSGEPGSSECDD	9

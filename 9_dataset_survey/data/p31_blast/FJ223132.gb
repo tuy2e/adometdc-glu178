@@ -1,0 +1,90 @@
+LOCUS       FJ223132                1861 bp    DNA     linear   PLN 20-OCT-2009
+DEFINITION  Grateloupia imbricata ornithine decarboxylase (ODC) gene, complete
+            cds.
+ACCESSION   FJ223132
+VERSION     FJ223132.1
+KEYWORDS    .
+SOURCE      Prionitis imbricata
+  ORGANISM  Prionitis imbricata
+            Eukaryota; Rhodophyta; Florideophyceae; Rhodymeniophycidae;
+            Halymeniales; Halymeniaceae; Prionitis.
+REFERENCE   1  (bases 1 to 1861)
+  AUTHORS   Garcia-Jimenez,P., Garcia-Maroto,F., Garrido-Cardenas,J.A.,
+            Ferrandiz,C. and Robaina,R.R.
+  TITLE     Differential expression of the ornithine decarboxylase gene during
+            carposporogenesis in the thallus of the red seaweed Grateloupia
+            imbricata (Halymeniaceae)
+  JOURNAL   J. Plant Physiol. 166 (16), 1745-1754 (2009)
+   PUBMED   19524320
+REFERENCE   2  (bases 1 to 1861)
+  AUTHORS   Garcia-Maroto,F., Garcia-Jimenez,P. and Robaina,R.R.
+  TITLE     Differential expression of ornithine decarboxylase gene during
+            carposporogenesis in the thallus of the red seaweed Grateloupia
+            imbricata (Halymeniaceae)
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1861)
+  AUTHORS   Garcia-Maroto,F., Garcia-Jimenez,P. and Robaina,R.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-SEP-2008) Biologia, ULPGC, CC Mar. Campus Tafira, Las
+            Palmas GC, Canary Islands 35017, Spain
+FEATURES             Location/Qualifiers
+     source          1..1861
+                     /organism="Prionitis imbricata"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:118372"
+     gene            <93..>1465
+                     /gene="ODC"
+                     /note="GiODC"
+     mRNA            join(<93..368,479..>1465)
+                     /gene="ODC"
+                     /product="ornithine decarboxylase"
+     CDS             join(93..368,479..1465)
+                     /gene="ODC"
+                     /EC_number="4.1.1.17"
+                     /note="produces the diamine putrescina from L-ornithine"
+                     /codon_start=1
+                     /product="ornithine decarboxylase"
+                     /protein_id="ACO40487.1"
+                     /translation="MAANYLWVRSALLSLQAFTEKMPRVRPFYAVKCNPDPVMLRVLA
+                     NLGCGFDCASAKEMATVLDMGVEAESIVFAHPCKRPLDLEFAIETNVTRMTFDCVDEL
+                     EKVAAECPHAELVLRIRADDPSAVVQFGHKYGADPQTEAPMLLAAAKQLEMNVVGVSF
+                     HVGSGSQSCDAYPLAVEAARRVFDQAADLGYEMQLLDLGGGFWGRFDATGHVPLEDVS
+                     EAINSALDRFFPVNSSGRKVEVIAEPGRYFAEACTTMYALVTTVKDRPDGSRSYYITD
+                     GVYGSFNNLVYDHGSVTAKVLRGPGMPPVQPVETETRLPSTVFGPTCDGVDLIFKDVP
+                     MPLLRRGDWLQFPNFGAYTIAGACAFNGIPVDNPDIMYVWSEEPTGSWEHSVAMLRKG
+                     ADKDNPALQAPEHHLCFVADLHDLESIC"
+ORIGIN      
+        1 gatgttggca ggctttaccg ccttcatcag gtactgtgtc tctacgtcgc tgacttgtgg
+       61 caagcagtgc agtgttgtca acgtataaca ggatggctgc caactatttg tgggttcgaa
+      121 gtgccttgct gtctctgcag gctttcactg agaaaatgcc acgagtgagg ccgttttacg
+      181 ctgtaaagtg caacccggac cctgtaatgc tgcgcgttct ggccaattta ggctgtgggt
+      241 tcgactgtgc atcagcaaag gaaatggcaa cagttctaga catgggagtt gaagcggagt
+      301 cgattgtgtt cgcccatcca tgcaaacgcc cgttggatct ggagtttgca attgagacta
+      361 atgttacggt acgtcttgtc tcggtacaat cgcagaacat cctgtgcctt tgcacgtgcg
+      421 gtgcaatgca ctgaccacca gaatattgag tacgtgttga agatgtgtgt gtgtacagcg
+      481 gatgacattt gactgcgtgg atgagctgga gaaggtggca gcggagtgcc cgcatgctga
+      541 gttggtgctc cgcattaggg cagatgaccc ttctgctgtt gtacaattcg gccacaagta
+      601 tggagcagat ccgcagacgg aggctcctat gctattggca gctgcaaagc agctcgagat
+      661 gaatgtggtg ggtgtgtcct tccatgttgg cagtggcagc cagtcgtgtg atgcctaccc
+      721 actagcagtc gaggcagctc gacgagtgtt tgatcaggca gcagacttag gttatgagat
+      781 gcagctgctc gatctagggg gtgggttctg gggacgtttt gatgctactg gacacgtgcc
+      841 gcttgaggat gtgtctgagg cgatcaattc tgcgctcgat cgtttcttcc cagtgaatag
+      901 cagcggaagg aaggtggagg tgattgcaga gcccgggagg tactttgcag aggcgtgtac
+      961 gacaatgtac gcactggtca caacagtcaa agatcgaccg gacggttcca ggtcgtacta
+     1021 catcaccgat ggtgtgtatg gctcgtttaa caacttggtg tatgatcacg gttctgtgac
+     1081 tgccaaagtg ttgcgaggcc cagggatgcc accggtgcag ccggtggaga cggagacgcg
+     1141 gttgccgagc acggtgtttg ggcccacgtg cgatggggtg gacttgatct tcaaggacgt
+     1201 tccaatgccg cttttgcggc ggggcgattg gctgcagttc cccaactttg gggcctacac
+     1261 catagcagga gcgtgtgcgt tcaacgggat ccctgtagac aaccctgata tcatgtatgt
+     1321 gtggagcgag gagccgacag gctcttggga gcattcagtg gcgatgctac gcaagggtgc
+     1381 ggacaaggac aatcctgctc tgcaggcccc agagcaccat ctgtgctttg ttgcagacct
+     1441 gcacgacctg gagtccatct gctgactacc tagcaacatc agaatcagat cctgcagagt
+     1501 agtgggtgta gcacagctca aggcaccaca tacatgtagc agtgtccagg ttaccgtctt
+     1561 gggtggttat gtaaatgtta aatcctctca tcgctttgga gtcgcacggt tgtcacgatc
+     1621 tacctcgaca cccctcctca tgtcgtccca gcgtaagttc ctgagcaggc ctttgcagcc
+     1681 tccgttcacg taacagtgat ctatgcagag ccagcctggg gaacagactc aaaacctaaa
+     1741 atcttgcatg cgaatgtatg gggtgaaatc tgtggcccgg cagcctgctc cagcgtctcc
+     1801 ttgctcgtga ggaacggacg cctccttcaa ctcatctccc tccatcggct cgcccatgct
+     1861 t
+//
+

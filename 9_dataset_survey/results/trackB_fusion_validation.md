@@ -98,7 +98,13 @@ One observation for later: the two *A. fuscideae* fusions have the same linker s
 size (465/549 and 455/531 nt). That fits a duplicated real gene better than two independent merges, but it has
 not been tested.
 
-**Still to add from `scripts/q3_fusion_gene_models.py` (not yet run):**
+**Corrected 30 Nov 2026.** This heading previously read "Still to add from `scripts/q3_fusion_gene_models.py`
+(**not yet run**)". **That is wrong — q3 ran on 19 Nov 2026**, and all five outputs are in `results_81/q3_*`.
+It was not re-run, because that would overwrite them. See `results/p31_q3_notes.md`. Note also that q3's
+proteome-scan call for the truncated `A0A1D2AC22` query **failed** (it reported 10–12 "fusions" per proteome,
+from 252 aa to 5,798 aa), which is why `RESEARCH_LOG.md` line 335 was withdrawn on 30 Nov.
+
+What q3 covered:
 
 - the same junction introns against a random sample of 400 genes from the same genome annotation (percentile;
   outlier = largest intron in its gene *and* above the genome's 95th percentile);

@@ -1,0 +1,2 @@
+(a) UniParc query controls: PASSED
+(b) scanner control: PASSED - best window NBIV01000020.1 +3 query 1-730 identity 100.0 %

@@ -1,0 +1,200 @@
+RID: GAMFFYRW016	
+Job Title:p29 Adiantum genome junction				
+Program: TBLASTN 
+Database: wgs (WGS_VDB://JABFUD02) 
+Query #1:  Query ID: lcl|Query_837561 Length: 219
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+Adiantum capillus-veneris isolate H3 chromosome 10                                                0          420    479   100%  9e-134 93.61  165055666  JABFUD0200000... 
+Adiantum capillus-veneris isolate H3 chromosome 11                                                0          65.5   65.5  33%   4e-10  47.22  163754988  JABFUD0200000... 
+Adiantum capillus-veneris isolate H3 chromosome 13                                                0          61.2   281   35%   9e-09  47.22  161428364  JABFUD0200000... 
+Adiantum capillus-veneris isolate H3 chromosome 22                                                0          44.3   44.3  27%   0.005  36.67  150505716  JABFUD0200000... 
+Adiantum capillus-veneris isolate H3 chromosome 14                                                0          44.3   44.3  34%   0.005  29.49  160835734  JABFUD0200000... 
+
+
+Alignments:
+
+>Adiantum capillus-veneris isolate H3 chromosome 10, whole genome sequence
+Sequence ID: JABFUD020000010.1 Length: 165055666
+Range 1: 56240364 to 56241020
+
+Score:420 bits(1080), Expect:9e-134, 
+Method:Compositional matrix adjust., 
+Identities:219/219(100%), Positives:219/219(100%), Gaps:0/219(0%)
+
+Query  1         DVLSCFRPATFsvavhvssvasvlsKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF  60
+                 DVLSCFRPATFSVAVHVSSVASVLSKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF
+Sbjct  56241020  DVLSCFRPATFSVAVHVSSVASVLSKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF  56240841
+
+Query  61        AEQKAGFQSAISKLPSQFECLKPMKSEILKNRPEDVVSNIYLCLKETSYFCSGLALEHLL  120
+                 AEQKAGFQSAISKLPSQFECLKPMKSEILKNRPEDVVSNIYLCLKETSYFCSGLALEHLL
+Sbjct  56240840  AEQKAGFQSAISKLPSQFECLKPMKSEILKNRPEDVVSNIYLCLKETSYFCSGLALEHLL  56240661
+
+Query  121       SAIDPVLVGPKSEDLDNLIKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAV  180
+                 SAIDPVLVGPKSEDLDNLIKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAV
+Sbjct  56240660  SAIDPVLVGPKSEDLDNLIKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAV  56240481
+
+Query  181       KCNSDVPLLALLSVLGAGFDVASKAELDLVRSLGIGGDR  219
+                 KCNSDVPLLALLSVLGAGFDVASKAELDLVRSLGIGGDR
+Sbjct  56240480  KCNSDVPLLALLSVLGAGFDVASKAELDLVRSLGIGGDR  56240364
+
+
+
+
+Range 2: 27786720 to 27786938
+
+Score:58.9 bits(141), Expect:6e-08, 
+Method:Compositional matrix adjust., 
+Identities:31/73(42%), Positives:39/73(53%), Gaps:0/73(0%)
+
+Query  139       IKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAG  198
+                 +K  I+ S+    + + DVG   +L   W  A PRVHPFYAVKCN+    L  L+   A 
+Sbjct  27786720  VKHHILHSENIPFWLLNDVGRTQQLMAEWTAAFPRVHPFYAVKCNNHPLFLRTLASAQAS  27786899
+
+Query  199       FDVASKAELDLVR  211
+                 FD AS  EL  V 
+Sbjct  27786900  FDYASSKELQQVH  27786938
+
+
+
+
+>Adiantum capillus-veneris isolate H3 chromosome 11, whole genome sequence
+Sequence ID: JABFUD020000011.1 Length: 163754988
+Range 1: 159014482 to 159014691
+
+Score:65.5 bits(158), Expect:4e-10, 
+Method:Compositional matrix adjust., 
+Identities:34/72(47%), Positives:41/72(56%), Gaps:2/72(2%)
+
+Query  139        IKKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAG  198
+                   K  I+ S  +  F++LDVG   +L   W  A PRVHPFY VKCN+    L  L+   AG
+Sbjct  159014691  TKHHILHS--DSPFWLLDVGCTQQLMAEWTTAFPRVHPFYTVKCNNHPLFLRTLASAEAG  159014518
+
+Query  199        FDVASKAELDLV  210
+                  FD ASK EL  V
+Sbjct  159014517  FDCASKEELQQV  159014482
+
+
+
+
+>Adiantum capillus-veneris isolate H3 chromosome 13, whole genome sequence
+Sequence ID: JABFUD020000013.1 Length: 161428364
+Range 1: 9398003 to 9398212
+
+Score:61.2 bits(147), Expect:9e-09, 
+Method:Compositional matrix adjust., 
+Identities:34/72(47%), Positives:41/72(56%), Gaps:2/72(2%)
+
+Query  140      KKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAGF  199
+                K  I+ S  +  F++LDVG   +L   W  A PRV PFYAVKCN+    L  L+   AGF
+Sbjct  9398003  KHHILHS--DSPFWLLDVGRTQQLMAEWTAAFPRVRPFYAVKCNNHPLFLRTLASAQAGF  9398176
+
+Query  200      DVASKAELDLVR  211
+                D A K EL  VR
+Sbjct  9398177  DCAIKEELQQVR  9398212
+
+
+
+
+Range 2: 5635075 to 5635260
+
+Score:61.2 bits(147), Expect:9e-09, 
+Method:Compositional matrix adjust., 
+Identities:31/62(50%), Positives:37/62(59%), Gaps:0/62(0%)
+
+Query  149      EDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAGFDVASKAELD  208
+                +  F++LDVG   +L   W  A PRV PFYAVKCN+    L  L+   AGFD ASK EL 
+Sbjct  5635260  DSPFWLLDVGRTQQLMAEWTAAFPRVRPFYAVKCNNHPLFLRTLASAQAGFDCASKEELQ  5635081
+
+Query  209      LV  210
+                 V
+Sbjct  5635080  QV  5635075
+
+
+
+
+Range 3: 9466219 to 9466395
+
+Score:60.5 bits(145), Expect:2e-08, 
+Method:Compositional matrix adjust., 
+Identities:30/59(51%), Positives:36/59(61%), Gaps:0/59(0%)
+
+Query  152      FYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAGFDVASKAELDLV  210
+                F++LDVG   +L   W  A PRV P+YAVKCN+    L  L+   AGFD ASK EL  V
+Sbjct  9466395  FWLLDVGRTQQLMAEWTAAFPRVRPYYAVKCNNHPLFLRTLASAQAGFDCASKEELQQV  9466219
+
+
+
+
+Range 4: 89989614 to 89989835
+
+Score:54.7 bits(130), Expect:2e-06, 
+Method:Compositional matrix adjust., 
+Identities:31/76(41%), Positives:39/76(51%), Gaps:2/76(2%)
+
+Query  140       KKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNSDVPLLALLSVLGAGF  199
+                 K  I+ S +   F++LDVG    L   W  A PRV PFY VKCN+       L+   AGF
+Sbjct  89989614  KHHILHSDI--PFWLLDVGRTQELVAEWTAAFPRVRPFYDVKCNNHHLFHRTLASAQAGF  89989787
+
+Query  200       DVASKAELDLVRSLGI  215
+                 D  +K EL  V S  +
+Sbjct  89989788  DCTNKEELQQVCSWHV  89989835
+
+
+
+
+Range 5: 5473336 to 5473464
+
+Score:44.3 bits(103), Expect:0.005, 
+Method:Compositional matrix adjust., 
+Identities:21/45(47%), Positives:28/45(62%), Gaps:2/45(4%)
+
+Query  140      KKQIVSSKMEDAFYVLDVGVVLRLWRTWKLAMPRVHPFYAVKCNS  184
+                K +I+ S  +  F++LDVG   +L   W  A P V PFYAVKCN+
+Sbjct  5473464  KHRILHS--DSPFWLLDVGRTQQLMAEWTTAFPHVRPFYAVKCNN  5473336
+
+
+
+
+>Adiantum capillus-veneris isolate H3 chromosome 22, whole genome sequence
+Sequence ID: JABFUD020000022.1 Length: 150505716
+Range 1: 46172081 to 46172254
+
+Score:44.3 bits(103), Expect:0.005, 
+Method:Compositional matrix adjust., 
+Identities:25/60(42%), Positives:37/60(61%), Gaps:2/60(3%)
+
+Query  1         DVLSCFRPATFsvavhvssvasvlsKSPIWGASVLPYGYVCDNYSMERLPGGGVVYFHTF  60
+                 +V+ CF+P  FS+A+H +  +     S  W +S +  GYVCD  + + LPGG VV +HTF
+Sbjct  46172254  NVVMCFKPRVFSLALHANGSSRKKMGS--WESSFVVKGYVCDGSTKQTLPGGSVVVYHTF  46172081
+
+
+
+
+>Adiantum capillus-veneris isolate H3 chromosome 14, whole genome sequence
+Sequence ID: JABFUD020000014.1 Length: 160835734
+Range 1: 86170069 to 86170302
+
+Score:44.3 bits(103), Expect:0.005, 
+Method:Compositional matrix adjust., 
+Identities:26/78(33%), Positives:42/78(53%), Gaps:4/78(5%)
+
+Query  2         VLSCFRPATFsvavhvssvasv---lsKSPIWGAS-VLPYGYVCDNYSMERLPGGGVVYF  57
+                 V++CF+P +  +++H S+        SK   W  S V+P GYVC N   + L G G+V F
+Sbjct  86170069  VVACFKPGSMVMSIHTSAGNGHGEPKSKCNSWCTSQVVPQGYVCKNSVRQELAGNGIVVF  86170248
+
+Query  58        HTFAEQKAGFQSAISKLP  75
+                 HTF  +++  +     +P
+Sbjct  86170249  HTFRRKRSSVEEEFGMMP  86170302
+
+
+
+
+
+
+
+		
+
+

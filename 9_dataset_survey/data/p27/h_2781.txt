@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Vary: accept,accept-encoding,x-uniprot-release,x-api-deployment-date, User-Agent
+Cache-Control: public, max-age=43200
+x-cache: miss cached
+Content-Type: application/json
+Access-Control-Allow-Credentials: true
+Access-Control-Expose-Headers: Link, X-Total-Results, X-UniProt-Release, X-UniProt-Release-Date, X-API-Deployment-Date
+X-API-Deployment-Date: 10-November-2026
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Date: Tue, 24 Nov 2026 08:15:08 GMT
+Access-Control-Max-Age: 1728000
+X-UniProt-Release: 2026_04
+Link: <https://rest.uniprot.org/uniprotkb/search?format=json&query=taxonomy_id%3A2781&cursor=verqtw3fkbzjjfcasyq2mijuvezq44ojshz48dtecu4zzx&size=1>; rel="next"
+X-Total-Results: 10750
+Transfer-Encoding: chunked
+Access-Control-Allow-Origin: *
+Connection: keep-alive
+Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Headers: DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization
+X-UniProt-Release-Date: 04-November-2026
+

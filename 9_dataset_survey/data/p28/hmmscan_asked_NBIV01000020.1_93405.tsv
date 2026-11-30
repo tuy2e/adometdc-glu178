@@ -1,0 +1,4 @@
+Family id	Family Accession	Clan	Env. Start	Env. End	Ali. Start	Ali. End	Model Start	Model End	Bit Score	Ind. E-value	Cond. E-value	Description
+SAM_decarbox	PF01536	None	28	351	30	322	3	298	273.8	2.59e-81	4.30e-85	"Adenosylmethionine decarboxylase"
+Orn_DAP_Arg_deC	PF00278	CL0105	85	710	387	710	5	95	35.1	1.58e-08	2.62e-12	"Pyridoxal-dependent decarboxylase, C-terminal sheet domain"
+Orn_Arg_deC_N	PF02784	CL0036	408	508	409	487	2	79	20.4	3.45e-04	5.73e-08	"Pyridoxal-dependent decarboxylase, pyridoxal binding domain"

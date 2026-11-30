@@ -1,0 +1,187 @@
+RID: G9398PD0014	
+Job Title:Protein Sequence 				
+Program: TBLASTN 
+Database: tsa (2 databases) 
+Query #1:  Query ID: lcl|Query_2708095 Length: 200
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+Gracilaria vermiculophylla Cluster-14487.23784                                                    0          111    111   100%  7e-26 33.48  4094       GILD01020738.1   
+Gracilaria vermiculophylla Cluster-14487.23444                                                    0          111    111   100%  7e-26 33.48  4107       GILD01020367.1   
+Gracilaria vermiculophylla Cluster-14487.9743                                                     0          111    111   100%  7e-26 33.48  4112       GILD01039417.1   
+Gracilaria vermiculophylla Cluster-14487.19358                                                    0          111    111   100%  7e-26 33.48  4282       GILD01015873.1   
+Gracilaria vermiculophylla Cluster-14487.11739                                                    0          111    111   100%  7e-26 33.48  4295       GILD01007503.1   
+Gracilaria vermiculophylla Cluster-14487.21261                                                    0          111    111   100%  7e-26 33.48  4300       GILD01017970.1   
+
+
+Alignments:
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.23784, transcribed RNA sequence
+Sequence ID: GILD01020738.1 Length: 4094
+Range 1: 2198 to 2878
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2198  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2377
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2378  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2557
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2558  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2737
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2738  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2878
+
+
+
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.23444, transcribed RNA sequence
+Sequence ID: GILD01020367.1 Length: 4107
+Range 1: 2211 to 2891
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2211  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2390
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2391  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2570
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2571  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2750
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2751  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2891
+
+
+
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.9743, transcribed RNA sequence
+Sequence ID: GILD01039417.1 Length: 4112
+Range 1: 2216 to 2896
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2216  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2395
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2396  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2575
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2576  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2755
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2756  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2896
+
+
+
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.19358, transcribed RNA sequence
+Sequence ID: GILD01015873.1 Length: 4282
+Range 1: 2198 to 2878
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2198  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2377
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2378  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2557
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2558  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2737
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2738  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2878
+
+
+
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.11739, transcribed RNA sequence
+Sequence ID: GILD01007503.1 Length: 4295
+Range 1: 2211 to 2891
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2211  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2390
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2391  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2570
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2571  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2750
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2751  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2891
+
+
+
+
+>TSA: Gracilaria vermiculophylla Cluster-14487.21261, transcribed RNA sequence
+Sequence ID: GILD01017970.1 Length: 4300
+Range 1: 2216 to 2896
+
+Score:111 bits(278), Expect:7e-26, 
+Method:Compositional matrix adjust., 
+Identities:82/227(36%), Positives:119/227(52%), Gaps:27/227(11%)
+
+Query  1     GYSMNALSKQTYMTMHITPEVEASYVSFEISGEvhnvavvvakvTRLFKPGRMTVVLVGG  60
+             GYSMNAL  +TY T+H+TPE +ASYVSFE+SGE+H++++ VAKV RLF+P   T+ L+G 
+Sbjct  2216  GYSMNALKARTYCTVHVTPEADASYVSFEVSGELHSISLQVAKVVRLFRPASFTLSLLGD  2395
+
+Query  61    IALQHEQMGMVPKMFEREYVHDVSAGEWCTGGAKICVSSF---SRERGAAYG--------  109
+                +HEQ   V ++ + ++      G    G     V SF   +RE GA  G        
+Sbjct  2396  APQEHEQCSSVARLLQADFACAWPLGTVRAGDLLGSVCSFRARAREGGAGDGAMGERVDS  2575
+
+Query  110   ----IGKRFGAIe------------vgegvgsfevgeIAGADEGCESLMIVDLKAVERGF  153
+                 +GK+FGA+                       G          + ++VDL  VER  
+Sbjct  2576  VALRVGKQFGAVAVEEGVSGVELAEQVACRNGGGGGGGGSGGGSGGATLMVDLCRVEREM  2755
+
+Query  154   EEVQERFGKGVDIRYEVRTNRAEGIVALLDCMGSRFEAEGEEDLEAL  200
+              EV    G+ V++RY V+ N A G++A+L+ +G+ FEA  E D+ AL
+Sbjct  2756  REVGRAVGRDVELRYLVKVNGARGVLAVLNEIGAAFEASDEMDVMAL  2896
+
+
+
+
+
+
+
+		
+
+

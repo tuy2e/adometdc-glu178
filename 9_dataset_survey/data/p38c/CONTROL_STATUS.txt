@@ -1,0 +1,2 @@
+PASSED: A0A9C7PQ51 CDS shifted by +1 base -> pair check identical=False, 725 mismatching columns (first 1); frame check first bad residue 1, offset that restores the frame 2 (expected 2: dropping one base is undone by skipping two more)
+  same pair unshifted: identical=True

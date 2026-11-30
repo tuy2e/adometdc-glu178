@@ -1,0 +1,44 @@
+  GCA_003194525.1: 1210 sequences, 39 s
+background: 39833 windows; top 15 distinct 5-mer counts [23, 23, 20, 19, 19, 18, 17, 16, 16, 16, 16, 15, 15, 15, 15]
+  bg NBIV01000092.1 +3 5mers=23 score=96 id=48.4 cols=64
+  bg NBIV01000098.1 +1 5mers=23 score=79 id=39.1 cols=87
+  bg NBIV01000124.1 +2 5mers=20 score=79 id=38.0 cols=129
+  bg NBIV01000058.1 -3 5mers=19 score=60 id=39.6 cols=96
+  bg NBIV01000112.1 +1 5mers=19 score=63 id=35.5 cols=107
+  bg NBIV01000380.1 -3 5mers=18 score=75 id=34.3 cols=315
+  bg NBIV01000166.1 -2 5mers=17 score=63 id=78.6 cols=14
+  bg NBIV01000052.1 -2 5mers=16 score=64 id=33.6 cols=122
+  bg NBIV01000069.1 -2 5mers=16 score=46 id=100.0 cols=7
+  bg NBIV01000172.1 -2 5mers=16 score=51 id=38.7 cols=31
+  bg NBIV01000179.1 -1 5mers=16 score=72 id=40.7 cols=113
+  bg NBIV01000001.1 -2 5mers=15 score=59 id=53.7 cols=54
+  bg NBIV01000011.1 +1 5mers=15 score=68 id=38.1 cols=134
+  bg NBIV01000015.1 -1 5mers=15 score=62 id=38.4 cols=146
+  bg NBIV01000022.1 -2 5mers=15 score=48 id=32.4 cols=37
+THRESH (max background SW among aligned windows) = 96; 15th background window has 15 5-mers
+  PLANT_A0A2V3IZY9: 1 sequences, 0 s
+A0A2V3IZY9     id 100.0% (730 cols)  5mers  723 rank 1-1  SW 3851 vs 96  -> CALLED   [POSITIVE CONTROL: the query itself (G. chorda fusion)]
+  PLANT_UPI00403BC8E0: 1 sequences, 0 s
+UPI00403BC8E0  id  46.9% (683 cols)  5mers   41 rank 1-1  SW 1410 vs 96  -> CALLED   [Agarophyton chilense AdoMetDC-ODC fusion]
+  PLANT_UPI00403B59D6: 1 sequences, 0 s
+UPI00403B59D6  id  45.7% (687 cols)  5mers   35 rank 1-1  SW 1324 vs 96  -> CALLED   [Gracilaria gracilis AdoMetDC-ODC fusion]
+  PLANT_P07805: 1 sequences, 0 s
+P07805         id  29.7% (323 cols)  5mers    4 rank 4240-7348  SW 134 vs 96  -> not called   [ODC, Trypanosoma brucei]
+  PLANT_O50657: 1 sequences, 0 s
+O50657         id  29.0% (293 cols)  5mers    0 rank -  SW 0 vs 96  -> not called   [lysine/ornithine decarboxylase, Selenomonas ruminantium]
+  PLANT_P11926: 1 sequences, 0 s
+P11926         id  28.6% (287 cols)  5mers    0 rank -  SW 0 vs 96  -> not called   [ODC, human]
+  PLANT_A0A2V3IYX3: 1 sequences, 0 s
+A0A2V3IYX3     id  28.0% (50 cols)  5mers    0 rank -  SW 0 vs 96  -> not called   [G. chorda standalone ODC-family (also native in this genome, NBIV01000025.1)]
+  PLANT_A0A9C7PSP6: 1 sequences, 0 s
+A0A9C7PSP6     id  27.9% (305 cols)  5mers    3 rank 7348-12660  SW 50 vs 96  -> not called   [Galdieria partita standalone ODC]
+  PLANT_A0A9C7Q3X8: 1 sequences, 0 s
+A0A9C7Q3X8     id  27.7% (307 cols)  5mers    3 rank 7348-12660  SW 53 vs 96  -> not called   [Galdieria partita standalone ODC]
+  PLANT_P93351: 1 sequences, 0 s
+P93351         id  25.9% (293 cols)  5mers    4 rank 4240-7348  SW 137 vs 96  -> not called   [ODC 1B, tobacco]
+  PLANT_P08432: 1 sequences, 0 s
+P08432         id  25.2% (326 cols)  5mers    3 rank 7348-12660  SW 58 vs 96  -> not called   [ODC, yeast]
+  PLANT_P00558: 1 sequences, 0 s
+P00558         id  24.0% (96 cols)  5mers    0 rank -  SW 0 vs 96  -> not called   [NEGATIVE CONTROL: human phosphoglycerate kinase 1 (not a decarboxylase)]
+positive control A0A2V3IZY9: called; negative control P00558: not called -> PASSED
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\results\p38a_scanner_sensitivity.tsv

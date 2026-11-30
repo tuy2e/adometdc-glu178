@@ -1,0 +1,99 @@
+RID: G92XD0DT014	
+Job Title:02_Chloropicon_junction				
+Program: TBLASTN 
+Database: tsa (3 databases) 
+Query #1:  Query ID: lcl|Query_2059935 Length: 264
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+TSA: Chloropicon maureeniae, TRINITY-DN19047-c1-g1-i1                                             0          243    243   100%  7e-71 50.73  3588       HBQS01015189.1   
+TSA: Chloropicon maureeniae, TRINITY-DN19473-c0-g1-i1                                             0          150    150   100%  1e-38 35.79  3403       HBQA01027382.1   
+TSA: Chloropicon maureeniae, TRINITY-DN5313-c0-g1-i1                                              0          68.6   68.6  22%   2e-10 49.15  1802       HBQA01046212.1   
+
+
+Alignments:
+
+>TSA: Chloropicon maureeniae, TRINITY-DN19047-c1-g1-i1, transcribed RNA sequence
+Sequence ID: HBQS01015189.1 Length: 3588
+Range 1: 1714 to 2511
+
+Score:243 bits(619), Expect:7e-71, 
+Method:Compositional matrix adjust., 
+Identities:140/274(51%), Positives:184/274(67%), Gaps:19/274(6%)
+
+Query  2     ETLVTIHITPEDSFSYASIEVCGIKRSEDFDSNAFVQLVADLFKPQSLYVVATCDGFASA  61
+             +T VTIHITPED+FSYAS+E  G  R   FD+   +Q VA LF+P+++YV +TCDG +S+
+Sbjct  1714  DTFVTIHITPEDNFSYASVEFFGWNRDACFDAKRMLQYVASLFRPENMYVASTCDGVSSS  1893
+
+Query  62    LEWCDCKLGHSEP-----GAGSGQMFEKLFSANQVMTRYGNCAFHAFASD-GVREEFGSG  115
+             +   D   G          A S + + +LFS NQ ++ YG+C F A   + G + + G  
+Sbjct  1894  V--MDTSFGFKSETFPNGAASSAEDYRELFSMNQALSSYGHCCFQALVPEAGKKAKDGVQ  2067
+
+Query  116   NMAAKLDK--PPFSPITVLREDGMsfsdssssgssEEAQRDETLLPLSES--DMDTNFVK  171
+                 +L+K   P SP+TVL E       ++ S   +E    +    +S+   D+DTNFVK
+Sbjct  2068  YPVKRLEKLEDPSSPVTVLGE------CNAGSPFEQEGINHDVFKQVSKPQLDLDTNFVK  2229
+
+Query  172   -RVRADTIETSNCVERYAGCKIRELGLEDTFYVFDLGNVYRRMKTWQRLLPRVKPFYAVK  230
+              + +ADTIET+  V+ YA  KIR+L LEDTFYVFDLGNVYRRMKTW++L+PRVKPFYAVK
+Sbjct  2230  LKGKADTIETAASVDAYAAAKIRDLSLEDTFYVFDLGNVYRRMKTWKQLMPRVKPFYAVK  2409
+
+Query  231   CNPDPGVLSTLASLGTGFDCASQMELESVLSLGV  264
+             CNPD G+LSTLA+LG+GFDCASQ+EL SVLSLGV
+Sbjct  2410  CNPDVGILSTLATLGSGFDCASQVELNSVLSLGV  2511
+
+
+
+
+>TSA: Chloropicon maureeniae, TRINITY-DN19473-c0-g1-i1, transcribed RNA sequence
+Sequence ID: HBQA01027382.1 Length: 3403
+Range 1: 1209 to 2081
+
+Score:150 bits(379), Expect:1e-38, 
+Method:Compositional matrix adjust., 
+Identities:107/299(36%), Positives:149/299(49%), Gaps:43/299(14%)
+
+Query  1     GETLVTIHITPEDSFSYASIEVCGIKRSEDF----DSNAFVQLVADLFKPQSLYVVATC-  55
+             G  L++IHITP+++ SYAS+E  G     +     D +  V+ +  +FKP+ + V A+  
+Sbjct  1209  GTGLLSIHITPQEACSYASVEFSGFACPGETGGLPDPDELVRRIHGMFKPEVMCVAASSA  1388
+
+Query  56    --DGFASALEWCDCKLGHSEPGAGSGQMFEKLFSANQVMTRYGNCAFHAFASD-------  106
+               +   SA        G  + GAGS       ++ +  +  +G  AF   A+        
+Sbjct  1389  CPEDDVSAFFRGKWMRGVGKGGAGS-------WTRSHSLGAWGEVAFQTLAARAEPRRQP  1547
+
+Query  107   --------GVREEFGSGNMAAKLDKPPFSPITVLREDGMsfsdssssgssEEAQRDET--  156
+                     G  +E        ++   P SP + L E  +    +     ++++ +DE   
+Sbjct  1548  LLRSLAPCGATQEGRPAGEVVEVGSKPASPCSTL-EGSLKPGAAGRDLFAQDSSQDEAGS  1724
+
+Query  157   ----LLPLSESDMDTNFVKRVRA-------DTIETSNCVERYAGCKIRELGLEDTFYVFD  205
+                 L  L+E  + T F     A       + I  S  V   A  KI  LGLEDTFYV D
+Sbjct  1725  DSSELSHLTELSLSTEFPAEAAAPMHEAACEPIGCSEDVASVAAGKIARLGLEDTFYVTD  1904
+
+Query  206   LGNVYRRMKTWQRLLPRVKPFYAVKCNPDPGVLSTLASLGTGFDCASQMELESVLSLGV  264
+             LGNV+RR++TW+ LLP V PFYAVKCNPDPG+LS LASLG GFDCAS  ELE VL+LGV
+Sbjct  1905  LGNVHRRLRTWRALLPTVHPFYAVKCNPDPGILSLLASLGCGFDCASSGELEQVLALGV  2081
+
+
+
+
+>TSA: Chloropicon maureeniae, TRINITY-DN5313-c0-g1-i1, transcribed RNA sequence
+Sequence ID: HBQA01046212.1 Length: 1802
+Range 1: 479 to 655
+
+Score:68.6 bits(166), Expect:2e-10, 
+Method:Compositional matrix adjust., 
+Identities:29/59(49%), Positives:41/59(69%), Gaps:0/59(0%)
+
+Query  199  DTFYVFDLGNVYRRMKTWQRLLPRVKPFYAVKCNPDPGVLSTLASLGTGFDCASQMELE  257
+            DTFY+ D+  V  + K ++  +PRV+PFYAVKCNPD  ++STL + G G D AS  E++
+Sbjct  479  DTFYLVDITTVILKYKYFKEYMPRVQPFYAVKCNPDSFLISTLVACGAGLDVASMPEMQ  655
+
+
+
+
+
+
+
+		
+
+

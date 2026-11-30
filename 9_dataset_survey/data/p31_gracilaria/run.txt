@@ -1,0 +1,165 @@
+  GCA_003194525.1: 1211 sequences, 54 s
+  GCA_003194525.1 #1 NBIV01000020.1 +3 5mers=723 q 1-730 cols=730 id=100.0% score=3851 | AdoMetDC 100.0 linker 100.0 ODC 100.0
+  GCA_003194525.1 #2 NBIV01000092.1 +3 5mers=23 q 585-670 cols=64 id=48.4% score=96 | AdoMetDC  linker  ODC 48.4
+  GCA_003194525.1 #3 NBIV01000098.1 +1 5mers=23 q 589-681 cols=87 id=39.1% score=79 | AdoMetDC  linker  ODC 39.1
+  GCA_003194525.1 #4 NBIV01000124.1 +2 5mers=20 q 521-666 cols=129 id=38.0% score=79 | AdoMetDC  linker  ODC 38.0
+  GCA_003194525.1 #5 NBIV01000058.1 -3 5mers=19 q 529-651 cols=96 id=39.6% score=60 | AdoMetDC  linker  ODC 39.6
+  GCA_003194525.1 #6 NBIV01000112.1 +1 5mers=19 q 569-677 cols=107 id=35.5% score=63 | AdoMetDC  linker  ODC 35.5
+  GCA_003194525.1 #7 NBIV01000380.1 -3 5mers=18 q 365-714 cols=315 id=34.3% score=75 | AdoMetDC  linker 34.6 ODC 34.3
+  GCA_003194525.1 #8 NBIV01000166.1 -2 5mers=17 q 654-667 cols=14 id=78.6% score=63 | AdoMetDC  linker  ODC 78.6
+  GCA_003194525.1 #9 NBIV01000052.1 -2 5mers=16 q 449-582 cols=122 id=33.6% score=64 | AdoMetDC  linker  ODC 33.6
+  GCA_003194525.1 #10 NBIV01000069.1 -2 5mers=16 q 11-17 cols=7 id=100.0% score=46 | AdoMetDC  linker  ODC 
+  GCA_003194525.1 #11 NBIV01000172.1 -2 5mers=16 q 642-672 cols=31 id=38.7% score=51 | AdoMetDC  linker  ODC 38.7
+  GCA_003194525.1 #12 NBIV01000179.1 -1 5mers=16 q 523-656 cols=113 id=40.7% score=72 | AdoMetDC  linker  ODC 40.7
+  GCA_003194525.1 #13 NBIV01000001.1 -2 5mers=15 q 602-667 cols=54 id=53.7% score=59 | AdoMetDC  linker  ODC 53.7
+  GCA_003194525.1 #14 NBIV01000011.1 +1 5mers=15 q 568-730 cols=134 id=38.1% score=68 | AdoMetDC  linker  ODC 38.1
+  GCA_003194525.1 #15 NBIV01000015.1 -1 5mers=15 q 538-702 cols=146 id=38.4% score=62 | AdoMetDC  linker  ODC 38.4
+  GCA_003194525.1: 40052 windows with >= 3 seed hits
+PASSED: control best window NBIV01000020.1 +3 query 1-730 identity 100.0 %
+downloading GCA_049174655.1 ...
+  saved C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_gracilaria\genomes\GCA_049174655.1.fna (169.7 MB)
+  GCA_049174655.1: 2000 sequences scanned, 19 s
+  GCA_049174655.1: 4000 sequences scanned, 25 s
+  GCA_049174655.1: 6000 sequences scanned, 32 s
+  GCA_049174655.1: 8000 sequences scanned, 41 s
+  GCA_049174655.1: 10000 sequences scanned, 50 s
+  GCA_049174655.1: 12000 sequences scanned, 63 s
+  GCA_049174655.1: 14000 sequences scanned, 79 s
+  GCA_049174655.1: 16000 sequences scanned, 89 s
+  GCA_049174655.1: 18000 sequences scanned, 103 s
+  GCA_049174655.1: 20000 sequences scanned, 113 s
+  GCA_049174655.1: 20097 sequences, 114 s
+  GCA_049174655.1 #1 JBMBRG010001080.1 +2 5mers=32 q 569-706 cols=124 id=32.3% score=70 | AdoMetDC  linker  ODC 32.3
+  GCA_049174655.1 #2 JBMBRG010012170.1 -3 5mers=30 q 470-594 cols=102 id=40.2% score=65 | AdoMetDC  linker  ODC 40.2
+  GCA_049174655.1 #3 JBMBRG010011850.1 +2 5mers=29 q 380-621 cols=206 id=37.4% score=62 | AdoMetDC  linker 30.8 ODC 37.8
+  GCA_049174655.1 #4 JBMBRG010012170.1 -1 5mers=29 q 571-713 cols=122 id=32.8% score=69 | AdoMetDC  linker  ODC 32.8
+  GCA_049174655.1 #5 JBMBRG010019559.1 -2 5mers=29 q 529-728 cols=182 id=34.1% score=84 | AdoMetDC  linker  ODC 34.1
+  GCA_049174655.1 #6 JBMBRG010012062.1 -1 5mers=28 q 387-639 cols=228 id=35.1% score=62 | AdoMetDC  linker 50.0 ODC 34.7
+  GCA_049174655.1 #7 JBMBRG010014743.1 +3 5mers=28 q 375-602 cols=211 id=34.6% score=88 | AdoMetDC  linker 27.8 ODC 35.2
+  GCA_049174655.1 #8 JBMBRG010015385.1 -3 5mers=28 q 417-666 cols=244 id=27.9% score=54 | AdoMetDC  linker  ODC 27.9
+  GCA_049174655.1 #9 JBMBRG010019131.1 +1 5mers=28 q 568-668 cols=101 id=35.6% score=76 | AdoMetDC  linker  ODC 35.6
+  GCA_049174655.1 #10 JBMBRG010000005.1 -3 5mers=26 q 342-602 cols=242 id=29.8% score=80 | AdoMetDC  linker 29.4 ODC 29.8
+  GCA_049174655.1 #11 JBMBRG010000754.1 +3 5mers=26 q 569-652 cols=79 id=32.9% score=68 | AdoMetDC  linker  ODC 32.9
+  GCA_049174655.1 #12 JBMBRG010002162.1 +2 5mers=26 q 307-588 cols=261 id=28.4% score=58 | AdoMetDC 50.0 linker 24.6 ODC 28.3
+  GCA_049174655.1 #13 JBMBRG010011579.1 -2 5mers=26 q 565-666 cols=95 id=37.9% score=74 | AdoMetDC  linker  ODC 37.9
+  GCA_049174655.1 #14 JBMBRG010015280.1 -1 5mers=26 q 384-586 cols=175 id=34.9% score=65 | AdoMetDC  linker 55.6 ODC 33.7
+  GCA_049174655.1 #15 JBMBRG010016137.1 -3 5mers=26 q 379-421 cols=41 id=43.9% score=63 | AdoMetDC  linker 57.1 ODC 37.0
+  GCA_049174655.1: 42429 windows with >= 3 seed hits
+downloading GCA_042902725.1 ...
+  saved C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_gracilaria\genomes\GCA_042902725.1.fna (132.0 MB)
+  GCA_042902725.1: 2000 sequences scanned, 13 s
+  GCA_042902725.1: 4000 sequences scanned, 16 s
+  GCA_042902725.1: 6000 sequences scanned, 18 s
+  GCA_042902725.1: 8000 sequences scanned, 19 s
+  GCA_042902725.1: 10000 sequences scanned, 21 s
+  GCA_042902725.1: 12000 sequences scanned, 22 s
+  GCA_042902725.1: 14000 sequences scanned, 24 s
+  GCA_042902725.1: 16000 sequences scanned, 25 s
+  GCA_042902725.1: 18000 sequences scanned, 27 s
+  GCA_042902725.1: 20000 sequences scanned, 30 s
+  GCA_042902725.1: 22000 sequences scanned, 35 s
+  GCA_042902725.1: 24000 sequences scanned, 40 s
+  GCA_042902725.1: 26000 sequences scanned, 44 s
+  GCA_042902725.1: 28000 sequences scanned, 48 s
+  GCA_042902725.1: 30000 sequences scanned, 52 s
+  GCA_042902725.1: 32000 sequences scanned, 57 s
+  GCA_042902725.1: 34000 sequences scanned, 63 s
+  GCA_042902725.1: 36000 sequences scanned, 69 s
+  GCA_042902725.1: 38000 sequences scanned, 74 s
+  GCA_042902725.1: 40000 sequences scanned, 79 s
+  GCA_042902725.1: 42000 sequences scanned, 83 s
+  GCA_042902725.1: 44000 sequences scanned, 86 s
+  GCA_042902725.1: 46000 sequences scanned, 90 s
+  GCA_042902725.1: 48000 sequences scanned, 94 s
+  GCA_042902725.1: 50000 sequences scanned, 97 s
+  GCA_042902725.1: 52000 sequences scanned, 102 s
+  GCA_042902725.1: 54000 sequences scanned, 106 s
+  GCA_042902725.1: 56000 sequences scanned, 111 s
+  GCA_042902725.1: 58000 sequences scanned, 115 s
+  GCA_042902725.1: 60000 sequences scanned, 118 s
+  GCA_042902725.1: 62000 sequences scanned, 124 s
+  GCA_042902725.1: 64000 sequences scanned, 128 s
+  GCA_042902725.1: 66000 sequences scanned, 133 s
+  GCA_042902725.1: 68000 sequences scanned, 138 s
+  GCA_042902725.1: 70000 sequences scanned, 144 s
+  GCA_042902725.1: 72000 sequences scanned, 150 s
+  GCA_042902725.1: 74000 sequences scanned, 154 s
+  GCA_042902725.1: 76000 sequences scanned, 158 s
+  GCA_042902725.1: 78000 sequences scanned, 161 s
+  GCA_042902725.1: 80000 sequences scanned, 165 s
+  GCA_042902725.1: 82000 sequences scanned, 169 s
+  GCA_042902725.1: 84000 sequences scanned, 174 s
+  GCA_042902725.1: 86000 sequences scanned, 178 s
+  GCA_042902725.1: 88000 sequences scanned, 183 s
+  GCA_042902725.1: 90000 sequences scanned, 188 s
+  GCA_042902725.1: 92000 sequences scanned, 192 s
+  GCA_042902725.1: 94000 sequences scanned, 195 s
+  GCA_042902725.1: 96000 sequences scanned, 199 s
+  GCA_042902725.1: 98000 sequences scanned, 202 s
+  GCA_042902725.1: 100000 sequences scanned, 207 s
+  GCA_042902725.1: 102000 sequences scanned, 210 s
+  GCA_042902725.1: 104000 sequences scanned, 214 s
+  GCA_042902725.1: 106000 sequences scanned, 218 s
+  GCA_042902725.1: 108000 sequences scanned, 221 s
+  GCA_042902725.1: 110000 sequences scanned, 222 s
+  GCA_042902725.1: 112000 sequences scanned, 224 s
+  GCA_042902725.1: 114000 sequences scanned, 225 s
+  GCA_042902725.1: 116000 sequences scanned, 230 s
+  GCA_042902725.1: 118000 sequences scanned, 235 s
+  GCA_042902725.1: 120000 sequences scanned, 239 s
+  GCA_042902725.1: 122000 sequences scanned, 243 s
+  GCA_042902725.1: 124000 sequences scanned, 247 s
+  GCA_042902725.1: 126000 sequences scanned, 252 s
+  GCA_042902725.1: 128000 sequences scanned, 255 s
+  GCA_042902725.1: 130000 sequences scanned, 259 s
+  GCA_042902725.1: 132000 sequences scanned, 263 s
+  GCA_042902725.1: 134000 sequences scanned, 268 s
+  GCA_042902725.1: 136000 sequences scanned, 273 s
+  GCA_042902725.1: 138000 sequences scanned, 278 s
+  GCA_042902725.1: 140000 sequences scanned, 282 s
+  GCA_042902725.1: 142000 sequences scanned, 286 s
+  GCA_042902725.1: 144000 sequences scanned, 290 s
+  GCA_042902725.1: 146000 sequences scanned, 294 s
+  GCA_042902725.1: 148000 sequences scanned, 297 s
+  GCA_042902725.1: 150000 sequences scanned, 301 s
+  GCA_042902725.1: 152000 sequences scanned, 304 s
+  GCA_042902725.1: 154000 sequences scanned, 310 s
+  GCA_042902725.1: 156000 sequences scanned, 315 s
+  GCA_042902725.1: 158000 sequences scanned, 319 s
+  GCA_042902725.1: 159925 sequences, 323 s
+  GCA_042902725.1 #1 JBHZFV010022214.1 +1 5mers=10 q 349-403 cols=51 id=29.4% score=55 | AdoMetDC  linker 30.0 ODC 27.3
+  GCA_042902725.1 #2 JBHZFV010073363.1 -2 5mers=10 q 569-718 cols=139 id=30.9% score=70 | AdoMetDC  linker  ODC 30.9
+  GCA_042902725.1 #3 JBHZFV010074363.1 -1 5mers=10 q 287-519 cols=205 id=31.7% score=59 | AdoMetDC 37.5 linker 29.4 ODC 31.4
+  GCA_042902725.1 #4 JBHZFV010004448.1 -2 5mers=9 q 661-680 cols=20 id=45.0% score=45 | AdoMetDC  linker  ODC 45.0
+  GCA_042902725.1 #5 JBHZFV010091184.1 +3 5mers=9 q 486-668 cols=175 id=34.3% score=84 | AdoMetDC  linker  ODC 34.3
+  GCA_042902725.1 #6 JBHZFV010099974.1 -1 5mers=9 q 646-667 cols=22 id=54.5% score=49 | AdoMetDC  linker  ODC 54.5
+  GCA_042902725.1 #7 JBHZFV010071813.1 +2 5mers=8 q 338-711 cols=333 id=33.0% score=76 | AdoMetDC  linker 36.6 ODC 32.5
+  GCA_042902725.1 #8 JBHZFV010075027.1 +1 5mers=8 q 314-401 cols=77 id=29.9% score=48 | AdoMetDC 40.0 linker 30.2 ODC 22.2
+  GCA_042902725.1 #9 JBHZFV010077801.1 -2 5mers=8 q 571-665 cols=84 id=34.5% score=68 | AdoMetDC  linker  ODC 34.5
+  GCA_042902725.1 #10 JBHZFV010079131.1 -3 5mers=8 q 475-717 cols=207 id=39.6% score=81 | AdoMetDC  linker  ODC 39.6
+  GCA_042902725.1 #11 JBHZFV010083348.1 +1 5mers=8 q 373-605 cols=211 id=29.4% score=82 | AdoMetDC  linker 25.0 ODC 29.8
+  GCA_042902725.1 #12 JBHZFV010099974.1 +2 5mers=8 q 8-67 cols=60 id=25.0% score=44 | AdoMetDC 21.4 linker  ODC 
+  GCA_042902725.1 #13 JBHZFV010109490.1 +2 5mers=8 q 568-680 cols=101 id=35.6% score=58 | AdoMetDC  linker  ODC 35.6
+  GCA_042902725.1 #14 JBHZFV010148819.1 -3 5mers=8 q 11-51 cols=41 id=26.8% score=48 | AdoMetDC 23.1 linker  ODC 
+  GCA_042902725.1 #15 JBHZFV010151042.1 -3 5mers=8 q 346-516 cols=159 id=36.5% score=57 | AdoMetDC  linker 38.3 ODC 35.7
+  GCA_042902725.1: 6693 windows with >= 3 seed hits
+downloading GCA_990207023.1 ...
+  saved C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_gracilaria\genomes\GCA_990207023.1.fna (105.7 MB)
+  GCA_990207023.1: 99 sequences, 38 s
+  GCA_990207023.1 #1 OZ587205.1 -2 5mers=49 q 26-728 cols=679 id=48.9% score=1411 | AdoMetDC 56.1 linker 32.4 ODC 46.2
+  GCA_990207023.1 #2 OZ587199.1 -3 5mers=20 q 574-665 cols=89 id=43.8% score=71 | AdoMetDC  linker  ODC 43.8
+  GCA_990207023.1 #3 OZ587213.1 +1 5mers=20 q 569-729 cols=133 id=39.8% score=68 | AdoMetDC  linker  ODC 39.8
+  GCA_990207023.1 #4 OZ587202.1 +1 5mers=19 q 583-666 cols=73 id=45.2% score=60 | AdoMetDC  linker  ODC 45.2
+  GCA_990207023.1 #5 OZ587202.1 -1 5mers=19 q 110-174 cols=63 id=28.6% score=46 | AdoMetDC 28.6 linker  ODC 
+  GCA_990207023.1 #6 OZ587204.1 +3 5mers=19 q 646-663 cols=18 id=66.7% score=56 | AdoMetDC  linker  ODC 66.7
+  GCA_990207023.1 #7 OZ587205.1 -2 5mers=19 q 654-668 cols=15 id=80.0% score=53 | AdoMetDC  linker  ODC 80.0
+  GCA_990207023.1 #8 OZ587206.1 -2 5mers=19 q 569-726 cols=109 id=46.8% score=95 | AdoMetDC  linker  ODC 46.8
+  GCA_990207023.1 #9 OZ587206.1 -2 5mers=18 q 335-382 cols=47 id=34.0% score=48 | AdoMetDC  linker 34.0 ODC 
+  GCA_990207023.1 #10 OZ587213.1 -1 5mers=18 q 564-641 cols=72 id=48.6% score=99 | AdoMetDC  linker  ODC 48.6
+  GCA_990207023.1 #11 OZ587214.1 +3 5mers=18 q 472-682 cols=200 id=31.5% score=69 | AdoMetDC  linker  ODC 31.5
+  GCA_990207023.1 #12 OZ587219.1 +2 5mers=18 q 575-672 cols=94 id=27.7% score=45 | AdoMetDC  linker  ODC 27.7
+  GCA_990207023.1 #13 OZ587200.1 -1 5mers=17 q 627-670 cols=41 id=41.5% score=54 | AdoMetDC  linker  ODC 41.5
+  GCA_990207023.1 #14 OZ587217.1 -2 5mers=17 q 572-660 cols=71 id=43.7% score=60 | AdoMetDC  linker  ODC 43.7
+  GCA_990207023.1 #15 OZ587202.1 -3 5mers=16 q 350-485 cols=127 id=28.3% score=58 | AdoMetDC  linker 33.3 ODC 25.9
+  GCA_990207023.1: 45611 windows with >= 3 seed hits
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_gracilaria\p31_gracilaria_scan.tsv

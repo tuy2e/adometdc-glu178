@@ -1,0 +1,99 @@
+LOCUS       GLJD01005000            2610 bp    RNA     linear   TSA 14-NOV-2025
+DEFINITION  TSA: Adiantum capillus-veneris Adicap#TRINITY_DN1547_c0_g1,
+            transcribed RNA sequence.
+ACCESSION   GLJD01005000
+VERSION     GLJD01005000.1
+DBLINK      BioProject: PRJNA1180065
+            BioSample: SAMN44512100, SAMN44512101, SAMN44512102, SAMN44512103,
+            SAMN44512104, SAMN44512105
+            Sequence Read Archive: SRR31173707, SRR31173718, SRR31173729,
+            SRR31173740, SRR31173791, SRR31173792
+KEYWORDS    TSA; Transcriptome Shotgun Assembly.
+SOURCE      Adiantum capillus-veneris
+  ORGANISM  Adiantum capillus-veneris
+            Eukaryota; Viridiplantae; Streptophyta; Embryophyta; Tracheophyta;
+            Polypodiopsida; Polypodiidae; Polypodiales; Pteridineae;
+            Pteridaceae; Vittarioideae; Adiantum.
+REFERENCE   1  (bases 1 to 2610)
+  AUTHORS   Sondervan,V.M., Eshel,G., Varala,K., Frangos,S., Katari,M.S.,
+            Jeffers,T.L., Zumajo-Cardona,C., Nigris,S., DeGironimo,L.,
+            Smalls,T., McCombie,R.W., Little,D.P., Ambrose,B., Stevenson,D.W.
+            and Coruzzi,G.
+  TITLE     Developmentally regulated genes drive phylogenomic splits in ovule
+            evolution
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2610)
+  AUTHORS   Sondervan,V.M. and Eshel,G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-SEP-2025) Biology, New York University, 12 Waverly
+            Pl, New York, NY 10003, USA
+COMMENT     Reads were trimmed to remove Illumina adapter sequences, low
+            quality 3' bases (if the mean of a 5 bp sliding window drops below
+            Phred score of 20), and trimmed reads smaller than 25 bp. Contigs
+            were assembled using Trinity v2.15.0 using default parameters and
+            protein predictions were made with Transdecoder v5.5.0 using
+            --retain_pfam_hits for PFAM domains identified by hmmscan.
+            CD-Hit-EST v4.8.1 was run with parameters  -T 0 -c 0.98 -G 0 -aS 1
+            -n 8 -r 1 -g 1  to cluster and remove redundant sequences.
+            Non-plant sequences were identified and removed by running BLAST
+            searches against the NCBI nr database with the PhyloGeneious
+            pipeline script qsblastg.pl. Sequences were finally filtered to
+            only keep the longest isoform for each gene.
+            
+            ##Assembly-Data-START##
+            Assembly Method       :: Trinity 2.15.0
+            Sequencing Technology :: Illumina NextSeq
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..2610
+                     /organism="Adiantum capillus-veneris"
+                     /mol_type="transcribed RNA"
+                     /submitter_seqid="Adicap#TRINITY_DN1547_c0_g1"
+                     /db_xref="taxon:13818"
+ORIGIN      
+        1 atgggtgcca cgcgcaagtt acagggtgag atcgacaaag ttttgaagaa ggttcaggaa
+       61 ggagtacatg attttgacag catatggaac aaggtctatg acacagaaaa tgctaatcaa
+      121 agggagaaat tcgaggcaga cctgaagaaa gagataaaga agctgcaaag atacagagac
+      181 cagatcaaaa cctggcttca atcatctgaa atcaaggaca agaaggcttt gttggatgca
+      241 cggaagctta ttgaacgtga gatggaacga tttaaagttt gcgaaaaaga aaccaaaacc
+      301 aaagcgtttt ccaaagaagg actaggtcaa cagcctaaaa ctgatcctag agagaaagct
+      361 aaaagtgaat cacgagactg gctgaataac atggttagtg agttggagtc tcaagttgat
+      421 ttttttgagg cagagataga gggcttaacg gtgaaaaagg gcaaaagccg gccgcctcga
+      481 ttggcccatt tagaggagtc tattggtagg cataagcaac acattgtgaa gctcgaacaa
+      541 atcttaagac tcctggacaa tgatggtgtg agcccggaac aggtcaatga tgtcaaagac
+      601 cttgttgaag actacataga acgcaatcag gatgacttcg atgatttttc tgaagtggat
+      661 gagctgtata gttccatacc tcttgaaaag atcgaagcct tagaaaacat ggagtccata
+      721 gccagcgtga cttcggtgct tttgagtaaa gacaaggcgt caaaggatgc tttttcggat
+      781 gataccatta ctcagagtgg tgttgatagt gggagcaaaa caccaccctt gcaaacacag
+      841 caagaaccac cagttgcagg atcagttagt gtgcctggaa acaatcccac tgtctcactg
+      901 ttagaagcta ctaatggggt ttccgttggt agcccaacta ttttatcatc agctagggtc
+      961 tcaaagatca gcaatcagtc actgccttcg tctcctgtta gttttgcaag tgcagtgtca
+     1021 gaagaagaag ggggaagctt tctggggcgt aatgtcagtc tcacaagagg tgctggaaga
+     1081 ggaactttgc cattgagcgt gaatgctggg cagcctacac cacttgtttc cattgggatg
+     1141 gctactggct ctgctgtggt gaccccttcc agaagccatg gaattggttc ttcgattcca
+     1201 gattcgagta aaagaaacgt gttggcaggt gacgagaggt tgatgactgg aggcttaacg
+     1261 cagcagctta acccatcagg atctcaaaac agattcatgc agcctacctc caaattggca
+     1321 gatattgtaa ccgaaacagg agcgtcaaat gatgggggtg ttataggagg tggtaggatg
+     1381 ttctcttcac caggaagcca atggaggtcg tctgcagcaa ttcccttcca atcaccagag
+     1441 cctggtcaat tcttgacaag gacagagata gctcctgacc aaaagcagaa gtttttgcaa
+     1501 cgttttcagc aggtttctca gcagcagcag aataacaatc ctcttttggc aagtgcacaa
+     1561 caaatggcac acatggcagc tacaaatcag aagcaggtac agctgcagtt attacaaaat
+     1621 caaccaggtt ctttgttgca gaacacagtt ttgcagcagc aacaacagcc gggtcttcct
+     1681 cttggagggc aggctcaagt tgcgtccaca tccacagctc aatctcaaac aagcctgcaa
+     1741 caaggattac aggcacaaca aatcacaagt cttcctgctg cccagcagat ggctctttcg
+     1801 gcaggagttc cagggaagga aaatgaagcg gcctcctcac gaatgggaga cttttcaggg
+     1861 tcaaatccac agcataagct gctggacgat ggaaaaagcg agactgcaac cccgtatgtc
+     1921 cggccttttt ttaagagtga ggatgatctg aagaatgctg acacttttga tgtttctgtc
+     1981 agtggaccgg gtacccttgc agagctgagc cggtggtcga gtaccgttga gccagggggt
+     2041 cagaatgtgc agtcagccca aacatcggct cctggaccgg gcgtgattgg tcgccgaagc
+     2101 ggatctgagt taggtgctat aggggacaat ctaatcaaca cagcacccaa tgatcagctt
+     2161 tacaatctgc aaatgcttga ggcagccagt tataaaatgc ctttaccaca agactcagag
+     2221 cagtcgagaa actacacacc tagacacccc acagtaacgc cttcaagcta tcctcaaact
+     2281 cctgcagaac tgatagataa tcctgcattt tgggagcgtc tggacacaga tgttttgttc
+     2341 tttgctttct actaccaaca gggcacgtat cagcaatatt tggcagctag ggagctaaag
+     2401 aagcagtctt ggaggtatca caagaagtac aacacgtggt ttcagcgaca tgaggagccc
+     2461 aaagtgacaa cggatgagta cgagcaggga acatacgtct actttgattt ccatattctt
+     2521 cttgatgact ttaatcaagg atggtgtcaa cgcatcaaaa ctgagtttac ctttgagtac
+     2581 agctatttag aagatgagct tgtcgtgtaa
+//
+

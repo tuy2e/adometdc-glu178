@@ -1,0 +1,95 @@
+RID: G9RCT1H2016	
+Job Title:Galdieria_junction				
+Program: TBLASTN 
+Database: nt Nucleotide collection (nt)
+Query #1:  Query ID: lcl|Query_997495 Length: 234
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+Galdieria sulphuraria S-adenosylmethionine decarboxylase isofo... Galdieria su... NA              130081     382    382   100%  1e-128 78.21  2621       XM_005709307.1   
+Galdieria sulphuraria S-adenosylmethionine decarboxylase isofo... Galdieria su... NA              130081     382    382   100%  1e-128 78.21  2635       XM_005709306.1   
+Galdieria sulphuraria ornithine decarboxylase (Gasu_54820), mRNA  Galdieria su... NA              130081     51.2   51.2  45%   6e-08  26.17  1871       XM_005703373.1   
+
+
+Alignments:
+
+>Galdieria sulphuraria S-adenosylmethionine decarboxylase isoform 1 (Gasu_01970), mRNA
+Sequence ID: XM_005709307.1 Length: 2621
+Range 1: 1075 to 1776
+
+Score:382 bits(982), Expect:1e-128, 
+Method:Compositional matrix adjust., 
+Identities:183/234(78%), Positives:202/234(86%), Gaps:0/234(0%)
+
+Query  1     YASLECNAAAEDFTSLLINTLELLKPKKYCVVFFADSDAPAACVKQPLQWSCAKQLGYQQ  60
+             YASLECNA  EDFTSLL+NTL+LLKPKKYCVVFFADSDAPAACVKQPLQWSC+K+LGYQQ
+Sbjct  1075  YASLECNAIIEDFTSLLMNTLKLLKPKKYCVVFFADSDAPAACVKQPLQWSCSKELGYQQ  1254
+
+Query  61    LGEVTFVRMHENSGEYCAQVCSFMEDDDKLRFTLRGGNTQRLDSKFTSCSSGGFTDPFDV  120
+              GEVTFVRMHEN GEYCAQVCSFM  +D+  FT    +TQ LD KF SCSS G   P DV
+Sbjct  1255  FGEVTFVRMHENFGEYCAQVCSFMRCEDEFLFTPESESTQDLDVKFLSCSSNGVPQPLDV  1434
+
+Query  121   LLRVSERFGAEWFSSHHALEGKLSNLNLVTHRPLLFIDLGRIFTNFIELQKIVSSCYRYS  180
+             LL+VS+RFGAEWFSS H LE KL  L  ++HRPLLFIDLG I+ NFI+LQK+VSS  RYS
+Sbjct  1435  LLQVSKRFGAEWFSSDHPLETKLKKLKSISHRPLLFIDLGGIYQNFIKLQKVVSSSCRYS  1614
+
+Query  181   VRCNPDPAILKLLYELGVQFSVSSRSEVDHLIRNDITLSNVVFCSPMLRLSSVQ  234
+             VRCNPDPAIL+LLYELGVQ +VSSRSEV+HLIRNDI+LSNVVFCSPML+LSSVQ
+Sbjct  1615  VRCNPDPAILRLLYELGVQLTVSSRSEVEHLIRNDISLSNVVFCSPMLKLSSVQ  1776
+
+
+
+
+>Galdieria sulphuraria S-adenosylmethionine decarboxylase isoform 2 (Gasu_01970), mRNA
+Sequence ID: XM_005709306.1 Length: 2635
+Range 1: 1089 to 1790
+
+Score:382 bits(982), Expect:1e-128, 
+Method:Compositional matrix adjust., 
+Identities:183/234(78%), Positives:202/234(86%), Gaps:0/234(0%)
+
+Query  1     YASLECNAAAEDFTSLLINTLELLKPKKYCVVFFADSDAPAACVKQPLQWSCAKQLGYQQ  60
+             YASLECNA  EDFTSLL+NTL+LLKPKKYCVVFFADSDAPAACVKQPLQWSC+K+LGYQQ
+Sbjct  1089  YASLECNAIIEDFTSLLMNTLKLLKPKKYCVVFFADSDAPAACVKQPLQWSCSKELGYQQ  1268
+
+Query  61    LGEVTFVRMHENSGEYCAQVCSFMEDDDKLRFTLRGGNTQRLDSKFTSCSSGGFTDPFDV  120
+              GEVTFVRMHEN GEYCAQVCSFM  +D+  FT    +TQ LD KF SCSS G   P DV
+Sbjct  1269  FGEVTFVRMHENFGEYCAQVCSFMRCEDEFLFTPESESTQDLDVKFLSCSSNGVPQPLDV  1448
+
+Query  121   LLRVSERFGAEWFSSHHALEGKLSNLNLVTHRPLLFIDLGRIFTNFIELQKIVSSCYRYS  180
+             LL+VS+RFGAEWFSS H LE KL  L  ++HRPLLFIDLG I+ NFI+LQK+VSS  RYS
+Sbjct  1449  LLQVSKRFGAEWFSSDHPLETKLKKLKSISHRPLLFIDLGGIYQNFIKLQKVVSSSCRYS  1628
+
+Query  181   VRCNPDPAILKLLYELGVQFSVSSRSEVDHLIRNDITLSNVVFCSPMLRLSSVQ  234
+             VRCNPDPAIL+LLYELGVQ +VSSRSEV+HLIRNDI+LSNVVFCSPML+LSSVQ
+Sbjct  1629  VRCNPDPAILRLLYELGVQLTVSSRSEVEHLIRNDISLSNVVFCSPMLKLSSVQ  1790
+
+
+
+
+>Galdieria sulphuraria ornithine decarboxylase (Gasu_54820), mRNA
+Sequence ID: XM_005703373.1 Length: 1871
+Range 1: 536 to 832
+
+Score:51.2 bits(121), Expect:6e-08, 
+Method:Compositional matrix adjust., 
+Identities:28/107(26%), Positives:53/107(49%), Gaps:9/107(8%)
+
+Query  121  LLRVSERFGAEWFSSHHALEGKLSNLNLVTHRPLLFIDLGRIFTNFIELQKIVSSCYRY-  179
+            + RV      EW +S     G+         +    ID+G +   ++E  + +   + Y 
+Sbjct  536  VYRVPSGTDLEWIASKFIHRGE--------EQAFYVIDIGAVEKKYLEFVRQLPRVHPYF  691
+
+Query  180  SVRCNPDPAILKLLYELGVQFSVSSRSEVDHLIRNDITLSNVVFCSP  226
+            +V+CNPDP I++LL  LG  F  +S+SE+  +  + ++   V++ +P
+Sbjct  692  AVKCNPDPVIVRLLAALGCNFDCASKSEIKLVSASGVSGDRVIYANP  832
+
+
+
+
+
+
+
+		
+
+

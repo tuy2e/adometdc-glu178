@@ -1,0 +1,52 @@
+T1C3: JALJOV010000515.1 strand 1 gene 8621-16661 (gene orientation), 9 exons, partial=False, protein 727 aa; introns [473, 465, 549, 539, 472, 2589, 410, 360] nt after residues [125.0, 322.3, 338.3, 398.0, 469.7, 523.7, 577.3, 650.3]; 5' flank 5000 nt, 3' flank 5000 nt
+   neighbour WJX84_009648 KAK9863122.1 5prime same_strand=False gap 6415 nt, 87 aa
+   neighbour WJX84_008249 KAK9863117.1 5prime same_strand=True gap 66 nt, 221 aa
+   neighbour WJX84_008565 KAK9863119.1 3prime same_strand=False gap 608 nt, 242 aa
+   neighbour WJX84_008565 KAK9863120.1 3prime same_strand=False gap 608 nt, 273 aa
+   neighbour WJX84_008565 KAK9863118.1 3prime same_strand=False gap 1259 nt, 181 aa
+   neighbour WJX84_005224 KAK9863116.1 3prime same_strand=True gap 6030 nt, 718 aa
+   neighbour WJX84_005224 KAK9863115.1 3prime same_strand=True gap 6030 nt, 716 aa
+   neighbour WJX84_008623 KAK9863121.1 3prime same_strand=False gap 13282 nt, 173 aa
+   neighbour WJX84_000323 KAK9863113.1 3prime same_strand=False gap 17983 nt, 578 aa
+   neighbour WJX84_003862 KAK9863114.1 3prime same_strand=True gap 26862 nt, 185 aa
+   neighbour WJX84_010779 KAK9863124.1 3prime same_strand=False gap 31938 nt, 746 aa
+STH3: JALJOV010001043.1 strand -1 gene 33620-37697 (gene orientation), 6 exons, partial=True, protein 411 aa; introns [561, 204, 455, 531, 1092] nt after residues [127.0, 222.7, 256.3, 280.3, 340.0]; 5' flank 5000 nt, 3' flank 805 nt
+   neighbour WJX84_002737 KAK9855775.1 5prime same_strand=True gap 432 nt, 68 aa
+   neighbour WJX84_008838 KAK9855776.1 5prime same_strand=True gap 32394 nt, 1035 aa
+CONTROL protein: T1C3 vs STH3: score 1539 (shuffled mean 42.0, max 62, z 232.2) id 78.4 % over 398 cols [4-469 / 5-411] -> SIMILAR
+protein part AdoMetDC: T1C3 vs STH3: score 877 (shuffled mean 35.5, max 52, z 191.0) id 77.5 % over 218 cols [4-221 / 5-223] -> SIMILAR
+protein part linker: T1C3 vs STH3: score 102 (shuffled mean 24.7, max 45, z 15.0) id 64.9 % over 37 cols [2-41 / 26-70] -> SIMILAR
+protein part PLP: T1C3 vs STH3: score 586 (shuffled mean 31.5, max 45, z 112.0) id 94.1 % over 118 cols [1-118 / 1-118] -> SIMILAR
+neighbour protein (5prime vs 5prime): WJX84_009648 KAK9863122.1 vs WJX84_002737 KAK9855775.1: score 19 (shuffled mean 24.1, max 39, z -1.0) id 80.0 % over 5 cols [59-63 / 52-56] -> not similar
+neighbour protein (5prime vs 5prime): WJX84_009648 KAK9863122.1 vs WJX84_008838 KAK9855776.1: score 410 (shuffled mean 34.6, max 50, z 74.8) id 91.5 % over 82 cols [1-82 / 866-947] -> SIMILAR
+neighbour protein (5prime vs 5prime): WJX84_008249 KAK9863117.1 vs WJX84_002737 KAK9855775.1: score 193 (shuffled mean 27.1, max 38, z 40.3) id 85.0 % over 40 cols [182-221 / 29-68] -> SIMILAR
+neighbour protein (5prime vs 5prime): WJX84_008249 KAK9863117.1 vs WJX84_008838 KAK9855776.1: score 823 (shuffled mean 47.7, max 70, z 120.1) id 93.1 % over 173 cols [6-179 / 836-1008] -> SIMILAR
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863119.1 vs WJX84_002737 KAK9855775.1: score 24 (shuffled mean 26.1, max 39, z -0.5) id 57.1 % over 7 cols [157-163 / 2-8] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863119.1 vs WJX84_008838 KAK9855776.1: score 38 (shuffled mean 39.5, max 54, z -0.3) id 21.7 % over 46 cols [127-174 / 318-363] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863120.1 vs WJX84_002737 KAK9855775.1: score 24 (shuffled mean 26.7, max 39, z -0.7) id 57.1 % over 7 cols [188-194 / 2-8] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863120.1 vs WJX84_008838 KAK9855776.1: score 38 (shuffled mean 39.8, max 57, z -0.4) id 21.7 % over 46 cols [158-205 / 318-363] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863118.1 vs WJX84_002737 KAK9855775.1: score 23 (shuffled mean 25.5, max 39, z -0.5) id 33.3 % over 15 cols [58-72 / 20-34] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008565 KAK9863118.1 vs WJX84_008838 KAK9855776.1: score 34 (shuffled mean 37.5, max 51, z -0.8) id 38.7 % over 31 cols [33-67 / 170-200] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_005224 KAK9863116.1 vs WJX84_002737 KAK9855775.1: score 27 (shuffled mean 29.2, max 37, z -0.6) id 33.3 % over 24 cols [125-148 / 11-34] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_005224 KAK9863116.1 vs WJX84_008838 KAK9855776.1: score 64 (shuffled mean 55.5, max 74, z 1.4) id 25.7 % over 136 cols [566-706 / 30-173] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_005224 KAK9863115.1 vs WJX84_002737 KAK9855775.1: score 27 (shuffled mean 29.1, max 37, z -0.5) id 33.3 % over 24 cols [125-148 / 11-34] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_005224 KAK9863115.1 vs WJX84_008838 KAK9855776.1: score 64 (shuffled mean 55.3, max 74, z 1.4) id 25.7 % over 136 cols [564-704 / 30-173] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008623 KAK9863121.1 vs WJX84_002737 KAK9855775.1: score 22 (shuffled mean 24.4, max 40, z -0.5) id 19.4 % over 36 cols [42-78 / 1-36] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_008623 KAK9863121.1 vs WJX84_008838 KAK9855776.1: score 44 (shuffled mean 37.8, max 50, z 1.3) id 21.0 % over 62 cols [44-106 / 938-1000] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_000323 KAK9863113.1 vs WJX84_002737 KAK9855775.1: score 29 (shuffled mean 28.7, max 43, z 0.1) id 57.1 % over 7 cols [323-329 / 49-55] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_000323 KAK9863113.1 vs WJX84_008838 KAK9855776.1: score 44 (shuffled mean 43.1, max 61, z 0.1) id 42.3 % over 26 cols [482-507 / 380-405] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_003862 KAK9863114.1 vs WJX84_002737 KAK9855775.1: score 24 (shuffled mean 24.8, max 40, z -0.2) id 40.0 % over 10 cols [28-37 / 15-24] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_003862 KAK9863114.1 vs WJX84_008838 KAK9855776.1: score 40 (shuffled mean 37.0, max 52, z 0.5) id 35.2 % over 54 cols [16-72 / 723-778] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_010779 KAK9863124.1 vs WJX84_002737 KAK9855775.1: score 28 (shuffled mean 31.8, max 45, z -0.7) id 50.0 % over 18 cols [369-386 / 19-39] -> not similar
+neighbour protein (3prime vs 5prime): WJX84_010779 KAK9863124.1 vs WJX84_008838 KAK9855776.1: score 75 (shuffled mean 52.6, max 74, z 3.2) id 28.9 % over 135 cols [28-165 / 80-224] -> not similar
+genomic 5' flank (nt): T1C3 5000 nt vs STH3 5000 nt: score 265 (shuffled mean 27.9, max 33, z 119.2) id 82.8 % over 261 cols [4437-4706 / 4502-4763] -> SIMILAR
+genomic 3' flank (nt): T1C3 5000 nt vs STH3 805 nt: score 28 (shuffled mean 24.3, max 30, z 1.6) id 83.3 % over 24 cols [1380-1403 / 604-627] -> not similar
+T1C3 junction-region introns: [(465, 322.3), (549, 338.3)]
+STH3 junction-region introns: [(204, 222.7), (455, 256.3), (531, 280.3)]
+junction intron sequence (nt): T1C3 intron after res 322.3 (465 nt) vs STH3 intron after res 222.7 (204 nt): score 21 (shuffled mean 17.6, max 23, z 1.7) id 92.3 % over 13 cols [65-77 / 64-76] -> not similar
+junction intron sequence (nt): T1C3 intron after res 322.3 (465 nt) vs STH3 intron after res 256.3 (455 nt): score 20 (shuffled mean 20.0, max 28, z 0.0) id 100.0 % over 17 cols [274-290 / 279-299] -> not similar
+junction intron sequence (nt): T1C3 intron after res 322.3 (465 nt) vs STH3 intron after res 280.3 (531 nt): score 21 (shuffled mean 19.6, max 27, z 0.6) id 83.3 % over 30 cols [361-392 / 485-516] -> not similar
+junction intron sequence (nt): T1C3 intron after res 338.3 (549 nt) vs STH3 intron after res 222.7 (204 nt): score 19 (shuffled mean 18.8, max 24, z 0.1) id 91.7 % over 12 cols [180-191 / 86-97] -> not similar
+junction intron sequence (nt): T1C3 intron after res 338.3 (549 nt) vs STH3 intron after res 256.3 (455 nt): score 26 (shuffled mean 20.0, max 30, z 2.3) id 85.4 % over 41 cols [163-205 / 48-93] -> not similar
+junction intron sequence (nt): T1C3 intron after res 338.3 (549 nt) vs STH3 intron after res 280.3 (531 nt): score 190 (shuffled mean 21.4, max 31, z 59.8) id 78.1 % over 302 cols [25-332 / 1-320] -> SIMILAR
+C:\Users\Soniya\Documents\GitHub\adometdc-glu178\9_dataset_survey\data\p31_apatococcus\p31_apatococcus_comparisons.tsv

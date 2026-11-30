@@ -1,0 +1,6 @@
+STRUCT: NOT TESTED (tmtools blocked by Application Control policy)
+SEQ10: PASSED
+SEQ17: PASSED
+SEQ10_class_DAPDC: PASSED
+SEQ10_class_AZIN: FAILED
+STRUCT_AZIN_not_13: NOT TESTED (tmtools blocked by Application Control policy)
